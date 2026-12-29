@@ -21,7 +21,7 @@
 .per-sea-tag { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 0.46em; color: var(--aqua); margin-left: 0.7rem; vertical-align: middle; opacity: 0.9; letter-spacing: 0; text-transform: none; }
 
 /* ---------- ALBUM COVERS (the index view) ---------- */
-.albums { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2.4vw, 1.6rem); margin-top: 1rem; }
+.albums { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(1rem, 2.4vw, 1.6rem); margin-top: 1rem; }
 .album-card { position: relative; display: block; border-radius: 8px; overflow: hidden; aspect-ratio: 3/4; background: var(--dark-teal); border: 1px solid var(--pale-dim); cursor: pointer; transition: transform 0.4s var(--ease-out), box-shadow 0.4s, border-color 0.4s; }
 .album-card:hover { transform: translateY(-6px); border-color: var(--aqua); box-shadow: 0 24px 50px -24px rgba(0,0,0,0.7); }
 .album-card .ac-img { position: absolute; inset: 0; }
@@ -35,13 +35,16 @@
 .album-card .ac-open { margin-top: 0.9rem; display: inline-flex; align-items: center; gap: 0.45rem; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-light); }
 .album-card .ac-arrow { transition: transform 0.3s; }
 .album-card:hover .ac-arrow { transform: translateX(5px); }
+@media (max-width: 1000px) { .albums { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 760px) { .albums { grid-template-columns: 1fr; } .album-card { aspect-ratio: 16/10; } }
 
 /* ---------- VIEW SWITCHING (hash-routed) ---------- */
 .album-view { display: none; }
+body[data-view="antarctica"] #album-antarctica,
 body[data-view="field"]    #album-field,
 body[data-view="personal"] #album-personal,
 body[data-view="etudes"]   #album-etudes { display: block; }
+body[data-view="antarctica"] #albumsIndex,
 body[data-view="field"] #albumsIndex,
 body[data-view="personal"] #albumsIndex,
 body[data-view="etudes"] #albumsIndex { display: none; }
@@ -99,7 +102,7 @@ body[data-view="etudes"] #albumsIndex { display: none; }
   <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
 
-<header class="g-hero bg-dark"><div class="wrap"><h1 class="g-title">Gallery</h1><p class="g-intro">Reef photos from Belize, places I&rsquo;ve been, and a few of me.</p></div></header>
+<header class="g-hero bg-dark"><div class="wrap"><h1 class="g-title">Gallery</h1><p class="g-intro">Belize, Antarctica, other places I&rsquo;ve been, and a few of me.</p></div></header>
 
 <main>
 
@@ -107,6 +110,16 @@ body[data-view="etudes"] #albumsIndex { display: none; }
 <section class="bg-dark" id="albumsIndex" style="padding-top:1rem;">
   <div class="wrap" style="padding-top:1rem;">
     <div class="albums" data-reveal-stagger="90">
+      <a class="album-card" href="#antarctica" aria-label="Open Antarctica">
+        <div class="ac-img"><img loading="eager" decoding="async" src="assets/img/antarctica/orcas-1.jpg" alt="Three orcas seen from above" /></div>
+        <div class="ac-veil"></div>
+        <div class="ac-body">
+          <div class="ac-count">3 photos</div>
+          <div class="ac-title">Antarctica</div>
+          <div class="ac-sub">Antarctic Peninsula, December 2026</div>
+          <span class="ac-open">Open album <span class="ac-arrow">→</span></span>
+        </div>
+      </a>
       <a class="album-card" href="#field" aria-label="Open Underwater">
         <div class="ac-img"><img loading="eager" decoding="async" src="assets/img/hero-parrotfish.jpg" alt="Two rainbow parrotfish over the reef" /></div>
         <div class="ac-veil"></div>
@@ -142,6 +155,18 @@ body[data-view="etudes"] #albumsIndex { display: none; }
 </section>
 
 <!-- ============ ALBUM: FROM THE FIELD ============ -->
+<section class="bg-dark album-view" id="album-antarctica" data-lb-group>
+  <div class="wrap" style="padding-top:2rem;">
+    <button type="button" class="album-back" data-back data-reveal="up"><span class="ab-arrow">←</span> All albums</button>
+    <h2 class="g-group-title" data-reveal="up">Antarctica</h2>
+    <div class="g-group-sub" data-reveal="up">Antarctic Peninsula, December 2026</div>
+    <div class="masonry">
+      <div class="imgframe" data-lightbox="assets/img/antarctica/orcas-1.jpg" data-caption="Orcas"><img loading="lazy" decoding="async" src="assets/img/antarctica/orcas-1.jpg" alt="Orcas" /></div>
+      <div class="imgframe" data-lightbox="assets/img/antarctica/orcas-2.jpg" data-caption="Orcas under the surface"><img loading="lazy" decoding="async" src="assets/img/antarctica/orcas-2.jpg" alt="Orcas under the surface" /></div>
+      <div class="imgframe" data-lightbox="assets/img/antarctica/deck-wide.jpg" data-caption="On the bow with Red Herring"><img loading="lazy" decoding="async" src="assets/img/antarctica/deck-wide.jpg" alt="On the bow with Red Herring" /></div>
+    </div>
+  </div>
+</section>
 <section class="bg-dark album-view" id="album-field" data-lb-group>
   <div class="wrap" style="padding-top:2rem;">
     <button type="button" class="album-back" data-back data-reveal="up"><span class="ab-arrow">←</span> All albums</button>
@@ -224,7 +249,7 @@ body[data-view="etudes"] #albumsIndex { display: none; }
    Hash-driven so the browser Back button and a refresh both work:
    #field / #personal / #etudes open an album; no hash (or #albums) shows the covers. */
 (function () {
-  var ALBUMS = { field: 1, personal: 1, etudes: 1 };
+  var ALBUMS = { antarctica: 1, field: 1, personal: 1, etudes: 1 };
   var main = document.querySelector('main');
   function route() {
     var key = (location.hash || '').replace('#', '');
