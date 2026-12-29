@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CV | Avelina, per sea</title>
+<meta name="description" content="Curriculum vitae of Avelina Axonov." />
+<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="apple-touch-icon" href="assets/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+<style>
+.pg-hero { padding-top: 120px; }
+.pg-hero .wrap { padding-bottom: 2.4rem; }
+.pg-title { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.6rem, 7vw, 5rem); letter-spacing: -0.03em; color: var(--text-light); line-height: 0.98; margin: 1rem 0 0.8rem; }
+.pg-intro { max-width: 58ch; color: var(--pale); font-size: 1.05rem; }
+.pg-paper { background: #F7F8FA; color: #1F2733; }
+.pg-paper .wrap { max-width: 980px; }
+.pg-sec + .pg-sec { margin-top: 3.2rem; }
+.pg-h { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-bottom: 0.7rem; border-bottom: 2px solid #1F2733; margin-bottom: 0.4rem; }
+.pg-h h2 { font-size: clamp(1.4rem, 2.8vw, 1.9rem); color: #1F2733; }
+.pg-h span { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.08em; color: #6F7A8A; }
+.pr { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.4rem 1.4rem; padding: 1.15rem 0; border-bottom: 1px solid rgba(31,39,51,0.12); }
+.pr-when { font-family: var(--font-mono); font-size: 0.72rem; color: #A64A36; padding-top: 0.25rem; line-height: 1.5; }
+.pr-main b, .pr-main a.t { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: #1F2733; line-height: 1.3; display: block; }
+.pr-main a.t:hover { color: #2F5D8F; }
+.pr-main a:not(.t) { color: #2F5D8F; border-bottom: 1px solid rgba(47,93,143,0.3); }
+.pr-main .sub { font-size: 0.95rem; color: #434D5B; margin-top: 0.25rem; }
+.pr-main .meta { font-family: var(--font-mono); font-size: 0.7rem; color: #6F7A8A; margin-top: 0.4rem; letter-spacing: 0.02em; }
+.pr-main .pill { display: inline-block; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.18rem 0.55rem; border-radius: 100px; border: 1px solid rgba(47,93,143,0.35); color: #2F5D8F; margin: 0 0.4rem 0.35rem 0; }
+.pr-main .pill.amber { border-color: rgba(166,74,54,0.4); color: #A64A36; }
+.pr-main ul { margin: 0.5rem 0 0 1.1rem; color: #434D5B; font-size: 0.92rem; }
+.pr-main ul li { margin-bottom: 0.2rem; }
+.pr-main .au b { display: inline; font-size: inherit; font-family: inherit; }
+@media (max-width: 620px) { .pr { grid-template-columns: 1fr; gap: 0.2rem; } }
+
+.cv-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; position: sticky; top: 60px; z-index: 5; background: #F7F8FA; padding: 0.8rem 0; }
+.cv-tabs button { font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.55rem 1.05rem; border-radius: 100px; border: 1px solid rgba(31,39,51,0.18); background: #fff; color: #56606F; cursor: pointer; transition: all 0.2s; }
+.cv-tabs button:hover { border-color: #2F5D8F; color: #2F5D8F; }
+.cv-tabs button[aria-selected="true"] { background: #2F5D8F; border-color: #2F5D8F; color: #fff; }
+.cv-tabs .cv-pdf { margin-left: auto; font-family: var(--font-mono); font-size: 0.72rem; color: #6F7A8A; align-self: center; }
+.cv-panel[hidden] { display: none; }
+.cv-all .cv-panel + .cv-panel { margin-top: 3rem; }
+.cv-lang { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 0.6rem; }
+.cv-lang div { background: #fff; border: 1px solid rgba(31,39,51,0.12); border-radius: 6px; padding: 0.7rem 0.9rem; }
+.cv-lang b { font-size: 1rem !important; }
+.cv-lang span { font-family: var(--font-mono); font-size: 0.68rem; color: #6F7A8A; }
+@media print { .nav, .pg-hero, .cv-tabs, .site-foot, .depth-gauge { display: none !important; } .cv-panel[hidden] { display: block !important; } .pg-paper { background: #fff; } }
+.pg-title { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -0.02em; } .pr-when, .pr-main .meta, .pr-main .pill, .pg-h span { font-family: var(--font-body); text-transform: none; letter-spacing: 0; font-size: 0.84rem; } .pr-main .pill { font-size: 0.76rem; }
+.pr-main b a.t { font-size: inherit; } .cv-tabs button { font-family: var(--font-body) !important; text-transform: none !important; letter-spacing: 0 !important; font-size: 0.92rem !important; }
+</style>
+</head>
+<body>
+
+<nav class="nav scrolled">
+  <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix">sea</span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Projects</a>
+    <a href="papers.html">Papers</a>
+    <a href="cv.html" class="active" aria-current="page">CV</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writer.html">Creative</a>
+    <a href="index.html#contact" class="cv">Contact</a>
+  </div>
+  <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<header class="pg-hero bg-dark"><div class="wrap"><h1 class="pg-title">CV</h1><p class="pg-intro">Papers and talks are on the <a href="papers.html" style="color:var(--aqua);border-bottom:1px solid var(--aqua-dim);">Papers</a> page.</p></div></header>
+
+<section class="pg-paper">
+  <div class="wrap" id="cvWrap">
+    <div class="cv-tabs" role="tablist" aria-label="CV sections">
+      <button type="button" role="tab" data-t="edu" aria-selected="true">Education</button>
+      <button type="button" role="tab" data-t="res" aria-selected="false">Research</button>
+      <button type="button" role="tab" data-t="fld" aria-selected="false">Fieldwork</button>
+      <button type="button" role="tab" data-t="awd" aria-selected="false">Awards</button>
+      <button type="button" role="tab" data-t="tch" aria-selected="false">Teaching</button>
+      <button type="button" role="tab" data-t="out" aria-selected="false">Outreach</button>
+      <button type="button" role="tab" data-t="all" aria-selected="false">Show all</button>
+    </div>
+    <div class="cv-panel pg-sec" id="cv-edu" role="tabpanel">
+      <div class="pg-h"><h2>Education</h2></div>
+      <div class="pr"><div class="pr-when">Aug 2021 – Dec 2026</div><div class="pr-main"><b>Wake Forest University</b><div class="sub">B.S. Engineering (Mechanical and Electrical &amp; Computer Engineering concentrations)<br>B.A. Japanese Language &amp; Culture<br>Minor in Biology · Certificate in Japanese for the Global Workplace</div><div class="meta">Winston-Salem, NC</div></div></div>
+      <div class="pr"><div class="pr-when">December 2026</div><div class="pr-main"><b>Antarctica: Human Impact on a Fragile Environment</b><div class="meta">CGS 170 · field course, Antarctic Peninsula</div></div></div>
+      <div class="pr"><div class="pr-when">June 2026</div><div class="pr-main"><b>Wake Forest summer program, Tbilisi, Georgia</b><div class="meta">RUS 341, Russian literature in translation</div></div></div>
+      <div class="pr"><div class="pr-when">March 2025, March 2026</div><div class="pr-main"><b>Coral reef field courses, Lighthouse Reef Atoll, Belize</b><div class="meta">BIO 311 coral reef ecology · ENV 391 independent study</div></div></div>
+      <div class="pr"><div class="pr-when">Summer 2025</div><div class="pr-main"><b>CET Osaka, Japan</b><div class="meta">Third-year Japanese · Gilman Scholar</div></div></div>
+      <div class="pr"><div class="pr-when">Summer 2024</div><div class="pr-main"><b>Richter Scholar fieldwork</b><div class="meta">Okinawa and Hokkaido, Japan · O‘ahu, Hawaii</div></div></div>
+      <div class="pr"><div class="pr-when">Fall 2023</div><div class="pr-main"><b>Temple University, Japan Campus, Tokyo</b><div class="meta">Semester abroad</div></div></div>
+      <div class="pr"><div class="pr-when">Languages</div><div class="pr-main"><div class="cv-lang"><div><b>Russian</b><span>native</span></div><div><b>English</b><span>native-level</span></div><div><b>Japanese</b><span>advanced</span></div><div><b>Ukrainian</b><span>advanced</span></div><div><b>Spanish</b><span>intermediate, conversational</span></div><div><b>Arabic</b><span>elementary</span></div></div></div></div>
+    </div>
+    <div class="cv-panel pg-sec" id="cv-res" role="tabpanel">
+      <div class="pg-h"><h2>Research projects</h2></div>
+      <div class="pr"><div class="pr-when">Fall 2026 – present</div><div class="pr-main"><b><a class="t" href="project.html?p=red-herring">Red Herring: baited drop camera</a></b><div class="sub">Independent research, BIO 391. Advisor: Dr. Miles Silman.</div><ul><li>Designed and built a drop camera that compares white, red and far-red light</li><li>Took it to the Antarctic Peninsula in December 2026</li><li>Funded by a URECA Open Opportunity Grant</li></ul></div></div>
+      <div class="pr"><div class="pr-when">Jan 2024 – Jul 2026</div><div class="pr-main"><b><a class="t" href="project.html?p=balistes">Underwater camera and depth-sensor systems for reef surveys</a></b><div class="sub">Advisors: Dr. Kyle Luthy (Engineering), Dr. Miles Silman (Biology).</div><ul><li>Designed Balistes, a towed camera housing, with Madison DiGirolamo</li><li>Designed Holothuria, a waterproof depth logger on a custom circuit board</li><li>Compared compact and DSLR cameras for long underwater recordings</li><li>Tested both systems at Lighthouse Reef Atoll, Belize</li><li>First-author paper, Tow and Tell, in preparation</li></ul></div></div>
+      <div class="pr"><div class="pr-when">Spring 2026 – present</div><div class="pr-main"><b><a class="t" href="study-crepusculum.html">Reef video survey analysis, Half Moon Caye</a></b><div class="sub">ENV 391 and BIO 391. Advisor: Dr. Miles Silman.</div><ul><li>Counted and compared reef fish at dawn and dusk from camera footage</li><li>Built Species Count, an app for counting organisms in survey photos</li></ul></div></div>
+      <div class="pr"><div class="pr-when">Fall 2024 – Spring 2025</div><div class="pr-main"><b><a class="t" href="project.html?p=winchcraft">Thermopod and drone winch system</a></b><div class="sub">Senior capstone. Mentor: Dr. William Crowe.</div><ul><li>Co-designed an open-source drone winch for wildfire data collection</li><li>Led work on the Thermopod sensor capsule</li></ul></div></div>
+      <div class="pr"><div class="pr-when">Sep 2026 – present</div><div class="pr-main"><b>Russian oral history project</b><div class="sub">Research assistant. Conduct and transcribe interviews in Russian.</div></div></div>
+      <div class="pr"><div class="pr-when">Summer 2024</div><div class="pr-main"><b><a class="t" href="essay-surviving-sea.html">Indigenous cultural preservation in Japan and Hawaii</a></b><div class="sub">Richter Scholar. Mentor: Dr. Yasuko Takata Rallings. Fieldwork in Okinawa, Hokkaido and Hawaii.</div></div></div>
+      <div class="pr"><div class="pr-when">Summer 2022</div><div class="pr-main"><b><a class="t" href="project.html?p=rbc">Red blood cell electrophysiology</a></b><div class="sub">Advisor: Dr. Erin Henslee. Poster at BMES 2022 and a co-authored paper under review.</div></div></div>
+    </div>
+    <div class="cv-panel pg-sec" id="cv-fld" role="tabpanel">
+      <div class="pg-h"><h2>Field experience</h2></div>
+      <div class="pr"><div class="pr-when">December 2026</div><div class="pr-main"><b>Antarctic Peninsula</b><div class="sub">CGS 170, on the MV Ushuaia. Brought a baited drop camera, and ran towed camera transects from a Zodiac.</div></div></div>
+      <div class="pr"><div class="pr-when">Spring 2025, Spring 2026</div><div class="pr-main"><b>Lighthouse Reef Atoll, Belize</b><div class="sub">BIO 311 and ENV 391. Scuba and snorkel transects, species identification, conch and sea cucumber surveys, camera deployments.</div></div></div>
+      <div class="pr"><div class="pr-when">Fall 2024</div><div class="pr-main"><b>Bigelow Laboratory for Ocean Sciences, Maine</b><div class="sub">BIO 342 Oceanography. CTD, chlorophyll and plankton sampling, data analysis in R.</div></div></div>
+      <div class="pr"><div class="pr-when">March 2025</div><div class="pr-main"><b>Scuba certification</b><div class="sub">SSI Advanced Open Water. Specialties in photography and videography, navigation and night diving. About 35 logged dives.</div></div></div>
+    </div>
+    <div class="cv-panel pg-sec" id="cv-awd" role="tabpanel">
+      <div class="pg-h"><h2>Honors &amp; awards</h2></div>
+      <div class="pr"><div class="pr-when">December 2026</div><div class="pr-main"><b>Order of the Dogwood</b><div class="meta">North Carolina Japan Center</div></div></div>
+      <div class="pr"><div class="pr-when">April 2026</div><div class="pr-main"><b>Silver Medal, ACTR National Post-Secondary Russian Essay Contest</b></div></div>
+      <div class="pr"><div class="pr-when">May 2026</div><div class="pr-main"><b>Outstanding Japanese Major of the Year</b><div class="meta">WFU East Asian Languages &amp; Cultures</div></div></div>
+      <div class="pr"><div class="pr-when">April 2026</div><div class="pr-main"><b>Japanese National Honor Society</b><div class="meta">AATJ</div></div></div>
+      <div class="pr"><div class="pr-when">2021 – Spring 2026</div><div class="pr-main"><b>Dean&rsquo;s List</b></div></div>
+      <div class="pr"><div class="pr-when">May 2025</div><div class="pr-main"><b>Innovation Award</b><div class="meta">WFU Department of Engineering · senior capstone</div></div></div>
+      <div class="pr"><div class="pr-when">March 2025</div><div class="pr-main"><b>First Place, &ldquo;2 Minutes to Win It&rdquo; Pitch Competition</b><div class="meta">UNC Greensboro</div></div></div>
+      <div class="pr"><div class="pr-when">2024 – 2025</div><div class="pr-main"><b>Benjamin A. Gilman International Scholarship</b><div class="meta">U.S. Department of State · Japan</div></div></div>
+      <div class="pr"><div class="pr-when">Summer 2024</div><div class="pr-main"><b>Richter Scholarship</b><div class="meta">Wake Forest University</div></div></div>
+      <div class="pr"><div class="pr-when">March 2024</div><div class="pr-main"><b>Third Place, 37th Duke Japanese Speech Contest</b><div class="meta">Level II</div></div></div>
+      <div class="pr"><div class="pr-when">2016</div><div class="pr-main"><b>Certificate in Music with Honors, Flute Performance</b><div class="meta">Novorossiysk, Russia</div></div></div>
+    </div>
+    <div class="cv-panel pg-sec" id="cv-tch" role="tabpanel">
+      <div class="pg-h"><h2>Teaching &amp; mentoring</h2><span></span></div>
+      <div class="pr"><div class="pr-when">Spring 2025 – Spring 2026</div><div class="pr-main"><b>Teaching Assistant, Engineering</b><div class="sub">EGR 311 Control Systems &amp; Instrumentation: grading, lab redesign, pedagogy collaboration.</div></div></div>
+      <div class="pr"><div class="pr-when">Fall 2022 – present</div><div class="pr-main"><b>Russian Peer Tutor</b><div class="sub">WFU CLASS Center. One-on-one instruction, elementary through advanced.</div></div></div>
+      <div class="pr"><div class="pr-when">2022 – present</div><div class="pr-main"><b>Guest Speaker, Russian Language Courses</b><div class="sub">Led conversation sessions.</div></div></div>
+      <div class="pr"><div class="pr-when">Summers 2023 – 2024</div><div class="pr-main"><b>Teaching Assistant, Pre-College Programs</b><div class="sub">WFU Engineering Institute. Hands-on engineering lectures, mentorship, site visits.</div></div></div>
+      <div class="pr"><div class="pr-when">2022 – 2025</div><div class="pr-main"><b>Innovation Studio Student Manager</b><div class="sub">Managed makerspace staff, equipment training, and outreach.</div></div></div>
+    </div>
+    <div class="cv-panel pg-sec" id="cv-out" role="tabpanel">
+      <div class="pg-h"><h2>Outreach &amp; leadership</h2><span></span></div>
+      <div class="pr"><div class="pr-when">2026 – present</div><div class="pr-main"><b>Co-founder, Russophone Cultural Association</b><div class="sub">A culture club for the peoples connected by the Russian language, from Eastern Europe and the Caucasus to Central Asia.</div></div></div>
+      <div class="pr"><div class="pr-when">2019 – present</div><div class="pr-main"><b>Russian ↔ English Interpreter</b><div class="sub">Community interpreting for families and visiting delegations.</div></div></div>
+      <div class="pr"><div class="pr-when">2025 – 2026</div><div class="pr-main"><b>Study Abroad Ambassador</b><div class="sub">WFU Center for Global Programs. Advised students at fairs and info sessions.</div></div></div>
+      <div class="pr"><div class="pr-when">2024 – 2026</div><div class="pr-main"><b>Secretary, Japanese Studies Club</b><div class="sub">Led cultural workshops and the festival.</div></div></div>
+      <div class="pr"><div class="pr-when">2025 – 2026</div><div class="pr-main"><b>Arabic Program Cultural Events</b><div class="sub">Helped run cooking nights.</div></div></div>
+      <div class="pr"><div class="pr-when">2022, 2025</div><div class="pr-main"><b>WFU Delegate, North Carolina Japanese Student Conference</b><div class="sub">Performed an original rakugo-inspired story in 2025.</div></div></div>
+      <div class="pr"><div class="pr-when">2021 – 2023</div><div class="pr-main"><b>President, Engineering Prosthetics Club</b><div class="sub">Designed and fabricated wrist-driven prosthetic hands.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-brand-row">
+      <img loading="lazy" decoding="async" class="foot-logo" src="assets/logo.png" alt="" />
+      <div><div class="foot-brand">Avelina<span class="comma">,</span> per sea</div><div class="foot-tag">Avelina Axonov</div></div>
+    </div>
+    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Projects</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/game.js"></script>
+<script>
+(function () {
+  var wrap = document.getElementById('cvWrap');
+  var tabs = [].slice.call(document.querySelectorAll('.cv-tabs button'));
+  var panels = [].slice.call(document.querySelectorAll('.cv-panel'));
+  function show(t, push) {
+    wrap.classList.toggle('cv-all', t === 'all');
+    tabs.forEach(function (b) { b.setAttribute('aria-selected', b.dataset.t === t ? 'true' : 'false'); });
+    panels.forEach(function (p) { p.hidden = t !== 'all' && p.id !== 'cv-' + t; });
+    if (push && history.replaceState) history.replaceState(null, '', '#' + t);
+  }
+  tabs.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.t, true); }); });
+  var h = (location.hash || '').slice(1);
+  show(tabs.some(function (b) { return b.dataset.t === h; }) ? h : 'edu', false);
+})();
+</script>
+</body>
+</html>

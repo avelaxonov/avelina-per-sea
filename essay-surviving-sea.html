@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Surviving the Sea of Homogeneity — Avelina, per sea</title>
+<meta name="description" content="A Richter Scholar field study of Ryukyuan cultural preservation in Okinawa, compared with the Ainu of Hokkaido and Polynesian culture in Hawaii. By Avelina Aksenova." />
+<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="apple-touch-icon" href="assets/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/essay.css" />
+<style>
+/* ============================================================
+   Surviving the Sea of Homogeneity — Richter field study.
+   A Weaver's Cradle academic reading page. Amber = Ryukyu warmth.
+   ============================================================ */
+.es-kicker { color: var(--amber); }
+.es-sub em { color: var(--amber); }
+
+/* compact inline meta line */
+.ssh-meta { margin-top: 1.8rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0; font-family: var(--font-mono); font-size: 0.73rem; letter-spacing: 0.04em; color: var(--pale); }
+.ssh-meta span:not(:last-child)::after { content: "\00B7"; margin: 0 0.7rem; color: var(--amber); opacity: 0.55; }
+
+/* the three places, compared */
+.ssh-places { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--pale-dim); border: 1px solid var(--pale-dim); border-radius: 8px; overflow: hidden; margin: 1.8rem 0 0.6rem; }
+.ssh-place { background: var(--deep-sea); padding: 1.3rem 1.3rem 1.4rem; }
+.ssh-place .sp-tag { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--aqua); }
+.ssh-place .sp-name { font-family: var(--font-display); font-weight: 700; font-size: 1.18rem; color: var(--text-light); margin: 0.5rem 0 0.55rem; }
+.ssh-place .sp-vis { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.05em; }
+.ssh-place .sp-desc { font-size: 0.92rem; line-height: 1.55; color: #DCE4EE; margin-top: 0.7rem; }
+.ssh-place.high .sp-vis { color: #7FCBA0; }
+.ssh-place.low .sp-vis { color: #E89AA6; }
+.ssh-place.mid .sp-vis { color: var(--amber); }
+@media (max-width: 680px) { .ssh-places { grid-template-columns: 1fr; } }
+
+/* hypothesis pull */
+.ssh-hyp { margin: 2rem 0; border: 1px solid var(--pale-dim); border-left: 3px solid var(--amber); border-radius: 6px; background: rgba(227,154,134,0.05); padding: 1.3rem 1.6rem; }
+.ssh-hyp .sh-label { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber); margin-bottom: 0.65rem; }
+.ssh-hyp p { margin: 0; font-family: var(--font-serif); font-size: 1.08rem; line-height: 1.65; color: #EAF2F1; font-style: italic; text-align: left; }
+.ssh-hyp p em { color: var(--amber); }
+
+/* poster download / note */
+.ssh-poster { margin: 2.4rem 0; padding: 1.5rem 1.7rem; border: 1px dashed var(--pale-dim); border-radius: 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; background: rgba(180,196,216,0.03); }
+.ssh-poster .pz-txt { font-family: var(--font-body); font-size: 0.92rem; color: var(--pale); line-height: 1.5; max-width: 38ch; }
+.ssh-poster .pz-txt b { color: var(--text-light); font-weight: 600; }
+.ssh-poster a { font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.05em; color: var(--deep-sea); background: var(--amber); border-radius: 5px; padding: 0.7rem 1.2rem; white-space: nowrap; transition: transform 0.2s, background 0.2s; }
+.ssh-poster a:hover { transform: translateY(-2px); background: var(--aqua-bright, #BCD5EC); }
+
+.ssh-byline-note { font-family: var(--font-mono); font-size: 0.68rem; color: var(--pale); opacity: 0.85; margin-top: 0.5rem; letter-spacing: 0.02em; }
+
+/* the poster itself */
+.ssh-poster-fig { margin: 0 0 0.6rem; border: 1px solid var(--pale-dim); border-radius: 10px; overflow: hidden; background: #fff; cursor: zoom-in; transition: border-color 0.25s, transform 0.25s; }
+.ssh-poster-fig:hover { border-color: var(--amber); transform: translateY(-2px); }
+.ssh-poster-fig img { width: 100%; display: block; }
+.ssh-poster-cap { font-family: var(--font-mono); font-size: 0.72rem; line-height: 1.6; color: var(--pale); margin: 0.7rem 0 0; }
+.ssh-poster-cap b { color: var(--amber); font-weight: 600; }
+@media (min-width: 1040px) { .ssh-poster-wide { width: min(94vw, 940px); position: relative; left: 50%; transform: translateX(-50%); } }
+@media (min-width: 1040px) { .ssh-poster-wide:hover { transform: translateX(-50%) translateY(-2px); } }
+
+/* collapsible poster */
+.ssh-poster-collapse { margin: 0 0 0.6rem; }
+.ssh-poster-collapse > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.05em; color: var(--amber); padding: 0.55rem 0; user-select: none; }
+.ssh-poster-collapse > summary::-webkit-details-marker { display: none; }
+.ssh-poster-collapse > summary .chev { display: inline-block; transition: transform 0.25s var(--ease-out); font-size: 0.7rem; }
+.ssh-poster-collapse[open] > summary .chev { transform: rotate(90deg); }
+.ssh-poster-collapse > summary:hover { color: var(--aqua); }
+.ssh-poster-collapse .ssh-poster-fig { margin-top: 0.6rem; }
+
+/* light reading surface */
+.paper .ssh-places { background: var(--rule); border-color: var(--rule); }
+.paper .ssh-place { background: #fff; }
+.paper .ssh-place .sp-tag { color: var(--paper-accent); }
+.paper .ssh-place .sp-name { color: var(--ink); }
+.paper .ssh-place .sp-desc { color: var(--ink-soft); }
+.paper .ssh-place.high .sp-vis { color: #2f7a52; }
+.paper .ssh-place.low .sp-vis { color: #b03a4e; }
+.paper .ssh-place.mid .sp-vis { color: #A64A36; }
+.paper .ssh-hyp { background: #fff; border-color: var(--rule); border-left-color: var(--amber); }
+.paper .ssh-hyp p { color: var(--ink); font-style: normal; }
+.paper .ssh-hyp p em { color: inherit; font-style: italic; }
+.paper .ssh-hyp .sh-label { color: #A64A36; }
+.paper .ssh-poster { background: #fff; border-color: var(--rule); }
+.paper .ssh-poster .pz-txt { color: var(--ink-soft); }
+.paper .ssh-poster .pz-txt b { color: var(--ink); }
+.paper .ssh-poster a { border-bottom: none; }
+.paper .ssh-poster-cap { color: var(--ink-soft); font-family: var(--font-body); font-size: 0.85rem; }
+.paper .ssh-poster-cap b { color: var(--ink); }
+.paper .ssh-poster-collapse > summary { color: var(--paper-accent); }
+.paper .ssh-poster-fig { border-color: var(--rule); }
+.paper .es-body p.es-note { color: var(--ink-soft) !important; font-size: 1rem; }
+</style>
+
+<!-- social share -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://avelaxonov.github.io/avelina-per-sea/essay-surviving-sea.html" />
+<meta property="og:site_name" content="Avelina, per sea" />
+<meta property="og:title" content="Surviving the Sea of Homogeneity — Avelina, per sea" />
+<meta property="og:description" content="A Richter Scholar field study of Ryukyuan cultural preservation in Okinawa, compared with the Ainu of Hokkaido and Polynesian culture in Hawaii. By Avelina Aksenova." />
+<meta property="og:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Surviving the Sea of Homogeneity — Avelina, per sea" />
+<meta name="twitter:description" content="A Richter Scholar field study of Ryukyuan cultural preservation in Okinawa, compared with the Ainu of Hokkaido and Polynesian culture in Hawaii. By Avelina Aksenova." />
+<meta name="twitter:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
+</head>
+<body>
+
+<nav class="nav scrolled">
+  <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix">sea</span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Projects</a>
+    <a href="papers.html" class="active" aria-current="page">Papers</a>
+    <a href="cv.html">CV</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writer.html">Creative</a>
+    <a href="index.html#contact" class="cv">Contact</a>
+  </div>
+  <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<header class="es-hero">
+  <div class="read">
+    <div class="es-back"><a href="papers.html" class="backlink">← all papers</a></div>
+    <div class="es-kicker">Richter Scholar field study · Japan &amp; Hawaii · 2024</div>
+    <h1 class="es-title">Surviving the Sea of Homogeneity</h1>
+    <p class="es-sub">How Ryukyuan culture endures in Okinawa — the <em>Hawaii of Japan</em> — read against the Ainu of Hokkaido and Polynesian preservation in Hawaii itself.</p>
+    <div class="ssh-meta">
+      <span>Richter Scholar independent research</span>
+      <span>Okinawa · Hokkaido · Hawaii</span>
+      <span>Summer 2024</span>
+    </div>
+  </div>
+</header>
+
+<div class="es-rule"><div class="line"></div></div>
+
+<main class="paper">
+  <div class="read">
+    <div class="es-abstract">
+      <div class="es-ab-label">Overview</div>
+      <p>This study examines the preservation of Ryukyuan culture in Okinawa, Japan — how it is maintained by both the native population and the Japanese government through cultural establishments, traditional practices, and historical sites. By analyzing the treatment of the historically persecuted Ryukyuan culture and comparing it with that of the Ainu people of Hokkaido — who faced similar attempts at erasure — the project highlights the challenges of cultural preservation and the uneven recognition these Indigenous groups receive within Japan.</p>
+    </div>
+    <div class="es-rule"><div class="line"></div></div>
+
+    <div class="es-body">
+      <details class="ssh-poster-collapse">
+        <summary><span class="chev">▶</span><span class="sm-txt">Show / hide the poster</span></summary>
+        <figure class="ssh-poster-fig ssh-poster-wide" data-lightbox="assets/img/richter-poster.png" data-caption="Surviving the Sea of Homogeneity — the Richter Scholar research poster (36×36″), WFU Department of East Asian Languages and Cultures.">
+          <img loading="lazy" decoding="async" src="assets/img/richter-poster.png" alt="Research poster: Surviving the Sea of Homogeneity — the study of Ryukyuan culture of Okinawa, Japan, with photographs of Eisa dancers, a shisa statue, traditional dress, and Ryukyu and Ainu houses." />
+        </figure>
+      </details>
+      <p class="ssh-poster-cap"><b>The poster.</b> Presented as a 36×36″ Richter Scholar research poster (WFU Department of East Asian Languages and Cultures). Open it above to see it full size; the sections below adapt it for reading.</p>
+
+      <div class="ssh-hyp">
+        <div class="sh-label">Hypothesis</div>
+        <p>Ryukyuan culture faces greater challenges in preservation and recognition than the Ainu culture of Hokkaido — despite both experiencing similar historical erasure and ethnic discrimination — owing to differences in governmental policy, the lack of legal recognition of Ryukyuans as an Indigenous people, and their languages being treated as mere <em>dialects</em> of Japanese.</p>
+      </div>
+
+      <h2>Methods</h2>
+      <p>The research trip was a comparative analysis of parks, museums, shrines, and historical sites across Okinawa and Hokkaido, examining how each presents and preserves its respective Indigenous culture — Ryukyu and Ainu. The plan originally extended to a comparison of Okinawan and Yamato Japanese immigrant communities in Hawaii; in the field, that focus shifted toward comparing <em>Polynesian</em> cultural preservation in Hawaii with Indigenous cultural preservation in Japan, which yielded a more nuanced and sophisticated comparison.</p>
+      <p class="es-note" style="font-style:italic; color:var(--pale);">A note on what changed: because the fieldwork fell over the summer, was brief, and was done without a car, some of the originally proposed meetings — with an Okinawan studies professor and at a community-building, both closed for the season — weren't possible. The Hawaii leg grew to fill that gap, and the comparison is the better for it.</p>
+
+      <h2>Two homelands at the edges of Japan</h2>
+      <p><b>Okinawa</b> — the prefecture was once the Ryukyu Kingdom, an independent state that thrived from the 15th to the 19th century. Sitting between Japan and Southeast Asia, the kingdom was a center of culture and trade where Chinese, Japanese, and neighboring influences blended. In 1879 it was annexed by Japan, ending its independence. In most cultural and historical discussion, <em>Ryukyu</em> and <em>Okinawa</em> are used interchangeably.</p>
+      <p><b>Hokkaido</b> — Japan's northernmost island was historically home to the Ainu, an Indigenous people with a distinct language, culture, and spiritual beliefs. For centuries they lived independently — fishing, hunting, and gathering, their way of life deeply tied to nature. Japan began formally colonizing Hokkaido in the 19th century, and the Ainu were gradually assimilated, losing much of their land and cultural autonomy. Today there are growing efforts to revive and preserve Ainu heritage and recognize it within Japan.</p>
+
+      <h2>Results</h2>
+      <p>Ryukyuan culture in Okinawa is, visibly, far more present than Ainu culture in Hokkaido. In Okinawa, cultural symbols like red-tiled roofs, the <em>shisa</em> (lion-dog statues), and well-kept historical sites create a strong everyday cultural presence — sustained by tourism, accessible museums and parks, and living customs such as the <em>noro</em> priestesses. Ainu culture, by contrast, is much harder to find: museums in Hokkaido are smaller, more remote, and rarely visited, and Ainu symbols seldom appear outside those specific sites. To an outside eye, Ainu culture can feel almost absent unless you go looking for it. The strong visibility of Ryukyuan culture is closer to the prominence of Polynesian culture in Hawaii — woven into daily life — than to the subtler presence of the Ainu.</p>
+
+      <div class="ssh-places">
+        <div class="ssh-place mid">
+          <div class="sp-tag">Okinawa, Japan</div>
+          <div class="sp-name">Ryukyu</div>
+          <div class="sp-vis">Highly visible · not legally Indigenous</div>
+          <div class="sp-desc">Shisa, red-tiled roofs, restored castle sites, noro priestesses; sustained by tourism — yet still unrecognized as an Indigenous people, its languages called "dialects."</div>
+        </div>
+        <div class="ssh-place low">
+          <div class="sp-tag">Hokkaido, Japan</div>
+          <div class="sp-name">Ainu</div>
+          <div class="sp-vis">Officially recognized · barely visible</div>
+          <div class="sp-desc">Legal recognition and a distinct, recognized language — but a faint everyday footprint, concentrated in small, remote museums most visitors never reach.</div>
+        </div>
+        <div class="ssh-place high">
+          <div class="sp-tag">Hawaii, USA</div>
+          <div class="sp-name">Polynesian</div>
+          <div class="sp-vis">Woven into daily life</div>
+          <div class="sp-desc">A benchmark for visible preservation — cultural symbols and practice present in ordinary life, the comparison that sharpens the Okinawa–Hokkaido contrast.</div>
+        </div>
+      </div>
+
+      <h2>Takeaways</h2>
+      <p>Ryukyuan culture shows a visible presence within Okinawa and a real resilience against cultural homogenization — evidence that local tradition can outlast historical assimilation pressure. Ainu culture in Hokkaido, despite its official recognition, does not hold the same visibility. In the "Sea of Homogeneity" sometimes associated with Japan, Ryukyuan culture demonstrates how Indigenous identity can endure past attempts at erasure, while the relative invisibility of Ainu culture raises hard questions about how effective top-down governmental preservation policy really is. The study reinforces the need for a deeper understanding of how Indigenous cultures — inside and outside Japan — and the geopolitics around them shape whether they survive or fade.</p>
+
+      <h2>Conclusion</h2>
+      <p>Okinawa retains a distinct cultural identity, shaped by a singular history and still legible in its language, art, and historic sites. Recognition on paper, this work suggests, is not the same as presence in daily life — and it is presence, more than policy, that seems to carry a culture through.</p>
+
+      <div class="ssh-poster">
+        <div class="pz-txt"><b>Take it with you.</b> Download the full-resolution poster, or read the original Richter proposal in full.</div>
+        <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+          <a href="assets/img/richter-poster.png" target="_blank" rel="noopener">Poster (PNG) ↗</a>
+          <a href="uploads/aksenova_avelina_richterproject.pdf" target="_blank" rel="noopener" style="background:none; color:var(--aqua); border:1px solid var(--aqua-dim);">Read the proposal ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="es-apparatus">
+      <h3>About this project</h3>
+      <p style="font-size:0.86rem; line-height:1.65; color:var(--pale); font-family:var(--font-body);">Conducted as a Wake Forest Richter Scholar independent research project, with fieldwork across Okinawa and Hokkaido, Japan, and O‘ahu, Hawaii.</p>
+    </div>
+  </div>
+
+  <div class="es-foot">
+    <a href="papers.html" class="es-lib">← all papers</a>
+    <a href="portfolio.html">All projects →</a>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-brand-row">
+      <img loading="lazy" decoding="async" class="foot-logo" src="assets/logo.png" alt="" />
+      <div><div class="foot-brand">Avelina<span class="comma">,</span> per sea</div><div class="foot-tag">Avelina Axonov</div></div>
+    </div>
+    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Projects</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

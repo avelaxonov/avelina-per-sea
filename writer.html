@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Weaver's Cradle — Writing · Avelina, per sea</title>
-<link rel="icon" type="image/png" href="assets/img/silkworm-mark.png" />
-<link rel="apple-touch-icon" href="assets/img/silkworm-mark.png" />
-<meta name="description" content="The literary side of Avelina Axonov — poetry, prose, songs, and academic writing. Per sea." />
+<title>Weaver's Cradle | Avelina, per sea</title>
+<link rel="icon" type="image/png" href="assets/img/silkworm-mark-zoom.png" />
+<link rel="apple-touch-icon" href="assets/img/silkworm-mark-zoom.png" />
+<meta name="description" content="Poems and stories by Avelina Axonov, in English and Russian." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/site.css" />
 <style>
 /* Writing register: warmer, amber-forward, on a deep-teal field */
@@ -18,7 +18,7 @@ body { background: var(--deep-sea); }
 
 /* HERO — two-column: identity on the left, the companion-poem epigraph on the right */
 .w-hero { min-height: 74vh; display: flex; align-items: center; position: relative; overflow: hidden; padding-top: 104px; padding-bottom: 3.5rem; }
-.w-hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(120% 90% at 82% 12%, rgba(196,154,90,0.16), transparent 56%), radial-gradient(80% 70% at 8% 92%, rgba(107,191,190,0.10), transparent 60%); }
+.w-hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(120% 90% at 82% 12%, rgba(224,176,160,0.16), transparent 56%), radial-gradient(80% 70% at 8% 92%, rgba(194,90,110,0.10), transparent 60%); }
 .w-hero-inner { position: relative; z-index: 2; max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter); width: 100%; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
 .w-hero-lead { min-width: 0; position: relative; }
 .w-back { margin-bottom: 2.2rem; }
@@ -32,7 +32,7 @@ body { background: var(--deep-sea); }
 .w-title-wrap { position: relative; display: inline-block; }
 .w-apos { position: relative; }
 .silk-drop { position: absolute; top: 0.34em; left: 50%; transform: translateX(-50%); z-index: 1; width: max-content; display: flex; flex-direction: column; align-items: center; transform-origin: top center; pointer-events: none; }
-.silk-thread { width: 2px; height: 0; background: linear-gradient(to bottom, rgba(201,164,106,0), rgba(201,164,106,0.92)); transition: height 0.65s cubic-bezier(0.5,0.05,0.25,1); }
+.silk-thread { width: 2px; height: 0; background: linear-gradient(to bottom, rgba(224,176,160,0), rgba(224,176,160,0.92)); transition: height 0.65s cubic-bezier(0.5,0.05,0.25,1); }
 .silk-worm { width: 0; max-width: none; opacity: 0; margin-top: -2px; filter: drop-shadow(0 10px 18px rgba(0,0,0,0.5)); transition: width 0.55s var(--ease-out), opacity 0.45s; }
 .silk-drop.dropped .silk-thread { height: clamp(84px, 14vh, 156px); }
 .silk-drop.dropped .silk-worm { width: clamp(64px, 8.5vw, 100px); opacity: 1; pointer-events: auto; cursor: pointer; }
@@ -44,11 +44,11 @@ body { background: var(--deep-sea); }
 .w-langs b { color: var(--text-light); font-weight: 500; }
 
 /* featured epigraph — Weaver's Demise, the poem that answers the section's name */
-.w-epi { position: relative; padding-left: clamp(1.4rem, 3vw, 2.2rem); border-left: 2px solid rgba(196,154,90,0.55); margin: 0; }
+.w-epi { position: relative; padding-left: clamp(1.4rem, 3vw, 2.2rem); border-left: 2px solid rgba(224,176,160,0.55); margin: 0; }
 .w-epi .w-epi-quote { font-family: var(--font-serif); font-style: italic; font-weight: 500; font-size: clamp(1.2rem, 2.3vw, 1.75rem); line-height: 1.5; color: var(--text-light); text-wrap: pretty; }
 .w-epi .w-epi-quote .em { color: var(--amber); }
 .w-epi .w-epi-src { margin-top: 1.2rem; font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.08em; color: var(--amber); }
-.w-epi .w-epi-src a { color: var(--amber); border-bottom: 1px solid rgba(196,154,90,0.45); transition: border-color 0.2s; }
+.w-epi .w-epi-src a { color: var(--amber); border-bottom: 1px solid rgba(224,176,160,0.45); transition: border-color 0.2s; }
 .w-epi .w-epi-src a:hover { border-color: var(--amber); }
 .w-epi .w-epi-src em { font-style: italic; color: var(--pale); }
 .w-epi .w-epi-tag { display: block; margin-top: 0.4rem; font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.04em; color: var(--pale); opacity: 0.72; }
@@ -57,7 +57,7 @@ body { background: var(--deep-sea); }
 }
 
 /* MEANING strip */
-.w-meaning { border-top: 1px solid var(--pale-dim); border-bottom: 1px solid var(--pale-dim); background: rgba(196,154,90,0.04); }
+.w-meaning { border-top: 1px solid var(--pale-dim); border-bottom: 1px solid var(--pale-dim); background: rgba(224,176,160,0.04); }
 .w-meaning .wrap { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(2rem,5vw,4rem); align-items: center; padding-top: clamp(3.5rem,7vw,5.5rem); padding-bottom: clamp(3.5rem,7vw,5.5rem); }
 .silk-poem-lg { font-family: var(--font-display); font-style: italic; font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.7; color: var(--text-light); }
 .silk-poem-lg .em { color: var(--amber); }
@@ -72,12 +72,12 @@ body { background: var(--deep-sea); }
 .tab.active { background: var(--amber); border-color: var(--amber); color: var(--deep-sea); }
 
 .lib-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.25rem; margin-top: 2.5rem; }
-.work { border: 1px solid var(--pale-dim); border-radius: 6px; padding: 1.6rem 1.7rem; background: rgba(168,206,206,0.03); display: flex; flex-direction: column; transition: transform 0.3s var(--ease-out), border-color 0.3s, background 0.3s; }
-.work:hover { transform: translateY(-5px); border-color: var(--amber); background: rgba(196,154,90,0.05); }
+.work { border: 1px solid var(--pale-dim); border-radius: 6px; padding: 1.6rem 1.7rem; background: rgba(203,167,174,0.03); display: flex; flex-direction: column; transition: transform 0.3s var(--ease-out), border-color 0.3s, background 0.3s; }
+.work:hover { transform: translateY(-5px); border-color: var(--amber); background: rgba(224,176,160,0.05); }
 .work-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.7rem; }
 .work-badges { display: flex; gap: 0.4rem; flex-wrap: wrap; }
 .badge { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.25rem 0.55rem; border-radius: 100px; border: 1px solid var(--pale-dim); color: var(--pale); }
-.badge.cat { color: var(--amber); border-color: rgba(196,154,90,0.4); }
+.badge.cat { color: var(--amber); border-color: rgba(224,176,160,0.4); }
 .badge.lang { color: var(--aqua); border-color: var(--aqua-dim); }
 .badge.trans { color: #C7A8FF; border-color: rgba(199,168,255,0.42); }
 .work h3 { font-size: 1.35rem; color: var(--text-light); line-height: 1.15; }
@@ -87,14 +87,14 @@ body { background: var(--deep-sea); }
 .work .excerpt.italic { font-style: italic; font-family: var(--font-display); color: var(--text-light); font-size: 1.05rem; }
 .work .excerpt .todo { font-style: italic; color: var(--amber); }
 .work .work-foot { margin-top: 1.3rem; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.06em; color: var(--amber); display: flex; align-items: center; gap: 0.5rem; }
-.work.feature { grid-column: span 2; background: linear-gradient(135deg, rgba(196,154,90,0.08), rgba(107,191,190,0.04)); }
+.work.feature { grid-column: span 2; background: linear-gradient(135deg, rgba(224,176,160,0.08), rgba(194,90,110,0.04)); }
 .work.feature h3 { font-size: 1.8rem; }
 .work.feature .excerpt { font-size: 1.05rem; }
 .work.feature .feature-inner { display: grid; grid-template-columns: 0.62fr 1fr; gap: clamp(1.2rem, 3vw, 2.2rem); align-items: center; }
-.work.feature .feature-art { background: #F3ECDD; border: 1px solid rgba(196,154,90,0.45); border-radius: 4px; padding: clamp(0.8rem,2vw,1.2rem); display: flex; align-items: center; justify-content: center; align-self: stretch; }
+.work.feature .feature-art { background: #F3ECDD; border: 1px solid rgba(224,176,160,0.45); border-radius: 4px; padding: clamp(0.8rem,2vw,1.2rem); display: flex; align-items: center; justify-content: center; align-self: stretch; }
 .work.feature .feature-art img { width: 100%; max-width: 240px; }
 .work.feature .feature-text { min-width: 0; }
-.work.feature:hover .feature-art { border-color: rgba(196,154,90,0.75); }
+.work.feature:hover .feature-art { border-color: rgba(224,176,160,0.75); }
 @media (max-width: 680px) { .work.feature .feature-inner { grid-template-columns: 1fr; } }
 /* list view: drop the plate, let the text flow like the other rows */
 .lib-grid.list .work.feature .feature-art { display: none; }
@@ -105,7 +105,7 @@ body { background: var(--deep-sea); }
 .view-toggle { display: flex; gap: 0.4rem; }
 .vt { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.5rem 0.85rem; border: 1px solid var(--pale-dim); border-radius: 4px; color: var(--pale); background: transparent; cursor: pointer; transition: all 0.2s; }
 .vt:hover { border-color: var(--amber); color: var(--amber); }
-.vt.active { background: rgba(196,154,90,0.14); border-color: var(--amber); color: var(--amber); }
+.vt.active { background: rgba(224,176,160,0.14); border-color: var(--amber); color: var(--amber); }
 .vt span { width: 5px; height: 5px; background: currentColor; display: inline-block; }
 .vt span.bar { width: 12px; height: 2px; }
 .vt[data-view="grid"] { gap: 2px 2px; }
@@ -123,14 +123,14 @@ body { background: var(--deep-sea); }
 .lib-grid.list .work-status { display: none; }
 .lib-grid.list .excerpt { margin-top: 0; order: 2; flex: 1; font-size: 0.88rem !important; font-style: normal !important; font-family: var(--font-body) !important; color: var(--pale) !important; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .lib-grid.list .work-foot { display: none; }
-.lib-grid.list .work.feature { background: rgba(196,154,90,0.06); }
+.lib-grid.list .work.feature { background: rgba(224,176,160,0.06); }
 @media (max-width: 720px) {
   .lib-grid.list .work { flex-wrap: wrap; gap: 0.6rem; }
   .lib-grid.list .work h3 { min-width: 0; }
   .lib-grid.list .excerpt { display: none; }
 }
 
-.lib-empty { margin-top: 2.5rem; border: 1px dashed var(--pale-dim); border-radius: 8px; padding: clamp(2.5rem,6vw,4rem) 2rem; text-align: center; background: rgba(168,206,206,0.02); }
+.lib-empty { margin-top: 2.5rem; border: 1px dashed var(--pale-dim); border-radius: 8px; padding: clamp(2.5rem,6vw,4rem) 2rem; text-align: center; background: rgba(203,167,174,0.02); }
 .lib-empty .le-mark { font-family: var(--font-display); font-weight: 800; font-size: 2.6rem; color: var(--amber); opacity: 0.55; line-height: 1; }
 .lib-empty .le-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.25rem,2.6vw,1.6rem); color: var(--text-light); margin-top: 0.9rem; }
 .lib-empty .le-sub { font-family: var(--font-body); font-size: 0.96rem; color: var(--pale); margin-top: 0.55rem; }
@@ -138,7 +138,7 @@ body { background: var(--deep-sea); }
 .lib-empty .le-reset { margin-top: 1.7rem; font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.06em; color: var(--deep-sea); background: var(--amber); border: none; border-radius: 4px; padding: 0.7rem 1.35rem; cursor: pointer; transition: transform 0.2s var(--ease-out), background 0.2s; }
 .lib-empty .le-reset:hover { transform: translateY(-2px); background: var(--aqua-bright); }
 
-.lib-note { margin-top: 2.5rem; font-family: var(--font-mono); font-size: 0.78rem; color: var(--pale); font-style: italic; padding: 1.2rem 1.5rem; border-left: 2px solid var(--amber); background: rgba(196,154,90,0.04); }
+.lib-note { margin-top: 2.5rem; font-family: var(--font-mono); font-size: 0.78rem; color: var(--pale); font-style: italic; padding: 1.2rem 1.5rem; border-left: 2px solid var(--amber); background: rgba(224,176,160,0.04); }
 
 /* social */
 .w-social { display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: 2rem; }
@@ -148,7 +148,7 @@ body { background: var(--deep-sea); }
 /* sort bar */
 .sortbar { display: flex; align-items: center; gap: 0.7rem; margin-top: 1.2rem; flex-wrap: wrap; }
 .sortbar-label { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--pale); }
-.sortbar select { font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-light); background: rgba(168,206,206,0.06); border: 1px solid var(--pale-dim); border-radius: 4px; padding: 0.5rem 0.85rem; cursor: pointer; transition: border-color 0.2s; }
+.sortbar select { font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-light); background: rgba(203,167,174,0.06); border: 1px solid var(--pale-dim); border-radius: 4px; padding: 0.5rem 0.85rem; cursor: pointer; transition: border-color 0.2s; }
 .sortbar select:hover { border-color: var(--amber); }
 .sortbar select:focus { outline: none; border-color: var(--amber); }
 .sortbar-note { font-family: var(--font-mono); font-size: 0.68rem; font-style: italic; color: var(--pale); opacity: 0.7; }
@@ -161,7 +161,7 @@ body { background: var(--deep-sea); }
 /* ===================== IN-PAGE POEM OVERLAY (no page reset) ===================== */
 .poem-overlay { position: fixed; inset: 0; z-index: 200; display: flex; justify-content: center; opacity: 0; visibility: hidden; transition: opacity 0.35s var(--ease-out), visibility 0.35s; }
 .poem-overlay.open { opacity: 1; visibility: visible; }
-.poem-overlay .po-backdrop { position: absolute; inset: 0; background: rgba(6,22,24,0.72); backdrop-filter: blur(6px); }
+.poem-overlay .po-backdrop { position: absolute; inset: 0; background: rgba(14,4,7,0.72); backdrop-filter: blur(6px); }
 .poem-overlay .po-panel { position: relative; z-index: 2; width: min(760px, 100%); height: 100%; overflow-y: auto; background: var(--deep-sea); border-left: 1px solid var(--pale-dim); border-right: 1px solid var(--pale-dim); box-shadow: 0 0 80px -10px rgba(0,0,0,0.6); transform: translateY(18px); transition: transform 0.4s var(--ease-out); padding: 0 clamp(1.5rem, 5vw, 4rem) 4rem; }
 .poem-overlay.open .po-panel { transform: translateY(0); }
 .po-bar { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 0; margin-bottom: 1rem; background: linear-gradient(var(--deep-sea) 72%, transparent); }
@@ -189,14 +189,14 @@ body { background: var(--deep-sea); }
 .po-also { margin-top: 2.4rem; }
 .po-also-label { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--amber); margin-bottom: 1rem; padding-top: 1.5rem; border-top: 1px solid var(--pale-dim); }
 .po-also .stanza { font-family: var(--font-serif); font-size: clamp(0.92rem, 1.5vw, 1rem); color: var(--pale); line-height: 1.72; }
-.po-note { margin-top: 2.4rem; font-family: var(--font-body); font-size: 0.93rem; font-style: italic; color: var(--pale); line-height: 1.7; padding: 1.1rem 1.3rem; border-left: 2px solid var(--amber); background: rgba(196,154,90,0.05); border-radius: 0 4px 4px 0; }
+.po-note { margin-top: 2.4rem; font-family: var(--font-body); font-size: 0.93rem; font-style: italic; color: var(--pale); line-height: 1.7; padding: 1.1rem 1.3rem; border-left: 2px solid var(--amber); background: rgba(224,176,160,0.05); border-radius: 0 4px 4px 0; }
 .mt-wrap { margin: 0 0 1.5rem; }
 .mt-toggle { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.08em; color: var(--aqua); background: none; border: 1px solid var(--aqua-dim); border-radius: 100px; padding: 0.5rem 1rem; cursor: pointer; transition: background 0.2s, border-color 0.2s; }
-.mt-toggle:hover { background: rgba(107,191,190,0.1); border-color: var(--aqua); }
-.mt-note { margin-top: 0.85rem; font-family: var(--font-body); font-size: 0.8rem; font-style: italic; color: var(--pale); opacity: 0.85; line-height: 1.55; } background: rgba(196,154,90,0.05); border-radius: 0 4px 4px 0; }
+.mt-toggle:hover { background: rgba(194,90,110,0.1); border-color: var(--aqua); }
+.mt-note { margin-top: 0.85rem; font-family: var(--font-body); font-size: 0.8rem; font-style: italic; color: var(--pale); opacity: 0.85; line-height: 1.55; } background: rgba(224,176,160,0.05); border-radius: 0 4px 4px 0; }
 .po-related { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.6rem; }
 .po-related a { font-family: var(--font-mono); font-size: 0.72rem; color: var(--aqua); border: 1px solid var(--aqua-dim); border-radius: 100px; padding: 0.4rem 0.85rem; cursor: pointer; transition: background 0.2s, border-color 0.2s; }
-.po-related a:hover { background: rgba(107,191,190,0.1); border-color: var(--aqua); }
+.po-related a:hover { background: rgba(194,90,110,0.1); border-color: var(--aqua); }
 .po-nav { margin-top: 3rem; padding-top: 1.6rem; border-top: 1px solid var(--pale-dim); display: flex; justify-content: space-between; gap: 1rem; }
 .po-nav button { background: none; border: none; color: var(--pale); font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.04em; cursor: pointer; transition: color 0.2s; max-width: 46%; text-align: left; }
 .po-nav button:last-child { text-align: right; }
@@ -222,19 +222,34 @@ body { background: var(--deep-sea); }
 .w-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(30,10,17,0.55) 0%, rgba(30,10,17,0.10) 28%, rgba(30,10,17,0.12) 62%, rgba(30,10,17,0.92) 100%); pointer-events: none; }
 .w-photo figcaption { position: absolute; left: 0; right: 0; bottom: clamp(1.1rem, 3vw, 2rem); z-index: 2; text-align: center; font-family: var(--font-serif); font-style: italic; font-size: clamp(1.05rem, 2.2vw, 1.5rem); color: #F4E7E5; text-wrap: balance; padding: 0 var(--gutter); text-shadow: 0 2px 24px rgba(20,6,10,0.7); }
 .w-photo figcaption .em { color: var(--amber); }
+.w-hero { min-height: 60vh; padding-bottom: 2.5rem; } .w-title { font-family: var(--font-serif); font-weight: 600; font-size: clamp(2.8rem, 7vw, 5.4rem); letter-spacing: -0.01em; } .w-title em { font-weight: 400; }
+.w-tagline { font-family: var(--font-serif); font-style: normal; font-weight: 400; max-width: 30ch; } .w-epi .w-epi-quote { font-size: clamp(1.1rem, 1.9vw, 1.45rem); }
+.w-epi .w-epi-src, .w-epi .w-epi-tag { font-family: var(--font-body); letter-spacing: 0; font-size: 0.86rem; }
+.w-photo { height: clamp(240px, 36vh, 400px); }
+.w-meaning .wrap { display: block; max-width: 760px; padding-top: 2.8rem; padding-bottom: 2.8rem; } .w-meaning p { font-family: var(--font-serif); font-size: 1.15rem; line-height: 1.7; max-width: none; text-align: left; color: var(--text-light); }
+.section-title, .work h3 { font-family: var(--font-serif); font-weight: 600; } .tab, .badge, .work-status, .work-foot, .vt, .sortbar-label, .sortbar select, .date-badge { font-family: var(--font-body) !important; text-transform: none !important; letter-spacing: 0 !important; } .badge, .work .date-badge { font-size: 0.74rem; } .tab { font-size: 0.9rem; } .work .work-status, .work .work-foot { font-size: 0.84rem; }
+.work .excerpt.italic { font-family: var(--font-serif); }
+.st-in .wrap { padding-top: 2.5rem; padding-bottom: 0; }
+.st-pane { position: relative; display: grid; grid-template-columns: 0.8fr 1.2fr; align-items: center; gap: 2rem; overflow: hidden; border-radius: 10px; padding: clamp(1.4rem, 3vw, 2.2rem); color: #16222B; background: linear-gradient(120deg, #EAF1F6, #F3EEF8 55%, #FAEFF1); box-shadow: 0 0 60px -14px rgba(224,176,160,0.45); transition: transform 0.3s; }
+.st-pane:hover { transform: translateY(-3px); } .st-pane h2 { font-family: 'Cormorant Garamond', var(--font-serif); font-size: clamp(2.2rem, 5vw, 3.2rem); } .st-pane h2 span { font: 400 1rem var(--font-body); color: #52616B; } .st-pane p { margin-top: 0.5rem; color: #2C3A44; } .st-go { display: inline-block; margin-top: 0.9rem; color: #7A3247; font-weight: 600; }
+.st-sh { width: 100%; height: auto; max-height: 220px; } .st-sh path { transform-box: fill-box; transform-origin: center; animation: shd 9s ease-in-out infinite alternate; } .st-sh .f2 { animation-duration: 12s; animation-direction: alternate-reverse; } .st-sh .f3 { animation-duration: 15s; } @keyframes shd { from { transform: translateY(-6px) rotate(-5deg); } to { transform: translateY(8px) rotate(6deg); } }
+.gm img, .gm-folk { width: 100%; aspect-ratio: 16/8; object-fit: cover; border-radius: 4px; margin-bottom: 1rem; } .gm-folk { background: radial-gradient(60% 60% at 70% 30%, #e0b85e, #9b2d34 55%, #3a0f16); } .cr-games .wrap { padding-top: 0; }
+@media (max-width: 700px) { .st-pane { grid-template-columns: 1fr; gap: 0.6rem; } .st-sh { max-height: 130px; } }
 </style>
 <link rel="stylesheet" href="assets/cradle.css" />
 </head>
 <body>
 
 <nav class="nav scrolled">
-  <a href="writer.html" class="nav-logo" title="Weaver's Cradle"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="ce">ce</span></a>
+  <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix">sea</span></a>
   <div class="nav-links">
-    <a href="index.html">← Per Sea</a>
-    <a href="index.html#about">About</a>
-    <a href="index.html#research">Research</a>
-    <a href="index.html#gallery">Gallery</a>
-    <a href="index.html#writing">Writing</a>
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Projects</a>
+    <a href="papers.html">Papers</a>
+    <a href="cv.html">CV</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writer.html" class="active" aria-current="page">Creative</a>
     <a href="index.html#contact" class="cv">Contact</a>
   </div>
   <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -244,17 +259,14 @@ body { background: var(--deep-sea); }
 <header class="w-hero">
   <div class="w-hero-inner">
     <div class="w-hero-lead">
-      <div class="w-back"><a href="index.html" class="backlink">← back to per sea</a></div>
-      <div class="w-kicker" data-reveal="up">Writing &amp; Ideas · the humanities side</div>
-      <div class="w-title-wrap">
+            <div class="w-title-wrap">
         <h1 class="w-title" id="cradleTitle" data-reveal="up" data-delay="80" title="give it a tug">Weaver<span class="w-apos">&rsquo;<span class="silk-drop" id="silkDrop" aria-hidden="true"><span class="silk-thread"></span><img loading="lazy" decoding="async" class="silk-worm" src="assets/img/silkworm.png" alt="" draggable="false" /></span></span>s <em>Cradle</em><span class="w-hint">tug me</span></h1>
       </div>
-      <p class="w-tagline" data-reveal="up" data-delay="160">Shards of words create a kaleidoscope of stories.</p>
-      <div class="w-langs" data-reveal="up" data-delay="240">Writes in <b>Russian</b> &amp; <b>English</b> · studying <b>Japanese</b> &amp; <b>Arabic</b> · <b>Ukrainian</b></div>
+      <p class="w-tagline">Poems and stories, in English and Russian.</p>
     </div>
     <figure class="w-epi" data-reveal="up" data-delay="320">
       <blockquote class="w-epi-quote">For as the silkworm weaves the threads<br />Of the <span class="em">cradle</span> where its breathing ends,<br />So too the poet with each line refined<br />May find <span class="em">demise</span> in the words intertwined.</blockquote>
-      <figcaption class="w-epi-src">— from <a href="poem.html?p=weavers-demise"><em>Weaver&rsquo;s Demise</em></a><span class="w-epi-tag">the poem this section is named for</span></figcaption>
+      <figcaption class="w-epi-src">from <a href="poem.html?p=weavers-demise"><em>Weaver&rsquo;s Demise</em></a><span class="w-epi-tag">the poem this page is named after</span></figcaption>
     </figure>
   </div>
 </header>
@@ -262,17 +274,24 @@ body { background: var(--deep-sea); }
 <!-- ATMOSPHERE -->
 <figure class="w-photo" data-reveal="up">
   <img loading="lazy" decoding="async" src="assets/img/cradle-fan.jpg" alt="The author at dusk in a red dress, holding a painted fan, warm window-lights blurred in the field behind her." />
-  <figcaption>Between the <span class="em">cradle</span> and the coffin, a thread.</figcaption>
 </figure>
 
 <!-- MEANING -->
 <section class="w-meaning">
   <div class="wrap">
-    <div class="silk-poem-lg" data-reveal="right" style="text-wrap:pretty;">The silkworm <span style="color:var(--aqua);">weaves</span> its cocoon<span style="white-space:nowrap;">&mdash;a <span style="color:var(--amber);">cradle</span>&mdash;</span>not knowing if it&rsquo;ll turn into a coffin.</div>
-    <div data-reveal="left">
-      <p>The name <b>Weaver's Cradle</b> reads first as a beginning — the cradle where ideas, stories, and creativity are born. Yet the cocoon a silkworm spins is its cradle <i>and</i>, in sericulture, the place it never leaves. The same object holds opposite roles; the tragedy stays folded inside the image, for the reader to discover. Creation that already contains its ending — beauty made through sacrifice.</p>
-      <p style="margin-top:1.2rem;">I'm a bilingual writer — Russian and English — who moved to the U.S. at fifteen. My work ranges from poetry and music to short stories and novels, in both languages, with Japanese and Arabic on the way. This is where the science sets down its instruments and the writing picks&nbsp;up.</p>
-    </div>
+    <p>A silkworm&rsquo;s cocoon is its cradle, and in silk making it&rsquo;s also the place it never leaves. The name comes from that, and from the poem above. I&rsquo;ve been writing in Russian and English since 2016.</p>
+  </div>
+</section>
+
+<!-- STEKLO -->
+<section class="st-in">
+  <div class="wrap">
+    <a class="st-pane" href="steklo.html">
+      <svg class="st-sh" viewBox="0 0 400 300" aria-hidden="true"><g fill-opacity=".34" stroke="#fff" stroke-opacity=".8"><path class="f1" d="M60 60l54-30 28 52-46 34z" fill="#7fd3ff"/><path class="f2" d="M190 40l62 18-20 60-48-10z" fill="#a98bff"/><path class="f3" d="M300 70l48 34-30 48-44-22z" fill="#ff7a8a"/><path class="f2" d="M96 160l50 8-8 58-56-14z" fill="#ffb86b"/><path class="f1" d="M210 160l64 24-34 58-52-32z" fill="#8ff0a4"/><path class="f3" d="M320 200l40 14-12 44-42-16z" fill="#7fd3ff"/></g></svg>
+      <div><h2>Steklo <span>Стекло, &ldquo;glass&rdquo;</span></h2>
+      <p>A fantasy series I&rsquo;ve been working on since 2016. It has its own page.</p>
+      <span class="st-go">Open Steklo &rarr;</span></div>
+    </a>
   </div>
 </section>
 
@@ -281,8 +300,7 @@ body { background: var(--deep-sea); }
   <div class="wrap">
     <div class="lib-head">
       <div>
-        <div class="eyebrow w-accent" data-reveal="up" style="color:var(--amber);">The Library</div>
-        <h2 class="section-title" data-reveal="up" style="margin-top:0.8rem;">Everything, on one shelf.</h2>
+        <h2 class="section-title" data-reveal="up" style="margin-top:0.8rem;">Library</h2>
       </div>
       <div class="view-toggle" data-reveal="up">
         <button class="vt active" data-view="grid" aria-label="Grid view"><span></span><span></span><span></span><span></span> Cards</button>
@@ -293,7 +311,6 @@ body { background: var(--deep-sea); }
       <button class="tab active" data-filter="all">All</button>
       <button class="tab" data-filter="poetry">Poetry</button>
       <button class="tab" data-filter="prose">Prose</button>
-      <button class="tab" data-filter="songs">Songs</button>
       <button class="tab" data-filter="academic">Academic</button>
       <button class="tab" data-filter="translations">Translations</button>
     </div>
@@ -309,7 +326,6 @@ body { background: var(--deep-sea); }
         <option value="all">All languages</option>
         <option value="en">English only</option>
         <option value="ru">Russian only</option>
-        <option value="ja">Japanese only</option>
         <option value="mixed">Bilingual / mixed</option>
       </select>
       <span class="sortbar-label" style="margin-left:0.4rem;">Sort</span>
@@ -333,7 +349,7 @@ body { background: var(--deep-sea); }
             <h3>A Bird and A Star</h3>
             <div class="work-status">Sci-fi · Space Club Pick Award, Temple University, Japan Campus</div>
             <p class="excerpt italic">"When the stars set themselves in a pattern, people desperately try to find a sign. But in the process, something gets irrevocably lost."</p>
-            <p class="excerpt">Two students in a small Tokyo library trace the convergence points where the universe leaks its energy — and one of them is not what she seems.</p>
+            <p class="excerpt">Two students in a small Tokyo library trace the convergence points where the universe leaks its energy, and one of them is not what she seems.</p>
             <div class="work-foot">Read the full story →</div>
           </div>
         </div>
@@ -341,42 +357,19 @@ body { background: var(--deep-sea); }
 
       <!-- POETRY — rendered from assets/poems.js, inserted right after the feature card -->
 
-      <!-- PROSE -->
-      <article class="work" data-cat="prose" data-lang="mixed" data-date="" data-title="My Japanese Shenanigans">
-        <h3>私の日本の珍道中<br /><span style="font-size:1rem; color:var(--pale); font-weight:500;">My Japanese Shenanigans</span></h3>
-        <div class="work-status">Planned · autobiographical, comic format</div>
-        <p class="excerpt">A planned collection of autobiographical short stories — awkward, fun, comical, sweet adventures in Japan, told simply.</p>
-        <div class="work-foot">In the works →</div>
-      </article>
-
-      <article class="work" data-cat="prose" data-lang="mixed" data-date="" data-title="Novels-in-progress">
-        <h3>Novels-in-progress</h3>
-        <div class="work-status">Long-form · slow-cooked between semesters</div>
-        <p class="excerpt"><span class="todo">[Owner: add a working title + 2–3 sentence logline when ready]</span></p>
-        <div class="work-foot">Coming →</div>
-      </article>
-
-      <article class="work" data-cat="prose" data-lang="en" data-date="" data-title="Essays and Non-Fiction">
-        <h3>Essays &amp; Non-Fiction</h3>
-        <div class="work-status">Reflective pieces</div>
-        <p class="excerpt"><span class="todo">[Owner: add pieces — or fold conservation writing in here]</span></p>
-        <div class="work-foot">Coming →</div>
-      </article>
-
-      <!-- SONGS -->
-      <article class="work" data-cat="songs" data-lang="mixed" data-date="" data-title="Lyrics and Music">
-        <h3>Lyrics &amp; Music</h3>
-        <div class="work-status">Words written to be sung · flute on the side</div>
-        <p class="excerpt"><span class="todo">[Owner: select a few lyrics, or embed audio/video links]</span></p>
-        <div class="work-foot">Listen →</div>
-      </article>
-
       <!-- ACADEMIC -->
+      <a class="work" href="essay-surviving-sea.html" data-cat="academic" data-lang="en" data-date="2024" data-title="Surviving the Sea of Homogeneity">
+        <div class="work-top"><div class="work-badges"><span class="badge cat">Research</span><span class="badge lang">English</span></div></div>
+        <h3>Surviving the Sea of Homogeneity</h3>
+        <p class="excerpt">Ryukyuan and Ainu culture in Okinawa and Hokkaido.</p>
+        <div class="work-foot">Read →</div>
+      </a>
+
       <a class="work" href="essay-garden-of-women.html" data-cat="academic" id="academic-anchor" data-lang="en" data-date="2026" data-title="A Garden of Women">
         <div class="work-top"><div class="work-badges"><span class="badge cat">Honors thesis</span><span class="badge lang">English</span></div></div>
         <h3>A Garden of Women</h3>
         <div class="work-status">East Asian Languages &amp; Cultures · May 2026</div>
-        <p class="excerpt">How <em>The Apothecary Diaries</em> rewrites the “poison woman” — reading Maomao and Shisui as figures who turn dosage, disguise, and quiet networks into forms of female agency.</p>
+        <p class="excerpt">Female agency and the “poison woman” in <em>The Apothecary Diaries</em>.</p>
         <div class="work-foot">Read the thesis →</div>
       </a>
 
@@ -384,31 +377,28 @@ body { background: var(--deep-sea); }
         <div class="work-top"><div class="work-badges"><span class="badge cat">Senior thesis</span><span class="badge lang">English</span></div></div>
         <h3>Flowers for Sale</h3>
         <div class="work-status">Japanese Language &amp; Culture · December 2025</div>
-        <p class="excerpt">Petals, poisons, and female agency in <em>The Apothecary Diaries</em> — how the hanamachi and the palace cultivate women like flowers, and how one apothecary survives by knowing when not to bloom.</p>
+        <p class="excerpt">How the women of <em>The Apothecary Diaries</em> are treated like flowers.</p>
         <div class="work-foot">Read the thesis →</div>
       </a>
-
-      <article class="work" data-cat="academic" data-lang="en" data-date="2024" data-title="Surviving the Sea of Homogeneity">
-        <h3>Surviving the Sea of Homogeneity</h3>
-        <div class="work-status">Richter Scholar · Okinawa, Hokkaido, Hawaii</div>
-        <p class="excerpt">Ryukyuan and Ainu cultural preservation — fieldwork and reflection on the edges of Japan.</p>
-        <div class="work-foot"><a href="https://akseaa21.wixsite.com/richterproject" target="_blank" rel="noopener" style="color:inherit;">Interactive gallery ↗</a></div>
-      </article>
-
-      <article class="work" data-cat="academic" data-lang="en" data-date="" data-title="Lighthouse Reef Atoll">
-        <h3>Lighthouse Reef Atoll</h3>
-        <div class="work-status">ENV 391 individual study · in progress</div>
-        <p class="excerpt">Where the science and the writing meet — conservation prose grounded in the Belize fieldwork. <span style="color:var(--amber); font-style:italic;">Littoral truth.</span></p>
-        <div class="work-foot">Coming →</div>
-      </article>
 
     </div>
 
     <div class="lib-empty" id="libEmpty" hidden>
       <div class="le-mark">∅</div>
-      <p class="le-title">Nothing on this shelf — yet.</p>
+      <p class="le-title">Nothing here yet.</p>
       <p class="le-sub" id="leSub">No works match the current filters.</p>
       <button type="button" class="le-reset" id="leReset">Clear filters</button>
+    </div>
+  </div>
+</section>
+
+<!-- GAMES -->
+<section class="bg-dark cr-games">
+  <div class="wrap">
+    <h2 class="section-title">Games</h2>
+    <div class="lib-grid" style="margin-top:1.6rem">
+      <a class="work gm" href="project.html?p=inkling"><img loading="lazy" src="assets/img/game-inkling.jpg" alt="" /><h3>An Inkling</h3><p class="excerpt">A browser game about being a cuttlefish on a coral reef.</p><div class="work-foot">Open →</div></a>
+      <a class="work gm" href="project.html?p=slavic-trivia"><div class="gm-folk"></div><h3>Slavic folklore trivia</h3><p class="excerpt">Fifteen questions about Baba Yaga, Koschei and others, made in MATLAB.</p><div class="work-foot">Open →</div></a>
     </div>
   </div>
 </section>
@@ -436,19 +426,10 @@ body { background: var(--deep-sea); }
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-brand-row">
-      <img loading="lazy" decoding="async" class="foot-logo" src="assets/img/silkworm-mark.png" alt="Weaver's Cradle silkworm logo" />
-      <div>
-        <div class="foot-brand">Weaver's <span class="comma">Cradle</span></div>
-        <div class="foot-tag">the literary side of Avelina, per sea</div>
-      </div>
+      <img loading="lazy" decoding="async" class="foot-logo" src="assets/img/silkworm-mark-zoom.png" alt="" />
+      <div><div class="foot-brand">Weaver's <span class="comma">Cradle</span></div><div class="foot-tag">creative writing by Avelina Axonov</div></div>
     </div>
-    <nav class="foot-nav">
-      <a href="index.html">← Per Sea</a>
-      <a href="about.html">About</a>
-      <a href="index.html#research">Research</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="index.html#contact">Contact</a>
-    </nav>
+    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Projects</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
   </div>
 </footer>
 

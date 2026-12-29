@@ -12,7 +12,7 @@
   --aqua:        #C25A6E;   /* primary accent → rose-red (was teal)  */
   --aqua-bright: #DD7E8C;
   --aqua-dim:    rgba(194, 90, 110, 0.16);
-  --amber:       #CBA46A;   /* secondary highlight → warm antique gold */
+  --amber:       #E0B0A0;   /* secondary highlight → warm antique gold */
   --text-light:  #F4E7E5;
   --pale:        #CBA7AE;   /* muted mauve-rose */
   --pale-dim:    rgba(203, 167, 174, 0.20);
@@ -29,13 +29,13 @@
 /* re-tint the hardcoded teal/amber glows so nothing stays sea-green */
 .w-hero::before {
   background:
-    radial-gradient(120% 90% at 82% 12%, rgba(203,164,106,0.18), transparent 56%),
+    radial-gradient(120% 90% at 82% 12%, rgba(224,176,160,0.18), transparent 56%),
     radial-gradient(80% 70% at 8% 92%, rgba(194,90,110,0.14), transparent 60%) !important;
 }
-.s-hero::before  { background: radial-gradient(110% 70% at 82% 0%, rgba(203,164,106,0.14), transparent 55%) !important; }
+.s-hero::before  { background: radial-gradient(110% 70% at 82% 0%, rgba(224,176,160,0.14), transparent 55%) !important; }
 .es-hero::before { background: radial-gradient(110% 75% at 84% 0%, rgba(194,90,110,0.13), transparent 55%) !important; }
 
-.work.feature        { background: linear-gradient(135deg, rgba(203,164,106,0.09), rgba(194,90,110,0.05)) !important; }
+.work.feature        { background: linear-gradient(135deg, rgba(224,176,160,0.09), rgba(194,90,110,0.05)) !important; }
 .lib-grid.list .work.feature { background: rgba(194,90,110,0.06) !important; }
 .po-related a:hover  { background: rgba(194,90,110,0.12) !important; }
 .w-meaning           { background: rgba(194,90,110,0.05) !important; }
@@ -44,4 +44,9 @@
 .s-plate { box-shadow: 0 26px 60px -28px rgba(0,0,0,0.78) !important; }
 
 /* nav logo accent on the literary pages */
-.nav-logo .ce { color: var(--aqua); }
+.nav-logo .suffix { color: var(--text-light); }
+.nav.scrolled { background: rgba(22,7,9,0.86); }
+@media (max-width: 1024px) { .nav-links { background: rgba(22,7,9,0.98); } }
+.nav-links a.cv { color: #fff; }
+.foot-logo { filter: none; }
+

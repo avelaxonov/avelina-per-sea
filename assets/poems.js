@@ -52,7 +52,7 @@
 
     "weavers-demise": {
       title: "Weaver's Demise", lang: "en", date: "2024", year: 2024, kind: "Poem",
-      note: "The poem this section answers — a cradle, and its demise. Still unfolding.",
+      note: "The poem Weaver’s Cradle is named after.",
       text:
 `For as the silkworm weaves the threads
 Of the cradle where its breathing ends,

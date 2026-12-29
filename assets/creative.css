@@ -1,0 +1,56 @@
+/* ============================================================
+   CREATIVE (Weaver's Cradle) — daylight glass register.
+   Loaded after site.css on writer / poem / story pages.
+   Light frosted ground, soft prism pools, a few drifting shards.
+   Re-maps the shared palette so site.css components read light.
+   ============================================================ */
+:root {
+  --deep-sea:    #EEF1F4;   /* page ground */
+  --deep-sea-2:  #E2E8ED;   /* footer / wells */
+  --dark-teal:   #E6ECF0;
+  --aqua:        #3E5DA6;   /* accent */
+  --aqua-bright: #5674BE;
+  --aqua-dim:    rgba(62,93,166,0.16);
+  --amber:       #9A7428;   /* gold */
+  --text-light:  #16222B;   /* ink */
+  --pale:        #52616B;   /* muted ink */
+  --pale-dim:    rgba(22,34,43,0.13);
+  --cr-pane:     rgba(255,255,255,0.62);
+  --cr-edge:     rgba(255,255,255,0.92);
+  --cr-prism:    linear-gradient(90deg,#ff7a8a,#ffb86b,#ffe27a,#8ff0a4,#7fd3ff,#a98bff,#ff7ad1);
+  --c-otg:#A97A1F; --c-osk:#3E5DA6; --c-obl:#6D52B0; --c-ost:#AA3954; --c-obr:#66727F;
+  --font-cr-display: 'Cormorant Garamond', 'Lora', Georgia, serif;
+  --font-cr-body: 'Spectral', 'Lora', Georgia, serif;
+}
+::selection { background: #BFE3EA; color: #16222B; }
+body {
+  background:
+    radial-gradient(55% 40% at 88% 0%, rgba(100,195,220,0.20), transparent 70%),
+    radial-gradient(45% 35% at 0% 28%, rgba(150,120,255,0.16), transparent 70%),
+    radial-gradient(40% 30% at 70% 70%, rgba(255,140,170,0.16), transparent 72%),
+    radial-gradient(40% 30% at 15% 95%, rgba(255,196,110,0.16), transparent 72%),
+    #EEF1F4;
+  background-attachment: fixed;
+  color: var(--text-light);
+}
+/* nav reads light here */
+.nav.scrolled { background: rgba(238,241,244,0.82); border-bottom-color: rgba(22,34,43,0.1); }
+.nav.scrolled::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--cr-prism); opacity: 0.45; }
+.nav-logo .dot { box-shadow: 0 0 8px rgba(62,93,166,0.5); }
+@media (max-width: 1024px) { .nav-links { background: rgba(238,241,244,0.98); } }
+.nav-links a.cv { color: #fff; }
+.site-foot { background: #E2E8ED; }
+.backlink { color: var(--aqua); }
+
+/* drifting shards canvas (assets/shards.js) */
+#shards { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+body > *:not(#shards):not(.nav):not(.lightbox):not(.poem-overlay):not(.psg-overlay):not(.fun-bubble) { position: relative; z-index: 1; }
+
+/* glass pane */
+.cr-pane { background: var(--cr-pane); border: 1px solid rgba(22,34,43,0.1); border-radius: 6px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 1px 0 var(--cr-edge) inset, 0 18px 40px -30px rgba(22,34,43,0.35); }
+
+/* long-form text on these pages */
+.poem-body .stanza, .poem-also .stanza, .po-body .stanza, .po-also .stanza { color: #1E2A33 !important; font-family: var(--font-cr-body) !important; }
+.poem-body .interject, .poem-body .echo, .poem-body .hl, .poem-also .hl, .poem-body .spoiler.revealed { color: #8A6420 !important; }
+.poem-body .spoiler::after { color: #8A6420 !important; }
+.poem-note, .po-note { background: var(--cr-pane) !important; color: #3D4B55 !important; border-left-color: var(--amber) !important; }

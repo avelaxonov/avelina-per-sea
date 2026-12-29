@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Project — Avelina, per sea</title>
+<title>Project | Avelina, per sea</title>
 <link rel="icon" type="image/png" href="assets/logo.png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -26,7 +26,7 @@
 .p-list li { position: relative; padding-left: 1.4rem; margin-bottom: 0.7rem; color: var(--text-light); opacity: 0.88; font-size: 0.98rem; }
 .p-list li::before { content: "—"; position: absolute; left: 0; color: var(--aqua); }
 .p-list li em { color: var(--amber); font-style: italic; }
-.spec-card { border: 1px solid var(--pale-dim); border-radius: 6px; background: rgba(168,206,206,0.03); padding: 1.6rem 1.7rem; position: sticky; top: 100px; }
+.spec-card { border: 1px solid var(--pale-dim); border-radius: 6px; background: rgba(180,196,216,0.03); padding: 1.6rem 1.7rem; position: sticky; top: 100px; }
 .spec-card h4 { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--aqua); margin-bottom: 1.2rem; }
 .spec-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; padding: 0.7rem 0; border-top: 1px solid var(--pale-dim); }
 .spec-row:first-of-type { border-top: none; }
@@ -34,12 +34,15 @@
 .spec-row .sv { font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-light); text-align: right; }
 .spec-links { margin-top: 1.4rem; display: flex; flex-direction: column; gap: 0.6rem; }
 .spec-links a { font-family: var(--font-mono); font-size: 0.76rem; color: var(--aqua); border: 1px solid var(--aqua-dim); border-radius: 4px; padding: 0.6rem 0.8rem; display: flex; justify-content: space-between; transition: background 0.2s, border-color 0.2s; }
-.spec-links a:hover { background: rgba(107,191,190,0.08); border-color: var(--aqua); }
+.spec-links a:hover { background: rgba(157,191,224,0.08); border-color: var(--aqua); }
 .p-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
 .p-gallery .imgframe, .p-gallery .photo-ph { aspect-ratio: 4/3; border-radius: 5px; overflow: hidden; cursor: pointer; }
 .p-gallery .imgframe img { transition: transform 0.5s var(--ease-out); }
 .p-gallery .imgframe:hover img { transform: scale(1.05); }
 .p-figures { display: grid; gap: 1.4rem; margin-top: 1.5rem; }
+.p-figures.compact { gap: 1.6rem; }
+.p-figures.compact .p-figure { max-width: 560px; margin-left: auto; margin-right: auto; width: 100%; }
+.p-figures.compact .p-figcap { text-align: center; }
 .p-figure { border: 1px solid var(--pale-dim); border-radius: 7px; overflow: hidden; background: var(--deep-sea-2); cursor: pointer; transition: border-color 0.25s, transform 0.25s; }
 .p-figure:hover { border-color: var(--aqua); transform: translateY(-2px); }
 .p-figimg { background: #fff; }
@@ -52,26 +55,77 @@
 .p-code-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.9rem; }
 .p-code-actions { display: flex; gap: 0.6rem; }
 .p-code-actions a, .p-code-actions button { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.04em; color: var(--aqua); border: 1px solid var(--aqua-dim); border-radius: 4px; padding: 0.45rem 0.8rem; cursor: pointer; background: transparent; transition: background 0.2s, border-color 0.2s; }
-.p-code-actions a:hover, .p-code-actions button:hover { background: rgba(107,191,190,0.08); border-color: var(--aqua); }
-.p-codebox { border: 1px solid var(--pale-dim); border-radius: 8px; background: #081d1f; max-height: 560px; overflow: auto; }
-.p-codebox pre { margin: 0; padding: 1.3rem 1.5rem; font-family: var(--font-mono); font-size: 0.76rem; line-height: 1.65; color: #cfe3e1; white-space: pre; tab-size: 4; }
+.p-code-actions a:hover, .p-code-actions button:hover { background: rgba(157,191,224,0.08); border-color: var(--aqua); }
+.p-codebox { border: 1px solid var(--pale-dim); border-radius: 8px; background: #0E1B2E; max-height: 560px; overflow: auto; }
+.p-codebox pre { margin: 0; padding: 1.3rem 1.5rem; font-family: var(--font-mono); font-size: 0.76rem; line-height: 1.65; color: #D5E0EC; white-space: pre; tab-size: 4; }
 .p-code-meta { font-family: var(--font-mono); font-size: 0.7rem; color: var(--pale); margin-top: 0.7rem; letter-spacing: 0.04em; }
-.p-paper { margin-top: 2.4rem; border: 1px solid var(--aqua-dim); border-left: 3px solid var(--aqua); border-radius: 6px; background: rgba(107,191,190,0.05); padding: 1.3rem 1.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.4rem; justify-content: space-between; }
+.p-paper { margin-top: 2.4rem; border: 1px solid var(--aqua-dim); border-left: 3px solid var(--aqua); border-radius: 6px; background: rgba(157,191,224,0.05); padding: 1.3rem 1.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.4rem; justify-content: space-between; }
 .p-paper p { font-size: 0.98rem; color: var(--text-light); opacity: 0.92; margin: 0; max-width: 48ch; }
 .p-paper .pp-status { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.06em; color: var(--amber); margin-top: 0.4rem; }
+/* light reading surface for the project body */
+.pj-paper { --ink:#1F2733; --ink-soft:#56606F; --rule:rgba(31,39,51,0.14); --acc:#2F5D8F; background:#F7F8FA; color:var(--ink); }
+.pj-paper .p-overview p { font-family: var(--font-serif); font-size: clamp(1.05rem,1.6vw,1.15rem); line-height: 1.75; color: var(--ink); opacity: 1; }
+.pj-paper .p-overview p em, .pj-paper .p-overview p b { color: var(--ink); }
+.pj-paper .p-h3 { color: var(--ink); }
+.pj-paper .p-list li { color: var(--ink); opacity: 1; }
+.pj-paper .p-list li::before { color: var(--acc); }
+.pj-paper .p-list li em { color: #A64A36; }
+.pj-paper .spec-card { background: #fff; border-color: var(--rule); }
+.pj-paper .spec-card h4 { color: var(--acc); }
+.pj-paper .spec-row { border-top-color: var(--rule); }
+.pj-paper .spec-row .sk { color: var(--ink-soft); }
+.pj-paper .spec-row .sv { color: var(--ink); }
+.pj-paper .spec-links a { color: var(--acc); border-color: rgba(47,93,143,0.3); }
+.pj-paper .spec-links a:hover { background: rgba(47,93,143,0.06); border-color: var(--acc); }
+.pj-paper .p-figure { background: #fff; border-color: var(--rule); }
+.pj-paper .p-figure:hover { border-color: var(--acc); }
+.pj-paper .p-figcap { color: var(--ink-soft); font-family: var(--font-body); font-size: 0.85rem; }
+.pj-paper .p-figcap b { color: var(--ink); }
+.pj-paper .p-gallery .imgframe { border: 1px solid var(--rule); }
+.pj-paper .photo-ph { background: repeating-linear-gradient(45deg, rgba(27,37,51,0.04) 0 12px, rgba(27,37,51,0.07) 12px 24px), #E9EDF2; border-color: rgba(27,37,51,0.18); color: #6b6062; }
+.pj-paper .p-paper { background: #fff; border-color: var(--rule); border-left-color: var(--acc); }
+.pj-paper .p-paper p { color: var(--ink); }
+.pj-paper .p-paper .pp-status { color: #A64A36; }
+.pj-paper .p-paper .btn-ghost { color: var(--ink-soft); border-color: var(--rule); }
+.pj-paper .p-pun { color: #A64A36; }
+.pj-paper .p-code-actions a, .pj-paper .p-code-actions button { color: var(--acc); border-color: rgba(47,93,143,0.3); }
+.pj-paper .p-code-meta { color: var(--ink-soft); }
+.pj-paper .backlink { color: var(--acc); }
+.pj-paper .btn-ghost { color: var(--ink); border-color: var(--rule); }
+.pj-paper .btn-ghost:hover { border-color: var(--acc); color: var(--acc); }
+.pj-paper .p-foot-nav { border-top-color: var(--rule) !important; }
 @media (max-width: 880px) { .p-body { grid-template-columns: 1fr; } .spec-card { position: static; } .p-gallery { grid-template-columns: repeat(2,1fr); } }
+.p-title { font-size: clamp(2.3rem, 6vw, 4.2rem); letter-spacing: -0.02em; line-height: 1.05; }
+.p-genus, .spec-card h4, .spec-row .sk, .spec-row .sv, .spec-links a, .p-figcap { font-family: var(--font-body); text-transform: none; letter-spacing: 0; font-size: 0.92rem; } .p-genus { color: var(--pale); margin-top: 1.2rem; }
+.pj-paper .p-overview p { font-family: var(--font-body); font-size: 1.06rem; line-height: 1.7; } .p-overview a { color: #2F5D8F; border-bottom: 1px solid rgba(47,93,143,0.35); }
+.p-figures.compact .p-figimg img { max-height: 520px; object-fit: contain; }
+.p-list li::before { content: "\2022"; }
 </style>
+
+<!-- social share -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://avelaxonov.github.io/avelina-per-sea/project.html" />
+<meta property="og:site_name" content="Avelina, per sea" />
+<meta property="og:title" content="Project | Avelina, per sea" />
+<meta property="og:description" content="Avelina Axonov. Marine science, underwater cameras and sensors." />
+<meta property="og:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Project | Avelina, per sea" />
+<meta name="twitter:description" content="Avelina Axonov. Marine science, underwater cameras and sensors." />
+<meta name="twitter:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
 </head>
 <body>
 
 <nav class="nav scrolled">
   <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix">sea</span></a>
   <div class="nav-links">
-    <a href="index.html">← Per Sea</a>
-    <a href="index.html#about">About</a>
-    <a href="index.html#research">Research</a>
-    <a href="index.html#gallery">Gallery</a>
-    <a href="index.html#writing">Writing</a>
+    <a href="index.html">Home</a>
+    <a href="portfolio.html" class="active" aria-current="page">Projects</a>
+    <a href="papers.html">Papers</a>
+    <a href="cv.html">CV</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writer.html">Creative</a>
     <a href="index.html#contact" class="cv">Contact</a>
   </div>
   <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -83,20 +137,20 @@
     <div class="p-genus" id="pGenus"></div>
     <h1 class="p-title" id="pTitle"></h1>
     <p class="p-tagline" id="pTagline"></p>
-    <div class="p-badges" id="pBadges"></div>
+    
   </div>
 </header>
 
-<section class="bg-dark" style="padding-top:0;">
-  <div class="wrap" style="padding-top:1rem;">
+<section class="pj-paper">
+  <div class="wrap" style="padding-top:clamp(2.6rem,6vw,4rem);">
     <div class="p-body">
       <div class="p-overview" data-reveal="up">
         <div id="pOverview"></div>
-        <h3 class="p-h3" id="pHighlightsTitle" style="display:none;">Highlights</h3>
+        <h3 class="p-h3" id="pHighlightsTitle" style="display:none;">Details</h3>
         <ul class="p-list" id="pHighlights"></ul>
         <h3 class="p-h3" id="pFiguresTitle" style="display:none;">Figures</h3>
         <div class="p-figures" id="pFigures"></div>
-        <h3 class="p-h3" id="pDocTitle">Documentation</h3>
+        <h3 class="p-h3" id="pDocTitle">Photos</h3>
         <div class="p-gallery" id="pGallery"></div>
         <div id="pPaper"></div>
         <div id="pCodeWrap"></div>
@@ -104,16 +158,16 @@
       </div>
       <aside data-reveal="left">
         <div class="spec-card">
-          <h4>Specs</h4>
+          <h4>At a glance</h4>
           <div id="pSpecs"></div>
           <div class="spec-links" id="pLinks"></div>
         </div>
       </aside>
     </div>
 
-    <div style="margin-top:5rem; padding-top:2rem; border-top:1px solid var(--pale-dim);" class="p-foot-nav">
+    <div style="margin-top:5rem; padding-top:2rem; border-top:1px solid rgba(31,39,51,0.14);" class="p-foot-nav">
       <a href="portfolio.html" class="backlink">← back to all projects</a>
-      <a href="index.html#contact" class="btn btn-ghost">Questions about this build →</a>
+      <a href="index.html#contact" class="btn btn-ghost">Questions? Contact me</a>
     </div>
   </div>
 </section>
@@ -121,18 +175,10 @@
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-brand-row">
-      <img loading="lazy" decoding="async" class="foot-logo" src="assets/logo.png" alt="Avelina, per sea logo" />
-      <div>
-        <div class="foot-brand">Avelina<span class="comma">,</span> per sea</div>
-        <div class="foot-tag">Sensor and sensibility.</div>
-      </div>
+      <img loading="lazy" decoding="async" class="foot-logo" src="assets/logo.png" alt="" />
+      <div><div class="foot-brand">Avelina<span class="comma">,</span> per sea</div><div class="foot-tag">Avelina Axonov</div></div>
     </div>
-    <nav class="foot-nav">
-      <a href="index.html">← Per Sea</a>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="writer.html">Writing</a>
-    </nav>
+    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Projects</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
   </div>
 </footer>
 
@@ -140,168 +186,537 @@
 <script src="assets/game.js"></script>
 <script>
 var PROJECTS = {
+  "red-herring": {
+  "kind": "Independent research, 2026",
+  "title": "Red Herring",
+  "tagline": "A baited drop camera with white, red and far-red lights.",
+  "overview": [
+    "Red light fades out in the first few meters of water, so many deep-sea animals are thought not to see it well. That is why deep cameras often film under red light. How animals react seems to depend on the species, and I wanted to compare a few colors around the same bait.",
+    "Red Herring is a small aluminum frame with a camera in the middle and a light pod on each side, all pointing down at a bait canister. It is lowered by hand on a marked rope and sits on the bottom for about 90 minutes while the lights change color. Then I compare what shows up under each one.",
+    "I built it in fall 2026 and took it to the Antarctic Peninsula that December. The idea of a deep baited camera came from my advisor, Dr. Miles Silman. I'm still sorting everything from the trip, so there are no results here yet."
+  ],
+  "highlights": [
+    "Two light pods, each with 2 white, 2 red (660 nm) and 3 far-red (730 nm) LEDs",
+    "An Arduino in each pod runs the light program on its own",
+    "Camera housing with an Insta360 Ace Pro 2 and a full-spectrum camera that can record far-red",
+    "Frame is about 40 × 84 cm, with a dive weight on a chain below",
+    "Planned drop depth around 150 m. The current acrylic windows limit it to 300 m",
+    "Funded by a URECA Open Opportunity Grant from Wake Forest"
+  ],
+  "specs": [
+    [
+      "Type",
+      "Baited drop camera"
+    ],
+    [
+      "Lights",
+      "White, 660 nm, 730 nm"
+    ],
+    [
+      "Drop time",
+      "About 90 minutes"
+    ],
+    [
+      "Planned depth",
+      "About 150 m"
+    ],
+    [
+      "Window limit",
+      "300 m"
+    ],
+    [
+      "Advisor",
+      "Dr. Miles Silman"
+    ]
+  ],
+  "figuresTitle": "How it works",
+  "figuresSmall": true,
+  "figures": [
+    {
+      "src": "assets/img/red-herring/light-program.svg",
+      "cap": "The light program. Each color runs once early in the drop, when the bait smell is strongest, and once late."
+    },
+    {
+      "src": "assets/img/red-herring/rig-diagram.png",
+      "cap": "The rig from the front."
+    },
+    {
+      "src": "assets/img/red-herring/pod-diagram.png",
+      "cap": "Inside one light pod."
+    }
+  ],
+  "media": [
+    {
+      "src": "assets/img/red-herring/pods-farred.jpg",
+      "cap": "The finished rig from below"
+    },
+    {
+      "src": "assets/img/red-herring/rig-white-red.jpg",
+      "cap": "Testing white and red at home"
+    },
+    {
+      "src": "assets/img/red-herring/rig-red.jpg",
+      "cap": "Both pods on red"
+    },
+    {
+      "src": "assets/img/red-herring/led-plate.jpg",
+      "cap": "Laying out the LEDs"
+    },
+    {
+      "src": "assets/img/red-herring/led-wired.jpg",
+      "cap": "LED plate, wired"
+    },
+    {
+      "src": "assets/img/red-herring/driver-board.jpg",
+      "cap": "LED driver board"
+    },
+    {
+      "src": "assets/img/red-herring/pod-window.jpg",
+      "cap": "Pod window with the lenses in"
+    }
+  ],
+  "links": [
+    [
+      "The Antarctica trip",
+      "project.html?p=antarctica"
+    ],
+    [
+      "Towed camera",
+      "project.html?p=balistes"
+    ]
+  ]
+},
+  "antarctica": {
+  "kind": "Fieldwork, December 2026",
+  "title": "Antarctic Peninsula",
+  "tagline": "Two camera projects from the MV Ushuaia.",
+  "overview": [
+    "In December 2026 I went to the Antarctic Peninsula with a Wake Forest course, CGS 170, from Ushuaia across the Drake Passage. I brought two camera systems with me.",
+    "The first is <a href=\"project.html?p=red-herring\">Red Herring</a>, a baited camera lowered from the ship to compare white, red and far-red light. The second is <a href=\"project.html?p=balistes\">Balistes</a>, a camera towed behind a Zodiac to film the shallow seafloor. It is the same housing we used on the reef in Belize, so part of the question was how well it works somewhere completely different.",
+    "I'm back and still sorting everything. Photos, video and what I found will go here.",
+    "Thank you to the officers, crew and expedition team of the MV Ushuaia for all their help."
+  ],
+  "highlights": [
+    "Red Herring: 90-minute light program, planned for around 150 m",
+    "Balistes: slow Zodiac tows, video with a depth log"
+  ],
+  "specs": [
+    [
+      "Course",
+      "CGS 170, Wake Forest"
+    ],
+    [
+      "Dates",
+      "December 19 to 29, 2026"
+    ],
+    [
+      "Ship",
+      "MV Ushuaia"
+    ],
+    [
+      "Status",
+      "Sorting data"
+    ]
+  ],
+  "media": [
+    {
+      "src": "assets/img/red-herring/pods-farred.jpg",
+      "cap": "Red Herring before the trip"
+    },
+    {
+      "src": "assets/img/red-herring/rig-red.jpg",
+      "cap": "Light test at home"
+    }
+  ],
+  "links": [
+    [
+      "Red Herring",
+      "project.html?p=red-herring"
+    ],
+    [
+      "Balistes",
+      "project.html?p=balistes"
+    ],
+    [
+      "Holothuria",
+      "project.html?p=holothuria"
+    ]
+  ]
+},
   "balistes": {
-    genus: "Balistes — the triggerfish genus",
-    title: "Balistes",
-    tagline: "A hydrodynamic, boat-towed underwater camera housing for seafloor transect imaging.",
-    badges: [["Camera housing","live"],["Field-tested · Belize",""],["First-author paper, 2026",""]],
-    overview: [
-      "Balistes is a custom underwater camera housing designed to be towed behind a boat, holding cameras steady and level while capturing continuous imagery of the seafloor along ecological transects.",
-      "I designed and fabricated the housing, evaluated candidate camera systems through signal-to-noise and contrast testing for long-duration underwater imaging, and deployed and field-tested the rig at Lighthouse Reef Atoll, Belize. A next-generation modular version is in progress to improve manufacturability."
+  "kind": "Underwater camera housing",
+  "title": "Balistes",
+  "tagline": "A camera housing towed behind a boat to film the seafloor.",
+  "overview": [
+    "Balistes is a 3D-printed housing that holds a camera steady while a small boat tows it. The camera films the bottom in a straight line, called a transect, so you can count what lives there and compare places.",
+    "I designed it with Madison DiGirolamo, a master's student at the time, in Dr. Kyle Luthy's engineering lab, together with Dr. Miles Silman's biology lab. We tested it on Lighthouse Reef Atoll in Belize. In December 2026 I also ran transects with it from a Zodiac in Antarctica.",
+    "It's named after a triggerfish."
+  ],
+  "highlights": [
+    "Compared compact and DSLR cameras for long underwater recordings",
+    "Orange markers in the frame help work out the scale of the photos",
+    "Pairs with the <a href=\"project.html?p=holothuria\">Holothuria</a> depth logger",
+    "A paper about the housing, Tow and Tell, is in progress"
+  ],
+  "specs": [
+    [
+      "Use",
+      "Seafloor transects"
     ],
-    highlights: [
-      "Hydrodynamic tow body — tracks straight and stable behind a moving boat",
-      "Camera systems evaluated via signal-to-noise and contrast testing for long-duration imaging",
-      "Orange scale markers in frame enable photogrammetric scaling of benthic photos",
-      "Deployed and field-tested at Lighthouse Reef Atoll, Belize",
-      "Next-generation modular housing in development for manufacturability",
-      "Subject of the forthcoming first-author paper <em>\u201CTow and Tell\u201D</em> (summer 2026)"
+    [
+      "Towed by",
+      "Small boat or Zodiac"
     ],
-    specs: [["Application","Benthic transect imaging"],["Platform","Boat-towed"],["Imaging","Long-duration underwater"],["Scaling","Marker / laser dots"],["Field site","Lighthouse Reef, Belize"],["Paper","\u201CTow and Tell\u201D (2026)"]],
-    media: [
-      {src:"assets/img/reef-wide.jpg", cap:"Transect view — housing markers in frame"},
-      {src:"assets/img/diver-h.jpg", cap:"Deployment at depth"},
-      {ph:"[ PHOTO ] housing assembly"}
+    [
+      "Made by",
+      "3D printing"
     ],
-    links: [["Balistes Scale Tool →","project.html?p=balistes-scale"]],
-    paper: { text: "The camera-housing system is the subject of my forthcoming first-author paper, “Tow and Tell.” To learn more about the build and its applications, read the paper.", status: "Forthcoming — summer 2026" },
-    pun: "Tow and tell."
-  },
+    [
+      "Used in",
+      "Belize, Antarctica"
+    ],
+    [
+      "Paper",
+      "In progress"
+    ]
+  ],
+  "media": [
+    {
+      "src": "assets/img/reef-wide.jpg",
+      "cap": "View from the housing, with the orange markers"
+    },
+    {
+      "src": "assets/img/diver-h.jpg",
+      "cap": "Diving in Belize"
+    }
+  ],
+  "links": [
+    [
+      "Photo scaling tool",
+      "project.html?p=balistes-scale"
+    ],
+    [
+      "Antarctica trip",
+      "project.html?p=antarctica"
+    ]
+  ]
+},
   "holothuria": {
-    genus: "Holothuria — the sea cucumber genus",
-    title: "Holothuria",
-    tagline: "A waterproof, PCB-based depth sensor and data recorder, deployed in Belize.",
-    badges: [["Depth sensor · PCB","live"],["Deployed · Belize",""]],
-    overview: [
-      "Holothuria is a waterproof depth sensor and data recorder built around a custom PCB. Like its namesake on the seafloor, it sits quietly and records — logging depth and pressure data through long underwater deployments.",
-      "I designed the PCB and the waterproof housing, and deployed the unit during reef fieldwork at Lighthouse Reef Atoll, Belize."
+  "kind": "Underwater depth sensor",
+  "title": "Holothuria",
+  "tagline": "A waterproof depth logger on a custom circuit board.",
+  "overview": [
+    "Holothuria records depth and pressure underwater. It rides along with the towed camera, so we know how deep each part of the video was.",
+    "I designed the circuit board and the waterproof housing, and used it on Lighthouse Reef Atoll in Belize. It's named after a sea cucumber, because it mostly sits there quietly."
+  ],
+  "highlights": [
+    "Custom circuit board for pressure and depth",
+    "Waterproof housing",
+    "Used with the towed camera in Belize"
+  ],
+  "specs": [
+    [
+      "Records",
+      "Depth and pressure"
     ],
-    highlights: [
-      "Custom PCB for pressure and depth data logging",
-      "Fully waterproof housing for extended submersion",
-      "Field-deployed alongside the Balistes camera transects in Belize",
-      "Part of a growing modular instrumentation family"
+    [
+      "Built on",
+      "Custom PCB"
     ],
-    specs: [["Function","Depth & pressure logging"],["Build","Custom PCB"],["Sealing","Waterproof housing"],["Deployment","Lighthouse Reef, Belize"],["Family","Reef instrumentation"]],
-    media: [{ph:"[ PHOTO ] Holothuria PCB"},{ph:"[ PHOTO ] waterproof housing"},{ph:"[ PHOTO ] deployment"}],
-    links: [["Underwater Instrumentation →","index.html#research"]],
-    paper: { text: "To learn more about its assembly and applications, read the paper — the build and deployment are written up there in full.", status: "Forthcoming — paper in progress" },
-    pun: ""
-  },
+    [
+      "Used in",
+      "Belize"
+    ]
+  ],
+  "media": [],
+  "links": [
+    [
+      "Towed camera",
+      "project.html?p=balistes"
+    ]
+  ]
+},
   "thermopod": {
-    genus: "Thermopod — heat + capsule",
-    title: "Thermopod",
-    tagline: "A heat-resistant capsule for drone-deployed wildfire data collection.",
-    badges: [["Thermal · Drone payload","live"]],
-    overview: ["Thermopod is a heat-resistant capsule housing an Arduino PCB, thermocouple sensors, and a datalogger — built to be carried by drone and dropped into hot zones to collect wildfire temperature data."],
-    highlights: ["Heat-resistant capsule design","Arduino PCB with thermocouple sensors","Onboard datalogging","Built for drone deployment"],
-    specs: [["Application","Wildfire data collection"],["Sensors","Thermocouples"],["Controller","Arduino PCB"],["Delivery","Drone-deployed"]],
-    media: [{ph:"[ PHOTO ] capsule"},{ph:"[ PHOTO ] PCB"},{ph:"[ PHOTO ] field test"}],
-    links: [],
-    pun: ""
-  },
+  "kind": "Senior capstone, 2025",
+  "title": "Thermopod",
+  "tagline": "A heat-resistant capsule for collecting wildfire data.",
+  "overview": [
+    "Thermopod carries thermocouples and a datalogger inside a heat-resistant shell. A drone lowers it to measure temperatures where people can't safely go.",
+    "It was part of our senior capstone, and I led the work on the capsule. It goes with the <a href=\"project.html?p=winchcraft\">drone winch</a>."
+  ],
+  "highlights": [
+    "Heat-resistant capsule",
+    "Arduino-based boards with thermocouples",
+    "Records data on board"
+  ],
+  "specs": [
+    [
+      "Use",
+      "Wildfire data"
+    ],
+    [
+      "Sensors",
+      "Thermocouples"
+    ],
+    [
+      "Controller",
+      "Arduino"
+    ],
+    [
+      "Mentor",
+      "Dr. William Crowe"
+    ]
+  ],
+  "media": [],
+  "links": [
+    [
+      "Drone winch",
+      "project.html?p=winchcraft"
+    ]
+  ]
+},
   "winchcraft": {
-    genus: "Senior Capstone — team Winchcraft",
-    title: "Clark-5T (Winchcraft)",
-    tagline: "Our senior capstone drone winch system. I led the team.",
-    badges: [["Capstone · Mechatronics","live"],["Team lead",""]],
-    overview: ["Clark-5T is our senior capstone — a drone-mounted winch system, designed and built by a team I led under the name <em>Winchcraft</em>.","A fuller write-up, adapted from our capstone report, is planned for this page."],
-    highlights: ["Drone-mounted powered winch","Senior capstone project","Led the design team","<em>[Owner: add mechanism + payload details]</em>"],
-    specs: [["Project","Clark-5T"],["Team","Winchcraft"],["Role","Team lead"],["Course","Senior capstone"]],
-    media: [{ph:"[ PHOTO ] winch assembly"},{ph:"[ PHOTO ] drone integration"},{ph:"[ PHOTO ] test"}],
-    links: [],
-    pun: ""
-  },
+  "kind": "Senior capstone, 2025",
+  "title": "Clark-5T",
+  "tagline": "A winch system for a drone.",
+  "overview": [
+    "Clark-5T is an open-source winch that mounts on a drone and lowers a sensor capsule. Our capstone team, Winchcraft, built it for collecting wildfire data, together with the <a href=\"project.html?p=thermopod\">Thermopod</a> capsule.",
+    "The project received the Innovation Award from the Department of Engineering. A longer write-up is still in progress."
+  ],
+  "highlights": [],
+  "specs": [
+    [
+      "Team",
+      "Winchcraft"
+    ],
+    [
+      "Mentor",
+      "Dr. William Crowe"
+    ],
+    [
+      "Partner lab",
+      "Dr. Kyle Luthy"
+    ],
+    [
+      "Year",
+      "2024 to 2025"
+    ]
+  ],
+  "media": [],
+  "links": [
+    [
+      "Thermopod",
+      "project.html?p=thermopod"
+    ]
+  ]
+},
   "saturn": {
-    genus: "Saturn",
-    title: "Saturn",
-    tagline: "Pressure sensor PCB board.",
-    badges: [["Pressure sensor PCB","live"]],
-    overview: ["<em>[Owner to add description — 2–4 sentences on what Saturn does, where it's used, and what makes the board notable.]</em>"],
-    highlights: ["Pressure sensor PCB","<em>[Owner: add highlights]</em>"],
-    specs: [["Type","Pressure sensor PCB"],["Status","[Owner to add]"]],
-    media: [{ph:"[ PHOTO ] Saturn board"},{ph:"[ PHOTO ]"},{ph:"[ PHOTO ]"}],
-    links: [],
-    pun: ""
-  },
-  "crepusculum": {
-    genus: "Crepusculum — Latin for twilight",
-    title: "Crepusculum",
-    tagline: "Twilight on the reef — a crepuscular fish-activity study at Lighthouse Reef Atoll, Belize.",
-    badges: [["Independent study","live"],["ENV 391 · Belize",""],["Field study · 2026",""]],
+  "kind": "Pressure testing",
+  "title": "Saturn",
+  "tagline": "A 3D-printed sphere for testing housings under pressure.",
+  "overview": [
+    "Saturn is a printed sphere that screws together in two halves around a small circuit board. The sphere goes into a pressure tank, and the board measures tiny changes in the pressure inside, which show whether the shell is bending or leaking.",
+    "I designed the circuit board. The project is part of Dr. Kyle Luthy's lab."
+  ],
+  "highlights": [],
+  "specs": [
+    [
+      "Shell",
+      "3D printed, two halves"
+    ],
+    [
+      "Sensor",
+      "Internal pressure"
+    ],
+    [
+      "Lab",
+      "Dr. Kyle Luthy"
+    ]
+  ],
+  "media": [],
+  "links": []
+},
+  "balistes-scale": {
+  "kind": "MATLAB app",
+  "title": "Balistes Scale Tool",
+  "tagline": "Works out the scale of seafloor photos from laser dots.",
+  "overview": [
+    "This app finds the laser or marker dots in photos from the towed camera and uses the distance between them to work out how big things in the photo are."
+  ],
+  "highlights": [],
+  "specs": [
+    [
+      "Language",
+      "MATLAB"
+    ],
+    [
+      "Goes with",
+      "Balistes"
+    ]
+  ],
+  "media": [
+    {
+      "src": "assets/img/reef-05.jpg",
+      "cap": "A photo from the housing"
+    }
+  ],
+  "links": [
+    [
+      "Towed camera",
+      "project.html?p=balistes"
+    ]
+  ],
+  "code": "assets/code/balistes_scaleTool.m"
+},
+  "species-counter": {
+  "kind": "MATLAB app",
+  "title": "Species Count",
+  "tagline": "Count species in reef survey photos and export the numbers.",
+  "overview": [
+    "I made this after counting more than a thousand fish by hand for the <a href=\"study-crepusculum.html\">dawn and dusk study</a>. You open a folder of photos, add species as you see them, and click to count. It saves your place and exports a CSV at the end."
+  ],
+  "highlights": [],
+  "specs": [
+    [
+      "Language",
+      "MATLAB"
+    ],
+    [
+      "Output",
+      "CSV"
+    ]
+  ],
+  "figuresTitle": "Screenshots",
+  "figuresSmall": true,
+  "figures": [
+    {
+      "src": "assets/img/species-counter/01-interface.png",
+      "cap": "Photo on the left, species list on the right."
+    },
+    {
+      "src": "assets/img/species-counter/02-add-species.jpg",
+      "cap": "Adding a species."
+    },
+    {
+      "src": "assets/img/species-counter/04-dense-frame.jpg",
+      "cap": "A crowded photo: schoolmaster snapper, blue tang and sergeant major."
+    },
+    {
+      "src": "assets/img/species-counter/05-csv-columns.png",
+      "cap": "Choosing what to export."
+    },
+    {
+      "src": "assets/img/species-counter/06-resume.png",
+      "cap": "Picking up where you left off."
+    }
+  ],
+  "media": [],
+  "links": [],
+  "code": "assets/code/species_count.m"
+},
+  "rbc": {
+  "kind": "Biomedical engineering, summer 2022",
+  "title": "Red blood cell electrophysiology",
+  "tagline": "How storage and handling change the electrical properties of red blood cells.",
+  "overview": [
+    "This was my first research position, in Dr. Erin Henslee's lab at Wake Forest. We measured how red blood cells behave in an electric field, and how that changes with the way they are stored and handled.",
+    "The work became a poster at the 2022 BMES conference and a paper I co-authored, now under review at Electrophoresis."
+  ],
+  "highlights": [
+    "Dielectrophoresis (DEP) microchips and zeta-potential measurements",
+    "Sample preparation, microscopy and cell counting"
+  ],
+  "specs": [
+    [
+      "Lab",
+      "Dr. Erin Henslee"
+    ],
+    [
+      "When",
+      "Summer 2022"
+    ],
+    [
+      "Methods",
+      "DEP, zeta potential"
+    ]
+  ],
+  "media": [],
+  "links": [
+    [
+      "Papers",
+      "papers.html"
+    ]
+  ]
+},
+  "bigelow": {
+  "kind": "Oceanography fieldwork",
+  "title": "Gulf of Maine",
+  "tagline": "Oceanography at Bigelow Laboratory for Ocean Sciences.",
+  "overview": [
+    "As part of an oceanography course, I spent time at Bigelow Laboratory in Maine. We ran a CTD, collected chlorophyll and plankton samples, identified plankton under the microscope, and worked through salinity and density data in R."
+  ],
+  "highlights": [],
+  "specs": [
+    [
+      "Site",
+      "Bigelow Laboratory, Maine"
+    ],
+    [
+      "Course",
+      "BIO 342"
+    ],
+    [
+      "Tools",
+      "CTD, R, microscopy"
+    ]
+  ],
+  "media": [],
+  "links": []
+},
+  "inkling": {
+    genus: "Browser game \u00b7 first beta edition",
+    title: "An Inkling",
+    tagline: "A browser game about being a cuttlefish on a coral reef.",
+    badges: [["Game \u00b7 Beta","live"],["Plays in any browser",""],["2026",""]],
     overview: [
-      "Crepusculum is an independent field study — ENV 391, run alongside the BIO 311 coral-reef ecology expedition — of <b>crepuscular</b> fish activity: the brief windows around dawn and dusk when a reef's daytime and nighttime communities overlap. The name is the Latin word for twilight. I deployed a stationary underwater camera on a patch reef at Half Moon Caye, Lighthouse Reef Atoll, Belize, at roughly 1.5&nbsp;m depth, across a pre-dawn and a pre-dusk session on the same day.",
-      "Twelve hours apart, the same reef read as two different places. At dusk, fish were present in <em>every single sampled minute</em> — 1,243 observations across 37 species, led by schoolmaster snapper, blue tang, and sergeant major. Before dawn, the same patch produced just 166 observations across four confirmed species, almost entirely nocturnal squirrelfish and crepuscular French grunt. It is a clean case of diel niche partitioning: one structure serving different communities by the hour.",
-      "Dusk was sampled one photograph per minute; the pre-dawn session was logged from about 1.5 hours of continuous low-light video, reviewed frame by frame in near-total darkness — so every pre-dawn count is a minimum estimate. From the tallies I derived occurrence probability, mean count per minute, species richness, and Shannon diversity (H\u2032). A reef that sustains both a working day shift and a working night shift has the structural complexity to support full 24-hour cycling — exactly what a daytime-only biodiversity survey would miss."
+      "You are a cuttlefish, hatched alone on a coral reef. You have a handful of months to live, and in that time you have to eat enough to grow, stay unseen by everything that hunts, build a home, and, if you're lucky, leave a clutch of eggs.",
+      "Then you play your own heir. Hatchlings disperse on the current the way real ones do, so the heir wakes on an unfamiliar stretch of reef, but it carries what the last life made of itself: the strength or frailty bred into the line, and, at the far edge of the new map, the silted ruin of the den it was born in.",
+      "The field notes follow current science at a level that fits a casual player, and where the game takes a liberty, the note says so."
     ],
     highlights: [
-      "Stationary underwater camera on a patch reef at ~1.5 m, Half Moon Caye, Belize",
-      "Two crepuscular sessions on one day — pre-dawn (~5\u20137 AM) and pre-dusk (~4\u20136 PM)",
-      "1,243 fish / 37 species at dusk against 166 fish / 4 species before dawn — a 7.5\u00d7 gap",
-      "Dusk reef held continuous fish presence in every sampled minute (P = 1.0)",
-      "Near-complete community turnover between sessions — diel niche partitioning across trophic roles",
-      "Metrics derived: occurrence probability, mean count, richness, and Shannon H\u2032",
-      "Behavioral notes — a squid hunting silversides at dawn, a barracuda shadowing a snapper school at dusk, rainbow parrotfish crossing the lens"
+      "A reef generated fresh each life from biome patches: seagrass, sand flats, rocky reef, kelp, patch reef, coral garden",
+      "Sixty species with behavior: patrolling sharks, damselfish farming algae, cleaner stations, garden eels, parrotfish in mucus sacs",
+      "Cuttlefish mechanics: chromatophore camouflage, burying in sand, ink decoys, skin-signal displays",
+      "A reef that responds: temperature, pH and algal cover all shift and all have consequences",
+      "Legacy line: court, mate, lay, and play the next generation",
+      "55 field observations, 39 achievements (plus 9 hidden), 14 cephalopod guises",
+      "Works on phones in landscape; rebindable keys, four difficulty levels, reduced-effects mode"
     ],
-    specs: [["Type","Independent study"],["Course","ENV 391-SA"],["Site","Half Moon Caye, Belize"],["Depth","~1.5 m"],["Sessions","Pre-dawn & pre-dusk"],["Date","March 14, 2026"],["Supervisor","Dr. Miles Silman"]],
-    figures: [
-      {src:"assets/img/crep/totals.png", cap:"Observed totals \u2014 166 fish across 4 species before dawn vs 1,243 across 37 species at dusk."},
-      {src:"assets/img/crep/per-minute.png", cap:"Total fish per minute. The dusk session peaked at 51 fish in a single minute; pre-dawn counts rarely cleared 8. Note the different y-axis scales."},
-      {src:"assets/img/crep/presence.png", cap:"Smoothed probability of fish presence on a shared time axis. Dusk holds near 1.0 throughout; pre-dawn dips in the darkest window, then climbs toward sunrise."},
-      {src:"assets/img/crep/composition.png", cap:"Proportional species composition. Two species carry the pre-dawn reef; the dusk reef spreads across 37."},
-      {src:"assets/img/crep/functional.png", cap:"Functional / trophic groups. Pre-dawn is almost all nocturnal predators and crepuscular foragers; dusk spans herbivores, piscivores, planktivores and invertivores."},
-      {src:"assets/img/crep/richness.png", cap:"Species richness per minute \u2014 a dusk mean of 3.9 against a pre-dawn mean of 0.77."},
-      {src:"assets/img/crep/metrics.png", cap:"Rate and diversity metrics \u2014 occurrence probability, mean count, richness and Shannon H\u2032 \u2014 all higher at dusk."}
-    ],
-    media: [],
-    links: [["Balistes housing \u2192","project.html?p=balistes"]],
-    pun: "Twilight on the reef."
-  },
-  "plant-system": {
-    genus: "Self-Watering Plant System",
-    title: "Self-Watering Plant System",
-    tagline: "Sensor-driven closed-loop irrigation. EGR 311 final project.",
-    badges: [["Closed-loop control","live"]],
-    overview: ["A closed-loop feedback system that senses soil conditions and automatically irrigates — built as the EGR 311 final project. Sensors in, pump out, no thirsty plants."],
-    highlights: ["Soil-moisture sensing","Closed-loop feedback control","Automated pump actuation","EGR 311 final project"],
-    specs: [["Type","Closed-loop control"],["Course","EGR 311"],["Control","Feedback loop"]],
-    media: [{ph:"[ PHOTO ] build"},{ph:"[ PHOTO ] wiring"},{ph:"[ PHOTO ] plant"}],
-    links: [],
+    specs: [["Platform","Any current browser"],["Built","July\u2013September 2026"],["Species","60"],["Status","First beta edition"]],
+    media: [{src:"assets/img/game-inkling.jpg", cap:"An Inkling \u2014 the title screen"}],
+    links: [["Play in your browser","https://avelaxonov.github.io/cuttlefish-game/"],["Source on GitHub","https://github.com/avelaxonov/cuttlefish-game"]],
     pun: ""
   },
-  "balistes-scale": {
-    genus: "MATLAB · Image analysis",
-    title: "Balistes Scale Tool",
-    tagline: "Automated laser-dot scaling for benthic transect photos.",
-    badges: [["MATLAB","live"],["Companion to Balistes",""]],
-    overview: ["A MATLAB app that automatically detects laser/marker dots in benthic transect photos from the Balistes housing and uses them to scale the images — turning raw reef photos into measurable data."],
-    highlights: ["Automated laser-dot detection","Photogrammetric scaling of benthic images","Built to process Balistes camera output","Speeds up reef survey analysis"],
-    specs: [["Language","MATLAB"],["Function","Image scaling"],["Pairs with","Balistes housing"]],
-    media: [{src:"assets/img/reef-05.jpg", cap:"Benthic transect image"},{ph:"[ SCREENSHOT ] app UI"},{ph:"[ SCREENSHOT ] detection"}],
-    links: [["Balistes housing →","project.html?p=balistes"],["Source on GitHub","https://github.com/avelaxonov"]],
-    code: "assets/code/balistes_scaleTool.m",
-    pun: ""
-  },
-  "species-counter": {
-    genus: "MATLAB · GUI (uifigure)",
-    title: "Species Counter",
-    tagline: "Photo-annotation tool for counting species in reef survey images. Exports CSV.",
-    badges: [["MATLAB · GUI","live"]],
-    overview: ["A MATLAB GUI app (uifigure) for annotating reef survey photographs — tag and count species across images, then export the tallies to CSV for analysis."],
-    highlights: ["Point-and-click species annotation","Running per-species counts","CSV export for downstream analysis","Built for reef survey workflows"],
-    specs: [["Language","MATLAB"],["UI","uifigure GUI"],["Output","CSV"]],
-    media: [{src:"assets/img/reef-faces.jpg", cap:"Survey image to annotate"},{ph:"[ SCREENSHOT ] app UI"},{ph:"[ SCREENSHOT ] CSV"}],
+  "slavic-trivia": {
+    genus: "MATLAB",
+    title: "Slavic Folklore Trivia",
+    tagline: "A 15-question interactive trivia on Russian and Slavic folklore.",
+    badges: [["MATLAB · Trivia","live"]],
+    overview: ["An interactive 15-question trivia game in MATLAB on Russian and Slavic folklore, Rusalka, Koschei, Baba Yaga, the Firebird, and more. Scored at the end, with a tiered result."],
+    highlights: ["15-question interactive quiz","Russian & Slavic folklore theme","Scored playthrough with tiered results"],
+    specs: [["Language","MATLAB"],["Length","15 questions"],["Theme","Slavic folklore"]],
+    media: [{ph:"[ SCREENSHOT ]"},{ph:"[ SCREENSHOT ]"},{ph:"[ SCREENSHOT ]"}],
     links: [["Source on GitHub","https://github.com/avelaxonov"]],
-    code: "assets/code/species_count.m",
+    code: "assets/code/AvelinasFolkloreTrivia.m",
     pun: ""
   },
   "wordle": {
     genus: "MATLAB · GUI (uifigure)",
-    title: "Wordle v2 — GUI",
-    tagline: "A fully functional Wordle — colored tiles, virtual keyboard, multiplayer, and stats.",
+    title: "Wordle v2, GUI",
+    tagline: "A fully functional Wordle, colored tiles, virtual keyboard, multiplayer, and stats.",
     badges: [["MATLAB · Game","live"]],
     overview: ["A complete Wordle clone built as a MATLAB GUI (uifigure): colored tile grid, on-screen virtual keyboard, a multiplayer mode, and tracked statistics. Type on the keyboard or click the on-screen keys; Enter submits, Backspace deletes."],
-    highlights: ["Colored tile feedback grid","Virtual on-screen keyboard (keys recolor as you play)","Multiplayer mode — Player 1 sets the word","Hint, New Game, and a stats distribution","Curated 700+ word list"],
+    highlights: ["Colored tile feedback grid","Virtual on-screen keyboard (keys recolor as you play)","Multiplayer mode, Player 1 sets the word","Hint, New Game, and a stats distribution","Curated 700+ word list"],
     specs: [["Language","MATLAB"],["UI","uifigure GUI"],["Modes","Single & multiplayer"]],
     media: [{ph:"[ SCREENSHOT ] tile grid"},{ph:"[ SCREENSHOT ] keyboard"},{ph:"[ SCREENSHOT ] stats"}],
     links: [["The console version →","project.html?p=wordle-simple"],["Source on GitHub","https://github.com/avelaxonov"]],
@@ -310,10 +725,10 @@ var PROJECTS = {
   },
   "wordle-simple": {
     genus: "MATLAB · Console",
-    title: "Wordle — Console",
+    title: "Wordle, Console",
     tagline: "The original command-line Wordle, built for EGR 216.",
     badges: [["MATLAB · Game","live"]],
-    overview: ["The first version of the game — a text-based MATLAB Wordle played in the console. A symbolic feedback legend (+ correct spot, * wrong spot, - absent), a one-time hint, single and multiplayer modes, and a color-coded attempts leaderboard after each round."],
+    overview: ["The first version of the game, a text-based MATLAB Wordle played in the console. A symbolic feedback legend (+ correct spot, * wrong spot, - absent), a one-time hint, single and multiplayer modes, and a color-coded attempts leaderboard after each round."],
     highlights: ["Symbolic feedback legend (+ / * / -)","Single-player random word or multiplayer set word","One-time HINT and QUIT commands","Color-coded attempts leaderboard (clean / hint / missed)","250+ word list, de-duplicated at runtime"],
     specs: [["Language","MATLAB"],["UI","Console"],["Course","EGR 216 final"]],
     media: [{ph:"[ SCREENSHOT ] console play"},{ph:"[ SCREENSHOT ] leaderboard"}],
@@ -321,33 +736,50 @@ var PROJECTS = {
     code: "assets/code/AvelinasWordle_simple.m",
     pun: ""
   },
-  "slavic-trivia": {
-    genus: "MATLAB",
-    title: "Slavic Folklore Trivia",
-    tagline: "A 15-question interactive trivia on Russian and Slavic folklore.",
-    badges: [["MATLAB · Trivia","live"]],
-    overview: ["An interactive 15-question trivia game in MATLAB on Russian and Slavic folklore — Rusalka, Koschei, Baba Yaga, the Firebird, and more — where the engineering meets the heritage. Scored at the end, with a tiered result."],
-    highlights: ["15-question interactive quiz","Russian & Slavic folklore theme","Scored playthrough with tiered results"],
-    specs: [["Language","MATLAB"],["Length","15 questions"],["Theme","Slavic folklore"]],
-    media: [{ph:"[ SCREENSHOT ]"},{ph:"[ SCREENSHOT ]"},{ph:"[ SCREENSHOT ]"}],
-    links: [["Source on GitHub","https://github.com/avelaxonov"]],
-    code: "assets/code/AvelinasFolkloreTrivia.m",
+  "plant-system": {
+    genus: "Self-Watering Plant System",
+    title: "Self-Watering Plant System",
+    tagline: "Sensor-driven closed-loop irrigation. EGR 311 final project.",
+    badges: [["Closed-loop control","live"]],
+    overview: ["A closed-loop feedback system that senses soil conditions and automatically irrigates, built as the EGR 311 final project. "],
+    highlights: ["Soil-moisture sensing","Closed-loop feedback control","Automated pump actuation","EGR 311 final project"],
+    specs: [["Type","Closed-loop control"],["Course","EGR 311"],["Control","Feedback loop"]],
+    media: [{ph:"[ PHOTO ] build"},{ph:"[ PHOTO ] wiring"},{ph:"[ PHOTO ] plant"}],
+    links: [],
     pun: ""
   }
 };
 
 (function () {
   function qp(name) { return new URLSearchParams(location.search).get(name); }
-  var slug = qp('p') || 'balistes';
-  var d = PROJECTS[slug] || PROJECTS['balistes'];
-  document.title = d.title + " — Avelina, per sea";
-  document.getElementById('pGenus').textContent = d.genus;
+  var slug = qp('p') || 'red-herring';
+  // Crepusculum now lives as a full long-form study page
+  if (slug === 'crepusculum') { location.replace('study-crepusculum.html'); return; }
+  var d = PROJECTS[slug] || PROJECTS['red-herring'];
+  document.title = d.title + " | Avelina, per sea";
+  // keep social-share + description meta in sync with the loaded project
+  (function () {
+    var t = d.title + " | Avelina, per sea";
+    var desc = (d.tagline || d.genus || "A project from Avelina, per sea.").toString();
+    function setMeta(sel, val) { var m = document.querySelector(sel); if (m) m.setAttribute('content', val); }
+    setMeta('meta[name="description"]', desc);
+    setMeta('meta[property="og:title"]', t);
+    setMeta('meta[property="og:description"]', desc);
+    setMeta('meta[name="twitter:title"]', t);
+    setMeta('meta[name="twitter:description"]', desc);
+    var img = (d.figures && d.figures[0] && d.figures[0].src) || (d.media && d.media[0] && d.media[0].src);
+    if (img) {
+      var abs = /^https?:/.test(img) ? img : 'https://avelaxonov.github.io/avelina-per-sea/' + img;
+      setMeta('meta[property="og:image"]', abs); setMeta('meta[name="twitter:image"]', abs);
+    }
+    var pu = document.querySelector('meta[property="og:url"]');
+    if (pu) pu.setAttribute('content', 'https://avelaxonov.github.io/avelina-per-sea/project.html?p=' + slug);
+  })();
+  document.getElementById('pGenus').textContent = d.kind || d.genus;
   document.getElementById('pTitle').textContent = d.title;
   document.getElementById('pTagline').textContent = d.tagline;
 
-  document.getElementById('pBadges').innerHTML = d.badges.map(function (b) {
-    return '<span class="p-badge ' + (b[1] || '') + '">' + b[0] + '</span>';
-  }).join('');
+  d.media = (d.media || []).filter(function (m) { return m.src; });
 
   document.getElementById('pOverview').innerHTML = d.overview.map(function (p) { return '<p>' + p + '</p>'; }).join('');
 
@@ -371,6 +803,8 @@ var PROJECTS = {
   // figures (analytical charts shown full-width with captions, e.g. Crepusculum)
   if (d.figures && d.figures.length) {
     document.getElementById('pFiguresTitle').style.display = 'block';
+    document.getElementById('pFiguresTitle').textContent = d.figuresTitle || 'Figures';
+    document.getElementById('pFigures').className = 'p-figures' + (d.figuresSmall ? ' compact' : '');
     document.getElementById('pFigures').innerHTML = d.figures.map(function (f, i) {
       var cap = (f.cap || '').replace(/"/g, '&quot;');
       return '<figure class="p-figure" data-lightbox="' + f.src + '" data-caption="' + cap + '">' +

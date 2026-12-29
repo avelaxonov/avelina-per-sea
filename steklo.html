@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Steklo | Weaver's Cradle</title>
+<link rel="icon" type="image/png" href="assets/img/silkworm-mark-zoom.png" />
+<link rel="apple-touch-icon" href="assets/img/silkworm-mark-zoom.png" />
+<meta name="description" content="Steklo, a fantasy series in progress by Avelina Axonov." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/creative.css" />
+<style>
+.cr-wrap { max-width: 1120px; margin: 0 auto; padding: 0 var(--gutter); }
+.cr-hero { padding: 112px 0 clamp(2.5rem, 6vw, 4rem); }
+.cr-hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.cr-kicker { font-family: 'Jost', var(--font-body); font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--pale); margin-top: 1.8rem; }
+.cr-title { font-family: var(--font-cr-display); font-weight: 700; font-size: clamp(3rem, 8vw, 5.6rem); line-height: 0.95; letter-spacing: 0.01em; color: var(--text-light); margin-top: 0.4rem; cursor: pointer; }
+.cr-title em { font-style: italic; font-weight: 500; color: var(--amber); }
+.cr-lede { font-family: var(--font-cr-body); font-size: clamp(1.05rem, 1.8vw, 1.2rem); line-height: 1.6; color: #3D4B55; max-width: 44ch; margin-top: 1.3rem; }
+.cr-jump { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1.6rem; }
+.cr-jump a { font-family: 'Jost', var(--font-body); font-size: 0.82rem; padding: 0.45rem 1rem; border-radius: 999px; border: 1px solid var(--pale-dim); background: var(--cr-pane); color: var(--text-light); transition: border-color 0.2s, transform 0.2s; }
+.cr-jump a:hover { border-color: var(--aqua); transform: translateY(-2px); }
+.cr-epi { margin: 0; padding: clamp(1.4rem, 3vw, 2rem); position: relative; overflow: hidden; }
+.cr-epi::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(180deg, #7fd3ff, #a98bff, #ff7ad1); }
+.cr-epi blockquote { font-family: var(--font-cr-display); font-style: italic; font-weight: 500; font-size: clamp(1.25rem, 2.3vw, 1.6rem); line-height: 1.45; color: var(--text-light); }
+.cr-epi .em { color: var(--amber); }
+.cr-epi figcaption { margin-top: 1rem; font-family: 'Jost', var(--font-body); font-size: 0.8rem; color: var(--pale); }
+.cr-epi figcaption a { color: var(--aqua); border-bottom: 1px solid var(--aqua-dim); }
+/* silkworm on a thread */
+.w-title-wrap { position: relative; display: inline-block; }
+.w-apos { position: relative; }
+.silk-drop { position: absolute; top: 0.34em; left: 50%; transform: translateX(-50%); z-index: 1; width: max-content; display: flex; flex-direction: column; align-items: center; pointer-events: none; }
+.silk-thread { width: 2px; height: 0; background: linear-gradient(to bottom, rgba(154,116,40,0), rgba(154,116,40,0.85)); transition: height 0.65s cubic-bezier(0.5,0.05,0.25,1); }
+.silk-worm { width: 0; max-width: none; opacity: 0; margin-top: -2px; filter: drop-shadow(0 10px 14px rgba(22,34,43,0.3)); transition: width 0.55s var(--ease-out), opacity 0.45s; }
+.silk-drop.dropped .silk-thread { height: clamp(84px, 14vh, 150px); }
+.silk-drop.dropped .silk-worm { width: clamp(60px, 8vw, 92px); opacity: 1; pointer-events: auto; cursor: pointer; }
+.silk-drop.dropped { animation: wormSway 3.8s ease-in-out 0.6s infinite; }
+@keyframes wormSway { 0%,100% { transform: translateX(-50%) rotate(-3deg); } 50% { transform: translateX(-50%) rotate(3deg); } }
+
+.cr-sec { padding: clamp(3rem, 7vw, 5rem) 0; border-top: 1px solid var(--pale-dim); }
+.cr-sec::before { content: ""; display: block; height: 2px; max-width: 120px; margin: -1px auto 0; background: var(--cr-prism); opacity: 0.6; position: relative; top: calc(-1 * clamp(3rem, 7vw, 5rem)); }
+.sk-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem 2rem; flex-wrap: wrap; }
+.sk-head .cr-kicker { margin-top: 0; }
+.sk-title { font-family: var(--font-cr-display); font-weight: 700; font-size: clamp(2.4rem, 5.5vw, 3.6rem); letter-spacing: 0.03em; color: var(--text-light); line-height: 1; margin-top: 0.4rem; }
+.sk-title .ru { font-family: 'Jost', var(--font-body); font-weight: 400; font-size: 0.9rem; letter-spacing: 0.06em; color: var(--pale); margin-left: 0.4rem; }
+.sk-tag { font-family: var(--font-cr-display); font-size: clamp(1.2rem, 2.4vw, 1.5rem); color: #3D4B55; margin-top: 0.5rem; }
+.sk-status { display: inline-flex; align-items: center; gap: 0.6rem; font-family: 'Jost', var(--font-body); font-size: 0.82rem; padding: 0.5rem 1rem; border-radius: 999px; background: var(--cr-pane); border: 1px solid var(--pale-dim); }
+.sk-status .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--aqua); box-shadow: 0 0 0 4px var(--aqua-dim); }
+.cr-p { font-family: var(--font-cr-body); font-size: 1.08rem; line-height: 1.7; color: #2C3A44; max-width: 64ch; margin-top: 1.2rem; }
+.cr-h3 { font-family: var(--font-cr-display); font-weight: 700; font-size: 1.6rem; color: var(--text-light); margin: 2.6rem 0 1rem; }
+.st-kind { font-family: 'Jost', var(--font-body); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--c, var(--pale)); }
+.sk-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem; }
+.sk-story { padding: 1.4rem 1.5rem; border-top: 3px solid var(--c); }
+.sk-story h3 { font-family: var(--font-cr-display); font-weight: 700; font-size: 1.9rem; color: var(--text-light); margin: 0.3rem 0 0.5rem; }
+.sk-story p { font-family: var(--font-cr-body); font-size: 1rem; line-height: 1.65; color: #2C3A44; }
+.st-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.8rem; }
+.st-tile { padding: 1rem 1rem 1.1rem; border-top: 3px solid var(--c); transition: transform 0.35s var(--ease-out); }
+.st-tile:hover { transform: translateY(-3px); }
+.st-tile h4 { font-family: var(--font-cr-display); font-weight: 700; font-size: 1.35rem; color: var(--text-light); margin-top: 0.3rem; }
+.st-tile h4 .ru { display: block; font-family: 'Jost', var(--font-body); font-weight: 400; font-size: 0.72rem; color: var(--pale); }
+.st-mean { font-family: var(--font-cr-display); font-style: italic; color: var(--c); font-size: 1rem; }
+.st-genre { font-family: 'Jost', var(--font-body); font-size: 0.72rem; color: var(--pale); margin-top: 0.3rem; }
+.st-tile ul { list-style: none; margin-top: 0.6rem; display: flex; flex-direction: column; gap: 0.35rem; }
+.st-tile li { font-family: 'Jost', var(--font-body); font-size: 0.78rem; color: #3D4B55; display: flex; flex-direction: column; background: rgba(255,255,255,0.55); border-radius: 3px; padding: 0.35rem 0.5rem; }
+.st-tile li em { font-style: normal; font-size: 0.64rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--pale); }
+.st-tile li em.now { color: var(--c); font-weight: 600; }
+.sk-split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); }
+.sk-cast { list-style: none; display: flex; flex-direction: column; gap: 0.1rem; }
+.sk-cast li { display: grid; grid-template-columns: 11rem 1fr; gap: 0.8rem; padding: 0.55rem 0; border-bottom: 1px solid var(--pale-dim); align-items: baseline; }
+.sk-cast b { font-family: var(--font-cr-display); font-weight: 700; font-size: 1.15rem; color: var(--text-light); position: relative; padding-left: 1rem; }
+.sk-cast b::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 7px; height: 7px; transform: rotate(45deg); background: var(--c); }
+.sk-cast span { font-family: var(--font-cr-body); font-size: 0.95rem; color: #3D4B55; }
+.sk-bits { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+.sk-bits li { font-family: var(--font-cr-body); font-size: 0.98rem; line-height: 1.6; color: #2C3A44; padding-left: 1.2rem; position: relative; }
+.sk-bits li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 8px; height: 10px; clip-path: polygon(50% 0, 100% 40%, 70% 100%, 0 80%, 10% 20%); background: linear-gradient(135deg, #7fd3ff, #a98bff, #ff7ad1); }
+.sk-behind { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); padding: clamp(1.4rem, 3vw, 2rem); margin-top: 2.8rem; position: relative; overflow: hidden; }
+.sk-behind::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--cr-prism); opacity: 0.7; }
+.sk-behind h3 { font-family: var(--font-cr-display); font-weight: 700; font-size: 1.6rem; color: var(--text-light); margin: 0.3rem 0 0.6rem; }
+.sk-behind p { font-family: var(--font-cr-body); font-size: 1rem; line-height: 1.65; color: #2C3A44; margin-bottom: 0.8rem; }
+.sk-behind p b { color: var(--aqua); }
+.sk-progress { list-style: none; align-self: center; display: flex; flex-direction: column; gap: 0; border-left: 2px solid; border-image: linear-gradient(180deg, var(--c-otg), var(--c-obl), var(--c-osk)) 1; }
+.sk-progress li { display: flex; flex-direction: column; padding: 0.7rem 0 0.7rem 1.1rem; position: relative; }
+.sk-progress li::before { content: ""; position: absolute; left: -6px; top: 1.05rem; width: 10px; height: 10px; transform: rotate(45deg); background: #EEF1F4; border: 2px solid var(--aqua); }
+.sk-progress b { font-family: 'Jost', var(--font-body); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--aqua); }
+.sk-progress span { font-family: var(--font-cr-body); font-size: 0.95rem; color: #2C3A44; }
+/* poems */
+.pf-filters { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+.pf-filters button { font-family: 'Jost', var(--font-body); font-size: 0.82rem; padding: 0.45rem 1rem; border-radius: 999px; border: 1px solid var(--pale-dim); background: var(--cr-pane); color: #3D4B55; cursor: pointer; transition: all 0.2s; }
+.pf-filters button[aria-pressed="true"] { background: var(--text-light); color: #fff; border-color: var(--text-light); }
+.poem-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 0.9rem; margin-top: 1.8rem; }
+.poem-card { display: flex; flex-direction: column; gap: 0.3rem; padding: 1.1rem 1.2rem 1.2rem; color: var(--text-light); transition: transform 0.3s var(--ease-out), border-color 0.3s; position: relative; overflow: hidden; }
+.poem-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--c, var(--aqua)); opacity: 0.8; }
+.poem-card:hover { transform: translateY(-3px); border-color: var(--aqua); }
+.poem-card.hide { display: none; }
+.poem-card .pk { font-family: 'Jost', var(--font-body); font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pale); }
+.poem-card h4 { font-family: var(--font-cr-display); font-weight: 700; font-size: 1.35rem; line-height: 1.15; }
+.poem-card p { font-family: var(--font-cr-body); font-style: italic; font-size: 0.95rem; color: #3D4B55; line-height: 1.5; }
+.cr-more { margin-top: 1.4rem; font-family: 'Jost', var(--font-body); font-size: 0.85rem; padding: 0.6rem 1.3rem; border-radius: 999px; border: 1px solid var(--pale-dim); background: var(--cr-pane); color: var(--text-light); cursor: pointer; }
+.cr-more:hover { border-color: var(--aqua); }
+/* stories */
+.story-card { display: grid; grid-template-columns: 260px 1fr; gap: clamp(1.2rem, 3vw, 2.2rem); padding: clamp(1.2rem, 3vw, 1.8rem); margin-top: 1.6rem; color: var(--text-light); transition: transform 0.35s var(--ease-out); }
+.story-card:hover { transform: translateY(-3px); }
+.sc-art { background: #F3ECDD; border-radius: 4px; display: flex; align-items: center; justify-content: center; padding: 1rem; border: 1px solid rgba(154,116,40,0.3); }
+.sc-art img { width: 100%; max-width: 220px; }
+.sc-body h3 { font-family: var(--font-cr-display); font-weight: 700; font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin: 0.3rem 0 0.6rem; }
+.sc-quote { font-family: var(--font-cr-display); font-style: italic; font-size: 1.2rem; line-height: 1.45; color: var(--text-light); margin-bottom: 0.8rem; }
+.sc-body p { font-family: var(--font-cr-body); color: #2C3A44; line-height: 1.6; }
+.sc-go { display: inline-block; margin-top: 1rem; font-family: 'Jost', var(--font-body); font-size: 0.85rem; color: var(--aqua); }
+.cr-note { margin-top: 1.4rem; font-family: var(--font-cr-body); font-size: 0.95rem; color: var(--pale); }
+/* overlay reader, light */
+.poem-overlay { position: fixed; inset: 0; z-index: 200; display: flex; justify-content: center; opacity: 0; visibility: hidden; transition: opacity 0.35s var(--ease-out), visibility 0.35s; }
+.poem-overlay.open { opacity: 1; visibility: visible; }
+.po-backdrop { position: absolute; inset: 0; background: rgba(22,34,43,0.35); backdrop-filter: blur(6px); }
+.po-panel { position: relative; z-index: 2; width: min(720px, 100%); height: 100%; overflow-y: auto; background: #F8F9FA; box-shadow: 0 0 80px -10px rgba(22,34,43,0.4); transform: translateY(18px); transition: transform 0.4s var(--ease-out); padding: 0 clamp(1.4rem, 5vw, 3.6rem) 4rem; }
+.poem-overlay.open .po-panel { transform: none; }
+.po-bar { position: sticky; top: 0; z-index: 3; display: flex; justify-content: space-between; align-items: center; padding: 1.1rem 0; margin-bottom: 0.6rem; background: linear-gradient(#F8F9FA 72%, transparent); }
+.po-lib { background: none; border: 0; cursor: pointer; font-family: 'Jost', var(--font-body); font-size: 0.85rem; color: var(--aqua); }
+.po-close { background: none; border: 1px solid var(--pale-dim); width: 38px; height: 38px; border-radius: 50%; cursor: pointer; color: var(--pale); }
+.po-close:hover { border-color: var(--aqua); color: var(--aqua); }
+.po-kicker { font-family: 'Jost', var(--font-body); font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--pale); }
+.po-title { font-family: var(--font-cr-display); font-weight: 700; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.05; margin: 0.5rem 0; color: var(--text-light); }
+.po-meta { font-family: 'Jost', var(--font-body); font-size: 0.8rem; color: var(--pale); display: flex; flex-wrap: wrap; gap: 0.3rem 0.8rem; }
+.po-meta .sep { color: var(--amber); }
+.po-rule { height: 2px; background: var(--cr-prism); opacity: 0.5; margin: 1.3rem 0 1.6rem; max-width: 120px; }
+.po-body .stanza, .po-also .stanza { font-size: clamp(1.02rem, 1.6vw, 1.12rem); line-height: 1.8; margin: 0 0 1.4rem; }
+.po-body .interject, .po-body .echo { font-style: italic; color: #8A6420; }
+.po-body .echo { display: inline-block; margin-left: 1.6em; font-size: 0.92em; }
+.po-body .hl { color: #8A6420; font-weight: 500; }
+.po-body .spoiler { position: relative; display: inline-block; color: transparent; cursor: pointer; user-select: none; }
+.po-body .spoiler::after { content: "\00B7 \00B7 \00B7 \00B7 \00B7 \00B7"; position: absolute; inset: 0; color: #8A6420; opacity: 0.6; white-space: nowrap; }
+.po-body .spoiler.revealed { color: #8A6420; } .po-body .spoiler.revealed::after { opacity: 0; }
+.po-also { margin-top: 2rem; }
+.po-also-label { font-family: 'Jost', var(--font-body); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--pale); padding-top: 1.4rem; border-top: 1px solid var(--pale-dim); margin-bottom: 1rem; }
+.po-note { margin-top: 2rem; font-family: var(--font-cr-body); font-style: italic; font-size: 0.95rem; line-height: 1.65; padding: 1rem 1.2rem; border-left: 2px solid var(--amber); border-radius: 0 4px 4px 0; }
+.mt-wrap { margin: 0 0 1.4rem; }
+.mt-toggle { font-family: 'Jost', var(--font-body); font-size: 0.8rem; color: var(--aqua); background: none; border: 1px solid var(--aqua-dim); border-radius: 999px; padding: 0.45rem 1rem; cursor: pointer; }
+.mt-note { margin-top: 0.7rem; font-size: 0.82rem; font-style: italic; color: var(--pale); }
+.po-related { margin-top: 1.8rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.po-related a { font-family: 'Jost', var(--font-body); font-size: 0.8rem; color: var(--aqua); border: 1px solid var(--aqua-dim); border-radius: 999px; padding: 0.4rem 0.85rem; cursor: pointer; }
+.po-nav { margin-top: 2.6rem; padding-top: 1.4rem; border-top: 1px solid var(--pale-dim); display: flex; justify-content: space-between; gap: 1rem; }
+.po-nav button { background: none; border: 0; font-family: 'Jost', var(--font-body); font-size: 0.85rem; color: var(--pale); cursor: pointer; max-width: 46%; text-align: left; }
+.po-nav button:last-child { text-align: right; }
+.po-nav button:hover { color: var(--aqua); }
+.po-nav button:disabled { opacity: 0.3; cursor: default; }
+@media (max-width: 960px) { .st-row { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+@media (max-width: 860px) { .cr-hero-grid, .sk-two, .sk-split, .sk-behind, .story-card { grid-template-columns: 1fr; } .sc-art { max-width: 280px; } }
+@media (max-width: 560px) { .st-row { grid-template-columns: 1fr 1fr; } .sk-cast li { grid-template-columns: 1fr; gap: 0.1rem; } }
+.sk-page { padding-top: 110px; border-top: 0; } .sk-page::before { display: none; }
+</style>
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Avelina, per sea" />
+<meta property="og:title" content="Steklo | Weaver's Cradle" />
+<meta property="og:description" content="Steklo, a fantasy series in progress by Avelina Axonov." />
+<meta property="og:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
+</head>
+<body>
+
+<nav class="nav scrolled">
+  <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix">sea</span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Projects</a>
+    <a href="papers.html">Papers</a>
+    <a href="cv.html">CV</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writer.html" class="active" aria-current="page">Creative</a>
+    <a href="index.html#contact" class="cv">Contact</a>
+  </div>
+  <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- STEKLO -->
+<section class="cr-sec sk-page" id="steklo">
+  <div class="cr-wrap">
+    <div class="sk-head">
+      <div>
+        <a href="writer.html" class="backlink">← Weaver&rsquo;s Cradle</a>
+        <h1 class="sk-title">Steklo <span class="ru">Стекло · glass</span></h1>
+        <p class="sk-tag">A fantasy series in progress: two stories in the same world, thousands of years apart.</p>
+      </div>
+    </div>
+    <p class="cr-p">I&rsquo;m writing the first Oskolki book now. The rest is planned. Every part of it is named after something broken or left behind: shards, wreckage, echoes, remains. The present-day story and the eras before it are written so you can read them in almost any order, and they meet in the last book.</p>
+
+    <div class="sk-two">
+      <div class="sk-story cr-pane" style="--c:var(--c-osk)">
+        <div class="st-kind">The present</div>
+        <h3>Oskolki</h3>
+        <p>One country in two halves, and not everyone wants it to stay that way. A young designer arrives at the palace for a contest that isn&rsquo;t what it seems. Two sisters head south for the older one&rsquo;s lungs, carrying a dead woman&rsquo;s bloody glove.</p>
+      </div>
+      <div class="sk-story cr-pane" style="--c:var(--c-obl)">
+        <div class="st-kind">The past</div>
+        <h3>Oblomki</h3>
+        <p>For thousands of years, a few mortals have carried the Light inside them. They can&rsquo;t be killed until their service ends, and their own people forget them.</p>
+      </div>
+    </div>
+
+    <h3 class="cr-h3">The books</h3>
+    <div class="st-row">
+        <div class="st-tile cr-pane" style="--c:var(--c-otg)">
+          <div class="st-kind">Book 0</div>
+          <h4>Otglasi <span class="ru">Отгласы</span></h4>
+          <div class="st-mean">“echoes”</div>
+          
+        </div>
+        <div class="st-tile cr-pane" style="--c:var(--c-osk)">
+          <div class="st-kind">Four books</div>
+          <h4>Oskolki <span class="ru">Осколки</span></h4>
+          <div class="st-mean">“shards”</div>
+          <div class="st-genre">Fantasy biopunk · political intrigue</div>
+        </div>
+        <div class="st-tile cr-pane" style="--c:var(--c-obl)">
+          <div class="st-kind">Three books</div>
+          <h4>Oblomki <span class="ru">Обломки</span></h4>
+          <div class="st-mean">“wreckage”</div>
+          <div class="st-genre">Epic high fantasy</div>
+        </div>
+        <div class="st-tile cr-pane" style="--c:var(--c-ost)">
+          <div class="st-kind">Finale</div>
+          <h4>Ostanki <span class="ru">Останки</span></h4>
+          <div class="st-mean">“remains”</div>
+          
+        </div>
+        <div class="st-tile cr-pane" style="--c:var(--c-obr)">
+          <div class="st-kind">Extras</div>
+          <h4>Obrezki <span class="ru">Обрезки</span></h4>
+          <div class="st-mean">“offcuts”</div>
+          
+        </div>
+    </div>
+
+    <div class="sk-split">
+      <div>
+        <h3 class="cr-h3">A few of the people in it</h3>
+        <ul class="sk-cast"><li style="--c:var(--c-osk)"><b>Annet</b><span>dress designer, newly arrived at the palace</span></li><li style="--c:var(--c-osk)"><b>Eirene &amp; Yuliana</b><span>two sisters, one with weak lungs and one with pet spiders</span></li><li style="--c:var(--c-osk)"><b>Theo</b><span>captain of the castle guard</span></li><li style="--c:var(--c-osk)"><b>Arthur</b><span>runs his family&rsquo;s silk estate</span></li><li style="--c:var(--c-osk)"><b>Adenos</b><span>the palace chamberlain, always one glove on</span></li><li style="--c:var(--c-obl)"><b>Ariya &amp; Derwin</b><span>two of the Svechii, who carry the Light</span></li><li style="--c:var(--c-obl)"><b>Sirinheya</b><span>a healer remembered in an old folk epic</span></li></ul>
+      </div>
+      <div>
+        <h3 class="cr-h3">Small shards</h3>
+        <ul class="sk-bits">
+          <li>Three of the countries are named after Alkonost, Sirin and Gamayun, the magical birds of Russian folklore.</li>
+          <li>Stained glass there is called <i>vyreika</i>, after the temple town where the first great windows were made.</li>
+          <li>In the old language, light and water share a letter, because light lives in water: prisms, rainbows.</li>
+          <li>The world runs on a lot of real biology: heredity, poisons, silk.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sk-behind cr-pane">
+      <div>
+        <div class="st-kind">Behind it</div>
+        <h3>How it&rsquo;s being built</h3>
+        <p>Steklo is the reason I got into linguistics. The world needed names, the names needed languages, and now it has its own, with their own sound rules and a script I first drew in 2016. Most of my notes are in Russian; the books are in English.</p>
+        <p>To keep years of notes straight, I built <b>Syrith</b>, my own writing and worldbuilding app: a wiki, a timeline, a map of how everything connects, a heredity calculator for the bloodlines, and a small glass sprite that asks me questions about the world until the gaps are filled.</p>
+      </div>
+      <ul class="sk-progress">
+        <li><b>2016</b><span>First version of the world and its glyph alphabet</span></li>
+        <li><b>since</b><span>Notebooks, hours of voice memos, the cycle plotted out</span></li>
+        <li><b>2026</b><span>Writing Oskolki I</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-brand-row">
+      <img loading="lazy" decoding="async" class="foot-logo" src="assets/img/silkworm-mark-zoom.png" alt="" />
+      <div><div class="foot-brand">Weaver's <span class="comma">Cradle</span></div><div class="foot-tag">creative writing by Avelina Axonov</div></div>
+    </div>
+    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Projects</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/shards.js"></script>
+</body>
+</html>

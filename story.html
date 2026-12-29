@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>A Bird and A Star — Weaver's Cradle · Avelina, per sea</title>
 <meta name="description" content="A Bird and A Star — a science-fiction short story by Avelina Axonov. Space Club Pick Award, Temple University Japan." />
-<link rel="icon" type="image/png" href="assets/img/silkworm-mark.png" />
-<link rel="apple-touch-icon" href="assets/img/silkworm-mark.png" />
+<link rel="icon" type="image/png" href="assets/img/silkworm-mark-zoom.png" />
+<link rel="apple-touch-icon" href="assets/img/silkworm-mark-zoom.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
@@ -16,7 +16,7 @@ body { background: var(--deep-sea); }
 
 /* ---------- HERO ---------- */
 .s-hero { padding-top: 108px; position: relative; overflow: hidden; }
-.s-hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(110% 70% at 82% 0%, rgba(196,154,90,0.12), transparent 55%); pointer-events: none; }
+.s-hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(110% 70% at 82% 0%, rgba(224,176,160,0.12), transparent 55%); pointer-events: none; }
 .read { max-width: 720px; margin: 0 auto; padding: 0 var(--gutter); position: relative; z-index: 1; }
 .s-back { margin-bottom: 2.2rem; }
 .s-kicker { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--amber); }
@@ -28,7 +28,7 @@ body { background: var(--deep-sea); }
 
 /* ---------- ILLUSTRATION PLATE ---------- */
 .s-plate-wrap { max-width: 720px; margin: 2.6rem auto 0; padding: 0 var(--gutter); position: relative; z-index: 1; }
-.s-plate { background: #F3ECDD; border: 1px solid rgba(196,154,90,0.5); border-radius: 4px; padding: clamp(1.4rem, 4vw, 2.6rem); box-shadow: 0 26px 60px -28px rgba(0,0,0,0.65); position: relative; }
+.s-plate { background: #F3ECDD; border: 1px solid rgba(224,176,160,0.5); border-radius: 4px; padding: clamp(1.4rem, 4vw, 2.6rem); box-shadow: 0 26px 60px -28px rgba(0,0,0,0.65); position: relative; }
 .s-plate::after { content: ""; position: absolute; inset: 7px; border: 1px solid rgba(28,38,37,0.12); border-radius: 2px; pointer-events: none; }
 .s-plate img { width: min(72%, 420px); height: auto; margin: 0 auto; display: block; }
 .s-plate-cap { margin-top: 0.6rem; text-align: center; font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: #8a6a32; }
@@ -60,7 +60,7 @@ body { background: var(--deep-sea); }
 /* ---------- CLOSER ---------- */
 .s-end { text-align: center; font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--pale); margin-top: 1.4rem; }
 .s-note { max-width: 720px; margin: 3rem auto 0; padding: 0 var(--gutter); }
-.s-note .inner { font-family: var(--font-body); font-size: 0.95rem; font-style: italic; color: var(--pale); line-height: 1.7; padding: 1.2rem 1.4rem; border-left: 2px solid var(--amber); background: rgba(196,154,90,0.05); border-radius: 0 4px 4px 0; }
+.s-note .inner { font-family: var(--font-body); font-size: 0.95rem; font-style: italic; color: var(--pale); line-height: 1.7; padding: 1.2rem 1.4rem; border-left: 2px solid var(--amber); background: rgba(224,176,160,0.05); border-radius: 0 4px 4px 0; }
 .s-note .inner b { color: var(--text-light); font-style: normal; font-weight: 600; }
 
 .s-foot { max-width: 720px; margin: 3.4rem auto 0; padding: 2rem var(--gutter) 0; border-top: 1px solid var(--pale-dim); display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
@@ -74,13 +74,15 @@ body { background: var(--deep-sea); }
 <body>
 
 <nav class="nav scrolled">
-  <a href="writer.html" class="nav-logo" title="Weaver's Cradle"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="ce">ce</span></a>
+  <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix">sea</span></a>
   <div class="nav-links">
-    <a href="index.html">← Per Sea</a>
-    <a href="index.html#about">About</a>
-    <a href="index.html#research">Research</a>
-    <a href="index.html#gallery">Gallery</a>
-    <a href="writer.html">Writing</a>
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Projects</a>
+    <a href="papers.html">Papers</a>
+    <a href="cv.html">CV</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writer.html" class="active" aria-current="page">Creative</a>
     <a href="index.html#contact" class="cv">Contact</a>
   </div>
   <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -88,7 +90,7 @@ body { background: var(--deep-sea); }
 
 <header class="s-hero">
   <div class="read">
-    <div class="s-back"><a href="writer.html" class="backlink">← Weaver's Cradle · the library</a></div>
+    <div class="s-back"><a href="writer.html" class="backlink">← Weaver's Cradle</a></div>
     <div class="s-kicker" data-reveal="up">Short story · Science fiction</div>
     <h1 class="s-title" data-reveal="up" data-delay="80">A Bird and <em>A Star</em></h1>
     <div class="s-meta" data-reveal="up" data-delay="140">
@@ -197,26 +199,18 @@ body { background: var(--deep-sea); }
   </div>
 
   <div class="s-foot">
-    <a href="writer.html" class="pf-lib">← The Library</a>
-    <a href="index.html#writing">Weaver's Cradle on per sea →</a>
+    <a href="writer.html" class="pf-lib">← Weaver&rsquo;s Cradle</a>
+    <a href="writer.html">More writing →</a>
   </div>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-brand-row">
-      <img loading="lazy" decoding="async" class="foot-logo" src="assets/img/silkworm-mark.png" alt="Weaver's Cradle silkworm logo" />
-      <div>
-        <div class="foot-brand">Weaver's <span class="comma">Cradle</span></div>
-        <div class="foot-tag">the literary side of Avelina, per sea</div>
-      </div>
+      <img loading="lazy" decoding="async" class="foot-logo" src="assets/img/silkworm-mark-zoom.png" alt="" />
+      <div><div class="foot-brand">Weaver's <span class="comma">Cradle</span></div><div class="foot-tag">creative writing by Avelina Axonov</div></div>
     </div>
-    <nav class="foot-nav">
-      <a href="index.html">← Per Sea</a>
-      <a href="writer.html">The Library</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#contact">Contact</a>
-    </nav>
+    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Projects</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
   </div>
 </footer>
 

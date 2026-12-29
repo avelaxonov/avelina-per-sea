@@ -3,26 +3,16 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Gallery — Avelina, per sea</title>
+<title>Gallery | Avelina, per sea</title>
 <link rel="icon" type="image/png" href="assets/logo.png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
-<meta name="description" content="Underwater and field photography by Avelina Axonov. Per sea." />
+<meta name="description" content="Photos by and of Avelina Axonov: reefs, places, travel." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/site.css" />
 <style>
 /* Gallery register: the sea-glass palette nudged a few degrees toward open-ocean blue */
-:root {
-  --deep-sea:   #0B2734;
-  --deep-sea-2: #081E29;
-  --dark-teal:  #143240;
-  --aqua:       #5FAED2;
-  --aqua-bright:#7CC6E8;
-  --aqua-dim:   rgba(95, 174, 210, 0.14);
-  --pale:       #A6C4D6;
-  --pale-dim:   rgba(166, 196, 214, 0.20);
-}
 .g-hero { padding-top: 120px; }
 .g-hero .wrap { padding-bottom: 2rem; }
 .g-title { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.6rem, 7vw, 5rem); letter-spacing: -0.03em; color: var(--text-light); line-height: 0.98; margin: 1rem 0 0.8rem; }
@@ -69,7 +59,7 @@ body[data-view="etudes"] #albumsIndex { display: none; }
 .masonry .imgframe { break-inside: avoid; margin-bottom: 1rem; border-radius: 4px; cursor: pointer; position: relative; }
 .masonry .imgframe img { transition: transform 0.5s var(--ease-out); width: 100%; }
 .masonry .imgframe:hover img { transform: scale(1.04); }
-.masonry .imgframe::after { content: "⤢"; position: absolute; top: 0.7rem; right: 0.7rem; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; background: rgba(13,43,46,0.6); border: 1px solid var(--pale-dim); border-radius: 50%; color: var(--text-light); opacity: 0; transition: opacity 0.25s; font-size: 0.9rem; }
+.masonry .imgframe::after { content: "⤢"; position: absolute; top: 0.7rem; right: 0.7rem; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; background: rgba(19,35,58,0.6); border: 1px solid var(--pale-dim); border-radius: 50%; color: var(--text-light); opacity: 0; transition: opacity 0.25s; font-size: 0.9rem; }
 .masonry .imgframe:hover::after { opacity: 1; }
 .etudes-note { max-width: 60ch; }
 .etudes-note p { color: var(--pale); font-size: 1.05rem; margin-bottom: 1.6rem; }
@@ -77,31 +67,39 @@ body[data-view="etudes"] #albumsIndex { display: none; }
 .etudes-note p b { color: var(--text-light); font-weight: 600; }
 @media (max-width: 880px) { .masonry { column-count: 2; } }
 @media (max-width: 520px) { .masonry { column-count: 2; column-gap: 0.7rem; } .masonry .imgframe { margin-bottom: 0.7rem; } }
+.g-title { font-size: clamp(2.4rem, 6vw, 4rem) !important; letter-spacing: -0.02em; } .ac-count, .g-group-sub, .ac-open { font-family: var(--font-body) !important; text-transform: none !important; letter-spacing: 0 !important; }
 </style>
+
+<!-- social share -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://avelaxonov.github.io/avelina-per-sea/gallery.html" />
+<meta property="og:site_name" content="Avelina, per sea" />
+<meta property="og:title" content="Gallery | Avelina, per sea" />
+<meta property="og:description" content="Photos by and of Avelina Axonov: reefs, places, travel." />
+<meta property="og:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Gallery | Avelina, per sea" />
+<meta name="twitter:description" content="Photos by and of Avelina Axonov: reefs, places, travel." />
+<meta name="twitter:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
 </head>
 <body>
 
 <nav class="nav scrolled">
-  <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix" id="brandSuffix" title="click me">scene</span></a>
+  <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix">sea</span></a>
   <div class="nav-links">
-    <a href="index.html">← Per Sea</a>
-    <a href="index.html#about">About</a>
-    <a href="index.html#research">Research</a>
-    <a href="index.html#gallery">Gallery</a>
-    <a href="index.html#writing">Writing</a>
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Projects</a>
+    <a href="papers.html">Papers</a>
+    <a href="cv.html">CV</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html" class="active" aria-current="page">Gallery</a>
+    <a href="writer.html">Creative</a>
     <a href="index.html#contact" class="cv">Contact</a>
   </div>
   <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
 
-<header class="g-hero bg-dark">
-  <div class="wrap">
-    <div data-reveal="up"><a href="index.html" class="backlink">← back to per sea</a></div>
-    <div class="eyebrow" data-reveal="up" style="margin-top:1.5rem;">Gallery</div>
-    <h1 class="g-title" data-reveal="up" data-delay="80">Seen, per scene.</h1>
-    <p class="g-intro" data-reveal="up" data-delay="140">Three ways of looking — the marine field record, <em>per sea</em>; life in the in-between; and the artistic frame. Open an album, then click any photo to enlarge it.</p>
-  </div>
-</header>
+<header class="g-hero bg-dark"><div class="wrap"><h1 class="g-title">Gallery</h1><p class="g-intro">Reef photos from Belize, places I&rsquo;ve been, and a few of me. More from Belize and Antarctica when I&rsquo;ve sorted them.</p></div></header>
 
 <main>
 
@@ -109,33 +107,33 @@ body[data-view="etudes"] #albumsIndex { display: none; }
 <section class="bg-dark" id="albumsIndex" style="padding-top:1rem;">
   <div class="wrap" style="padding-top:1rem;">
     <div class="albums" data-reveal-stagger="90">
-      <a class="album-card" href="#field" aria-label="Open the From the Field album">
+      <a class="album-card" href="#field" aria-label="Open Underwater">
         <div class="ac-img"><img loading="eager" decoding="async" src="assets/img/hero-parrotfish.jpg" alt="Two rainbow parrotfish over the reef" /></div>
         <div class="ac-veil"></div>
         <div class="ac-body">
-          <div class="ac-count">11 photos · Belize</div>
-          <div class="ac-title">From the Field <span class="per-sea-tag">per sea</span></div>
-          <div class="ac-sub">Lighthouse Reef Atoll — the marine record, on the same reef the housings are tested.</div>
+          <div class="ac-count">11 photos</div>
+          <div class="ac-title">Underwater</div>
+          <div class="ac-sub">Lighthouse Reef Atoll, Belize</div>
           <span class="ac-open">Open album <span class="ac-arrow">→</span></span>
         </div>
       </a>
-      <a class="album-card" href="#personal" aria-label="Open the Personal album">
+      <a class="album-card" href="#personal" aria-label="Open Travel">
         <div class="ac-img"><img loading="eager" decoding="async" src="assets/img/me/kimono-torii.jpg" alt="In kimono at a vermilion torii gate, Japan" /></div>
         <div class="ac-veil"></div>
         <div class="ac-body">
-          <div class="ac-count">12 photos · travel &amp; portrait</div>
-          <div class="ac-title">Personal</div>
-          <div class="ac-sub">Travel, portrait, and the in-between — life outside the field.</div>
+          <div class="ac-count">12 photos</div>
+          <div class="ac-title">Travel</div>
+          <div class="ac-sub">Japan and elsewhere</div>
           <span class="ac-open">Open album <span class="ac-arrow">→</span></span>
         </div>
       </a>
-      <a class="album-card" href="#etudes" aria-label="Open the Études album">
+      <a class="album-card" href="#etudes" aria-label="Open Places">
         <div class="ac-img"><img loading="eager" decoding="async" src="assets/img/etudes/poppy-cupola.jpg" alt="Red poppy held against an octagonal stone cupola" /></div>
         <div class="ac-veil"></div>
         <div class="ac-body">
-          <div class="ac-count">9 photos · @vel.jour</div>
-          <div class="ac-title">Études</div>
-          <div class="ac-sub">The artistic frame — studies in angle, light &amp; composition.</div>
+          <div class="ac-count">9 photos</div>
+          <div class="ac-title">Places</div>
+          <div class="ac-sub">Buildings, gardens and doorways</div>
           <span class="ac-open">Open album <span class="ac-arrow">→</span></span>
         </div>
       </a>
@@ -147,20 +145,20 @@ body[data-view="etudes"] #albumsIndex { display: none; }
 <section class="bg-dark album-view" id="album-field" data-lb-group>
   <div class="wrap" style="padding-top:2rem;">
     <button type="button" class="album-back" data-back data-reveal="up"><span class="ab-arrow">←</span> All albums</button>
-    <h2 class="g-group-title" data-reveal="up">From the Field <span class="per-sea-tag">per sea</span></h2>
-    <div class="g-group-sub" data-reveal="up">Lighthouse Reef Atoll, Belize · static-camera deployment</div>
+    <h2 class="g-group-title" data-reveal="up">Underwater</h2>
+    <div class="g-group-sub" data-reveal="up">Lighthouse Reef Atoll, Belize</div>
     <div class="masonry">
-      <div class="imgframe" data-lightbox="assets/img/hero-parrotfish.jpg" data-caption="Rainbow parrotfish at the surface"><img loading="lazy" decoding="async" src="assets/img/hero-parrotfish.jpg" alt="Two parrotfish" /></div>
-      <div class="imgframe" data-lightbox="assets/img/reef-faces.jpg" data-caption="The school crowds the lens"><img loading="lazy" decoding="async" src="assets/img/reef-faces.jpg" alt="Reef fish close to camera" /></div>
-      <div class="imgframe" data-lightbox="assets/img/diver-v.jpg" data-caption="Descending with the camera rig"><img loading="lazy" decoding="async" src="assets/img/diver-v.jpg" alt="Diver descending" /></div>
-      <div class="imgframe" data-lightbox="assets/img/reef-04.jpg" data-caption="Yellowtail snappers under the surface"><img loading="lazy" decoding="async" src="assets/img/reef-04.jpg" alt="Snappers" /></div>
-      <div class="imgframe" data-lightbox="assets/img/reef-06.jpg" data-caption="Great barracuda over the transect"><img loading="lazy" decoding="async" src="assets/img/reef-06.jpg" alt="Barracuda" /></div>
-      <div class="imgframe" data-lightbox="assets/img/reef-wide.jpg" data-caption="Schoolmaster snapper · housing markers in frame"><img loading="lazy" decoding="async" src="assets/img/reef-wide.jpg" alt="Reef wide" /></div>
+      <div class="imgframe" data-lightbox="assets/img/hero-parrotfish.jpg" data-caption="Rainbow parrotfish"><img loading="lazy" decoding="async" src="assets/img/hero-parrotfish.jpg" alt="Two parrotfish" /></div>
+      <div class="imgframe" data-lightbox="assets/img/reef-faces.jpg" data-caption="Schoolmaster snappers close to the camera"><img loading="lazy" decoding="async" src="assets/img/reef-faces.jpg" alt="Reef fish close to camera" /></div>
+      <div class="imgframe" data-lightbox="assets/img/diver-v.jpg" data-caption="Diving in Belize"><img loading="lazy" decoding="async" src="assets/img/diver-v.jpg" alt="Diver descending" /></div>
+      <div class="imgframe" data-lightbox="assets/img/reef-04.jpg" data-caption="Great barracuda and schoolmaster snappers"><img loading="lazy" decoding="async" src="assets/img/reef-04.jpg" alt="Snappers" /></div>
+      <div class="imgframe" data-lightbox="assets/img/reef-06.jpg" data-caption="Schoolmaster snappers under the surface"><img loading="lazy" decoding="async" src="assets/img/reef-06.jpg" alt="Schoolmaster snappers" /></div>
+      <div class="imgframe" data-lightbox="assets/img/reef-wide.jpg" data-caption="The reef from the camera housing"><img loading="lazy" decoding="async" src="assets/img/reef-wide.jpg" alt="Reef wide" /></div>
       <div class="imgframe" data-lightbox="assets/img/reef-07.jpg" data-caption="Porcupinefish on the seafloor"><img loading="lazy" decoding="async" src="assets/img/reef-07.jpg" alt="Porcupinefish" /></div>
-      <div class="imgframe" data-lightbox="assets/img/reef-05.jpg" data-caption="Snappers and surgeonfish over coral"><img loading="lazy" decoding="async" src="assets/img/reef-05.jpg" alt="Mixed school" /></div>
+      <div class="imgframe" data-lightbox="assets/img/reef-05.jpg" data-caption="Schoolmaster snappers"><img loading="lazy" decoding="async" src="assets/img/reef-05.jpg" alt="Mixed school" /></div>
       <div class="imgframe" data-lightbox="assets/img/reef-08.jpg" data-caption="Schoolmaster snappers near the rig"><img loading="lazy" decoding="async" src="assets/img/reef-08.jpg" alt="Snappers" /></div>
-      <div class="imgframe" data-lightbox="assets/img/diver-h.jpg" data-caption="Working the rig at depth"><img loading="lazy" decoding="async" src="assets/img/diver-h.jpg" alt="Diver horizontal" /></div>
-      <div class="imgframe" data-lightbox="assets/img/beach-selfie.jpg" data-caption="Surface interval · Lighthouse Reef"><img loading="lazy" decoding="async" src="assets/img/beach-selfie.jpg" alt="Beach selfie" /></div>
+      <div class="imgframe" data-lightbox="assets/img/diver-h.jpg" data-caption="Diving in Belize"><img loading="lazy" decoding="async" src="assets/img/diver-h.jpg" alt="Diver horizontal" /></div>
+      <div class="imgframe" data-lightbox="assets/img/beach-selfie.jpg" data-caption="Between dives"><img loading="lazy" decoding="async" src="assets/img/beach-selfie.jpg" alt="Beach selfie" /></div>
     </div>
   </div>
 </section>
@@ -169,20 +167,20 @@ body[data-view="etudes"] #albumsIndex { display: none; }
 <section class="bg-dark album-view" id="album-personal" data-lb-group>
   <div class="wrap" style="padding-top:2rem;">
     <button type="button" class="album-back" data-back data-reveal="up"><span class="ab-arrow">←</span> All albums</button>
-    <h2 class="g-group-title" data-reveal="up">Personal</h2>
-    <div class="g-group-sub" data-reveal="up">Travel, portrait &amp; the in-between — life outside the field</div>
+    <h2 class="g-group-title" data-reveal="up">Travel</h2>
+    <div class="g-group-sub" data-reveal="up">Japan and elsewhere</div>
     <div class="masonry">
       <div class="imgframe" data-lightbox="assets/img/me/kimono-torii.jpg" data-caption="Kimono at the torii gate · Japan"><img loading="lazy" decoding="async" src="assets/img/me/kimono-torii.jpg" alt="In kimono at a vermilion torii gate, Japan" /></div>
+      <div class="imgframe" data-lightbox="assets/img/me/garden.jpg" data-caption="By the garden pond"><img loading="lazy" decoding="async" src="assets/img/me/garden.jpg" alt="Avelina in a blue dress by a garden pond" /></div>
       <div class="imgframe" data-lightbox="assets/img/me/portrait.jpg" data-caption="Self-portrait"><img loading="lazy" decoding="async" src="assets/img/me/portrait.jpg" alt="Portrait" /></div>
-      <div class="imgframe" data-lightbox="assets/img/me/parasol-lake.jpg" data-caption="By the water, red parasol · Japan"><img loading="lazy" decoding="async" src="assets/img/me/parasol-lake.jpg" alt="In kimono with a red parasol by a lake" /></div>
+      <div class="imgframe" data-lightbox="assets/img/me/parasol-lake.jpg" data-caption="By the water"><img loading="lazy" decoding="async" src="assets/img/me/parasol-lake.jpg" alt="In kimono with a red parasol by a lake" /></div>
       <div class="imgframe" data-lightbox="assets/img/me/blossom.jpg" data-caption="Under the cherry blossoms"><img loading="lazy" decoding="async" src="assets/img/me/blossom.jpg" alt="Among cherry blossoms" /></div>
       <div class="imgframe" data-lightbox="assets/img/me/field-1.jpg" data-caption="Dusk in the field"><img loading="lazy" decoding="async" src="assets/img/me/field-1.jpg" alt="Portrait in a red dress in a field at dusk" /></div>
-      <div class="imgframe" data-lightbox="assets/img/me/autumn-pagoda.jpg" data-caption="Autumn, by the five-storey pagoda"><img loading="lazy" decoding="async" src="assets/img/me/autumn-pagoda.jpg" alt="Autumn foliage by a pagoda" /></div>
+      <div class="imgframe" data-lightbox="assets/img/me/autumn-pagoda.jpg" data-caption="Autumn by a pagoda"><img loading="lazy" decoding="async" src="assets/img/me/autumn-pagoda.jpg" alt="Autumn foliage by a pagoda" /></div>
       <div class="imgframe" data-lightbox="assets/img/me/fuji.jpg" data-caption="Fuji on a clear morning"><img loading="lazy" decoding="async" src="assets/img/me/fuji.jpg" alt="Mount Fuji on a clear day" /></div>
       <div class="imgframe" data-lightbox="assets/img/me/noir-hat.jpg" data-caption="Golden hour"><img loading="lazy" decoding="async" src="assets/img/me/noir-hat.jpg" alt="Golden-hour portrait with a hat" /></div>
-      <div class="imgframe" data-lightbox="assets/img/me/field-2.jpg" data-caption="Looking up, last light"><img loading="lazy" decoding="async" src="assets/img/me/field-2.jpg" alt="Portrait looking upward at dusk" /></div>
-      <div class="imgframe" data-lightbox="assets/img/me/ferris-night.jpg" data-caption="City lights"><img loading="lazy" decoding="async" src="assets/img/me/ferris-night.jpg" alt="By a ferris wheel at night" /></div>
-      <div class="imgframe" data-lightbox="assets/img/me/autumn-road.jpg" data-caption="The long way home"><img loading="lazy" decoding="async" src="assets/img/me/autumn-road.jpg" alt="On an autumn road" /></div>
+      <div class="imgframe" data-lightbox="assets/img/me/ferris-night.jpg" data-caption="Ferris wheel at night"><img loading="lazy" decoding="async" src="assets/img/me/ferris-night.jpg" alt="By a ferris wheel at night" /></div>
+      <div class="imgframe" data-lightbox="assets/img/me/autumn-road.jpg" data-caption="Autumn"><img loading="lazy" decoding="async" src="assets/img/me/autumn-road.jpg" alt="On an autumn road" /></div>
       <div class="imgframe" data-lightbox="assets/img/me/overlook.jpg" data-caption="On the overlook"><img loading="lazy" decoding="async" src="assets/img/me/overlook.jpg" alt="At a mountain overlook" /></div>
     </div>
   </div>
@@ -192,24 +190,18 @@ body[data-view="etudes"] #albumsIndex { display: none; }
 <section class="bg-dark album-view" id="album-etudes" data-lb-group>
   <div class="wrap" style="padding-top:2rem;">
     <button type="button" class="album-back" data-back data-reveal="up"><span class="ab-arrow">←</span> All albums</button>
-    <h2 class="g-group-title" data-reveal="up">Études</h2>
-    <div class="g-group-sub" data-reveal="up">The artistic frame · studies in angle, light &amp; composition · @vel.jour</div>
-    <div class="etudes-note" data-reveal="up" style="margin-bottom:2rem;">
-      <p>Not the sea, and not myself — just the <em>scene.</em> Studies in angle, light, and composition, the frame taken for its own sake — gathered here and as <b>études by avelina</b> on Instagram.</p>
-    </div>
+    <h2 class="g-group-title" data-reveal="up">Places</h2>
+    <div class="g-group-sub" data-reveal="up">Buildings, gardens and doorways</div>
     <div class="masonry">
       <div class="imgframe" data-lightbox="assets/img/etudes/poppy-cupola.jpg" data-caption="A poppy against the cupola"><img loading="lazy" decoding="async" src="assets/img/etudes/poppy-cupola.jpg" alt="Red poppy held up against an octagonal stone cupola" /></div>
       <div class="imgframe" data-lightbox="assets/img/etudes/stone-gate.jpg" data-caption="The old wooden gate"><img loading="lazy" decoding="async" src="assets/img/etudes/stone-gate.jpg" alt="Weathered wooden gate under a stone arch, mountains beyond" /></div>
       <div class="imgframe" data-lightbox="assets/img/etudes/monastery-interior.jpg" data-caption="Under the dome"><img loading="lazy" decoding="async" src="assets/img/etudes/monastery-interior.jpg" alt="Stone arches and dome of a dim monastery interior" /></div>
       <div class="imgframe" data-lightbox="assets/img/etudes/tower-roses.jpg" data-caption="A tower through the roses"><img loading="lazy" decoding="async" src="assets/img/etudes/tower-roses.jpg" alt="Church bell tower seen through white roses" /></div>
-      <div class="imgframe" data-lightbox="assets/img/etudes/dome-cross.jpg" data-caption="Looking up at the drum"><img loading="lazy" decoding="async" src="assets/img/etudes/dome-cross.jpg" alt="Ornate church dome and cross against the sky" /></div>
+      <div class="imgframe" data-lightbox="assets/img/etudes/dome-cross.jpg" data-caption="Church dome"><img loading="lazy" decoding="async" src="assets/img/etudes/dome-cross.jpg" alt="Ornate church dome and cross against the sky" /></div>
       <div class="imgframe" data-lightbox="assets/img/etudes/spire-cypress.jpg" data-caption="A spire between the cypress"><img loading="lazy" decoding="async" src="assets/img/etudes/spire-cypress.jpg" alt="Church spire framed between two cypress trees" /></div>
       <div class="imgframe" data-lightbox="assets/img/etudes/window-ivy.jpg" data-caption="Window, frame, ivy"><img loading="lazy" decoding="async" src="assets/img/etudes/window-ivy.jpg" alt="Window framed by concrete and red railings, ivy creeping in" /></div>
       <div class="imgframe" data-lightbox="assets/img/etudes/monument-flag.jpg" data-caption="Stone under the flag"><img loading="lazy" decoding="async" src="assets/img/etudes/monument-flag.jpg" alt="Brutalist monument holding a black stone, Georgian flag above" /></div>
       <div class="imgframe" data-lightbox="assets/img/etudes/concrete-ivy.jpg" data-caption="Concrete and green"><img loading="lazy" decoding="async" src="assets/img/etudes/concrete-ivy.jpg" alt="Concrete beams and pipework overtaken by vines" /></div>
-    </div>
-    <div style="margin-top:2rem;" data-reveal="up">
-      <a class="btn btn-ghost" href="https://instagram.com/vel.jour" target="_blank" rel="noopener">Follow études — @vel.jour →</a>
     </div>
   </div>
 </section>
@@ -219,19 +211,10 @@ body[data-view="etudes"] #albumsIndex { display: none; }
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-brand-row">
-      <img loading="lazy" decoding="async" class="foot-logo" src="assets/logo.png" alt="Avelina, per sea logo" />
-      <div>
-        <div class="foot-brand">Avelina<span class="comma">,</span> per sea</div>
-        <div class="foot-tag">Going deep.</div>
-      </div>
+      <img loading="lazy" decoding="async" class="foot-logo" src="assets/logo.png" alt="" />
+      <div><div class="foot-brand">Avelina<span class="comma">,</span> per sea</div><div class="foot-tag">Avelina Axonov</div></div>
     </div>
-    <nav class="foot-nav">
-      <a href="index.html">← Per Sea</a>
-      <a href="about.html">About</a>
-      <a href="index.html#fieldwork">Fieldwork</a>
-      <a href="writer.html">Writing</a>
-      <a href="index.html#contact">Contact</a>
-    </nav>
+    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Projects</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
   </div>
 </footer>
 
