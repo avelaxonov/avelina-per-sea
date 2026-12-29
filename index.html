@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Avelina, per sea</title>
-<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="icon" type="image/png" href="assets/favicon.png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <meta name="description" content="Avelina Axonov, marine scientist. Coral reefs, animal behavior and fieldwork." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -410,16 +410,15 @@ a.cl-val:hover { color: var(--aqua); transform: translateX(4px); }
 .card-thumb.chart-thumb img { width: 100%; height: 100%; object-fit: contain; padding: 7px; }
 
 .hs, .hs img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.hs img { inset: -10% 0 auto 0; height: 110%; object-fit: cover; opacity: 0; transition: opacity 1.6s ease; } .hs img.on { opacity: 1; }
+.hs { overflow: hidden; } .hs img { inset: -27% auto auto 0; width: 127%; max-width: none; height: 127%; object-fit: cover; opacity: 0; transition: opacity 1.6s ease; } .hs img.on { opacity: 1; }
 .hero { min-height: 92vh; min-height: 92svh; }
 .hero-veil { background: linear-gradient(0deg, rgba(14,27,46,0.86) 0%, rgba(14,27,46,0.35) 45%, rgba(14,27,46,0.12) 74%, rgba(14,27,46,0.42) 88%, rgba(14,27,46,0.8) 100%); }
-@media (max-width: 700px) { .hs img { object-position: 42% 50%; } }
-.hero-name { text-transform: none; font-weight: 700; font-size: clamp(2.6rem, 7vw, 5rem); letter-spacing: -0.02em; line-height: 1.05; }
-.hero-name span b { font-weight: 700; padding-bottom: 0.08em; }
+@media (max-width: 700px) { .hs img { inset: -40% auto auto 0; width: 114%; height: 140%; object-position: 37% 50%; } }
+.hero-name { font-weight: 800; font-size: clamp(3.3rem, 7.4vw, 6rem); }
 .hero-sitename { font-size: clamp(1.15rem, 2.4vw, 1.6rem); margin-top: 0.4rem; }
 .hero-tagline { margin-top: 1.1rem; }
 .hero-footnotes .fn { font-family: var(--font-body); font-size: 0.78rem; }
-.hero-content { padding-bottom: clamp(3.4rem, 7vh, 4.6rem) !important; } .hero-name { font-size: clamp(2.1rem, 4.6vw, 3.4rem) !important; } .hero-sitename { font-size: clamp(1.05rem, 1.8vw, 1.3rem) !important; margin-top: 0.2rem; } .hero-tagline { margin-top: 0.7rem !important; max-width: 44ch; } .hero-footnotes { margin-top: 0.7rem !important; }
+.hero-content { padding-bottom: clamp(3.4rem, 7vh, 4.6rem) !important; } .hero-sitename { font-size: clamp(1.2rem, 2.4vw, 1.8rem) !important; margin-top: 0.5rem !important; } .hero-tagline { margin-top: 0.7rem !important; max-width: 44ch; } .hero-footnotes { margin-top: 0.7rem !important; }
 #bottle { width: 40px !important; opacity: 0.62 !important; } #bottle:hover, #bottle:focus-visible { opacity: 1 !important; }
 #bottle-msg .bm-card { background: #F2E9D8 !important; border: 0 !important; border-radius: 3px !important; color: #2B2A33 !important; box-shadow: 0 24px 60px -20px rgba(0,0,0,0.6) !important; }
 #bottle-msg .bm-eyebrow { font-family: var(--font-body) !important; text-transform: none !important; letter-spacing: 0 !important; font-size: 0.86rem !important; color: #7C6A50 !important; } #bottle-msg .bm-quote { color: #23242E !important; } #bottle-msg .bm-gloss { color: #55504A !important; opacity: 1 !important; }
@@ -484,7 +483,7 @@ a.cl-val:hover { color: var(--aqua); transform: translateX(4px); }
   </div>
   <div class="hero-veil"></div>
   <div class="hero-content">
-    <h1 class="hero-name"><span><b>Avelina Axonov</b></span></h1>
+    <h1 class="hero-name"><span><b>Avelina</b></span><span><b>Axonov</b></span></h1>
     <div class="hero-sitename">Avelina<span class="comma">,</span> per sea<span class="fn-marks"><sup class="fn-mark">1</sup></span></div>
     <p class="hero-tagline">Marine scientist and engineer. I&rsquo;m interested in how animals behave, on coral reefs and on the deeper seafloor.</p>
     <div class="hero-footnotes"><p class="fn fn-1"><sup>1</sup> There&rsquo;s something fishy about this website.</p></div>
@@ -754,7 +753,7 @@ window.addEventListener('load', function () {
 <div id="bottle-msg" aria-hidden="true">
   <div class="bm-card">
     <button class="bm-close" aria-label="Close">&times;</button>
-    <div class="bm-eyebrow">a line in a bottle</div>
+    <div class="bm-eyebrow">A line from one of my poems</div>
     <blockquote class="bm-quote"></blockquote>
     <div class="bm-gloss"></div>
     <div class="bm-src"></div>
@@ -774,22 +773,14 @@ window.addEventListener('load', function () {
     var LINES = [
       { t: 'But on the grave of dreams, the sun will rise one morning, consoling with its beams the flowers of the mourning.', src: 'Heartbreak', slug: 'heartbreak' },
       { t: 'No, I don\u2019t need these stars \u2014 I\u2019ve already got them. They reflect in the depths of your eyes.', src: 'Eyes of Stars', slug: 'eyes-of-stars' },
-      { t: 'When to grasp all the stars I\u2019ll try raising my hand, I\u2019ll find yours in the air next to mine.', src: 'Eyes of Stars', slug: 'eyes-of-stars' },
       { t: 'For as the silkworm weaves the threads of the cradle where its breathing ends, so too the poet with each line refined may find demise in the words intertwined.', src: 'Weaver\u2019s Demise', slug: 'weavers-demise' },
       { t: 'But just as silk garments have the weaver\u2019s trace, the words of the poet have a gentle embrace.', src: 'Weaver\u2019s Demise', slug: 'weavers-demise' },
-      { t: 'Sweet on the tongue, yet deadly to taste \u2014 a flower that lives by the venom it faced.', src: 'A Garden Lit in Red', slug: 'garden-lit-in-red' },
       { t: 'They turn all their wounds into perfume and art; the poison runs sweet in the veins of the heart.', src: 'A Garden Lit in Red', slug: 'garden-lit-in-red' },
       { t: 'Beneath all their sweetness, the bitterness grows \u2014 a truth only one who has tasted it knows.', src: 'A Garden Lit in Red', slug: 'garden-lit-in-red' },
       { t: 'I will touch the infinity and find there my eternity.', src: 'I Can See the Infinity', slug: 'i-can-see-the-infinity' },
-      { t: 'I stare in from the top of the abyss\u2019 endless gates, taking terminal stop where eternity waits.', src: 'Infinity', slug: 'infinity' },
-      { t: 'Your scars will be that part of you which would define what you\u2019ve come through.', src: 'Loathe to Love', slug: 'self-love' },
-      { t: 'But one day, surely, you will rise, forgetting all those lies and cries.', src: 'Loathe to Love', slug: 'self-love' },
       { t: 'You search the sky to see the stars. You\u2019re blinded by the beams of cars.', src: 'Moonlit Road', slug: 'moonlit-road' },
       { t: 'The final day I held in both my hands a branch of lilac from my southern lands.', src: 'My May', slug: 'my-may' },
-      { t: 'I miss the May that\u2019s frozen in my mind, the one that now forever has entwined.', src: 'My May', slug: 'my-may' },
             { t: '\u041d\u0430\u0441\u0442\u0430\u043b \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0439 \u0434\u0435\u043d\u044c, \u043a\u043e\u0433\u0434\u0430 \u0432 \u0440\u0443\u043a\u0430\u0445 \u0434\u0435\u0440\u0436\u0430\u043b\u0430 \u044f \u0441\u0438\u0440\u0435\u043d\u044c.', g: 'There came the last day I held lilac in my hands.', src: '\u041c\u043e\u0439 \u041c\u0430\u0439 \u00b7 \u201cMy May\u201d', slug: 'moy-may' },
-      { t: '\u041e\u043d\u0430 \u043a\u043e\u0432\u0430\u0440\u043d\u0430, \u0431\u0435\u0441\u043f\u043e\u0449\u0430\u0434\u043d\u0430. \u0418 \u0432\u0435\u0434\u044c \u043d\u0435 \u0440\u044f\u0434\u043e\u043c, \u0434\u0430\u043b\u0435\u043a\u0430. \u0422\u0438\u0445\u0430, \u043f\u0440\u0435\u043a\u0440\u0430\u0441\u043d\u0430, \u043d\u0435\u043d\u0430\u0433\u043b\u044f\u0434\u043d\u0430 \u2014 \u0438 \u0432 \u0442\u043e \u0436\u0435 \u0432\u0440\u0435\u043c\u044f \u0442\u0430\u043a \u0431\u043b\u0438\u0437\u043a\u0430.', g: 'She is treacherous, merciless \u2014 far off, and yet so close. Quiet, beautiful, beloved. (Of the deep.)', src: '\u0413\u043b\u0443\u0431\u0438\u043d\u0430 \u00b7 \u201cThe Deep\u201d', slug: 'glubina' },
-      { t: '\u0413\u043b\u0443\u0431\u0438\u043d\u0430, \u043f\u043e\u043a\u043e\u0439 \u0438 \u043c\u043e\u0440\u0435. \u0413\u043b\u0443\u0431\u0438\u043d\u0430, \u0443\u0442\u0440\u0430\u0442\u0430, \u0433\u043e\u0440\u0435.', g: 'The deep: stillness, and the sea. The deep: loss, and grief.', src: '\u0413\u043b\u0443\u0431\u0438\u043d\u0430 \u00b7 \u201cThe Deep\u201d', slug: 'glubina' },
       { t: '\u041d\u0438\u0447\u0442\u043e \u043d\u0435\u0432\u0435\u0447\u043d\u043e \u043f\u043e\u0434 \u043b\u0443\u043d\u043e\u0439, \u043d\u0438\u0447\u0442\u043e \u2014 \u043f\u043e\u0434 \u0437\u0432\u0451\u0437\u0434\u0430\u043c\u0438 \u0432 \u043d\u043e\u0447\u0438.', g: 'Nothing is eternal under the moon \u2014 nothing, beneath the stars at night.', src: '\u0413\u043e\u0440\u0438\u0442 \u0417\u0432\u0435\u0437\u0434\u0430 \u00b7 \u201cA Star Is Burning\u201d', slug: 'gorit-zvezda' },
       { t: '\u042f \u0441\u043c\u043e\u0442\u0440\u044e \u0432 \u0431\u0435\u0441\u043a\u043e\u043d\u0435\u0447\u043d\u043e\u0441\u0442\u044c \u2014 \u043c\u043e\u044f \u0436\u0438\u0437\u043d\u044c \u0441\u043a\u043e\u0440\u043e\u0442\u0435\u0447\u043d\u0430.', g: 'I gaze into the infinite \u2014 my life is fleeting.', src: '\u0411\u0435\u0441\u043a\u043e\u043d\u0435\u0447\u043d\u043e\u0441\u0442\u044c \u00b7 \u201cInfinity\u201d', slug: 'beskonechnost' },
       { t: '\u041a\u0442\u043e \u0437\u0438\u043c\u0443 \u043f\u043e\u043b\u044e\u0431\u0438\u0442 \u2014 \u0442\u043e\u0442 \u0442\u043e\u0447\u043d\u043e \u043c\u0435\u0440\u0442\u0432\u0435\u0446.', g: 'Whoever falls in love with winter is surely a dead man.', src: '\u0421\u043d\u0435\u0436\u043d\u0430\u044f \u0434\u0435\u0432\u0430 \u00b7 \u201cThe Snow Maiden\u201d', slug: 'snezhnaya-deva' },
@@ -804,7 +795,7 @@ window.addEventListener('load', function () {
       var L = LINES[i];
       qEl.textContent = '\u201c' + L.t + '\u201d';
       if (L.g) { gEl.textContent = L.g; gEl.style.display = 'block'; } else { gEl.style.display = 'none'; }
-      sEl.innerHTML = '\u2014 from <a href="poem.html?p=' + L.slug + '">' + L.src + '</a>, in Weaver\u2019s Cradle';
+      sEl.innerHTML = 'From my poem <a href="poem.html?p=' + L.slug + '">' + L.src + '</a>';
       // replay the pour animation each time a new line surfaces
       var card = modal.querySelector('.bm-card');
       card.classList.remove('pouring'); void card.offsetWidth; card.classList.add('pouring');

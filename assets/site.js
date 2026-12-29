@@ -395,8 +395,8 @@
         + '.fun-bubble.below::before{top:-15px;left:calc(var(--ax,50%) - 12px);}'
         + '.fun-bubble.above::after{bottom:-7px;left:var(--ax,50%);margin-left:-7px;border-bottom:inherit;border-right:inherit;}'
         + '.fun-bubble.above::before{bottom:-15px;left:calc(var(--ax,50%) + 4px);}'
-        + '.fun-bubble.t-sea{background:#fdfcf5;color:#27302f;border:2.5px solid #5bb6b2;box-shadow:3px 4px 0 rgba(157,191,224,0.22),0 10px 22px rgba(0,0,0,0.12);}'
-        + '.fun-bubble.t-sea .fb-label{color:#2c8d88;}'
+        + '.fun-bubble.t-sea{background:#fdfcf5;color:#27302f;border:2.5px solid #6283AF;box-shadow:3px 4px 0 rgba(98,131,175,0.22),0 10px 22px rgba(0,0,0,0.12);}'
+        + '.fun-bubble.t-sea .fb-label{color:#335786;}'
         + '.fun-bubble.t-silk{background:#fffaf0;color:#3b3024;border:2.5px solid #cFa766;box-shadow:3px 4px 0 rgba(199,162,99,0.26),0 10px 22px rgba(0,0,0,0.12);}'
         + '.fun-bubble.t-silk .fb-label{color:#a06f1f;}'
         + '@media (prefers-reduced-motion: reduce){.fun-bubble{transition:opacity .15s;transform:none;}.fun-bubble.show{transform:none;}}';
@@ -492,7 +492,7 @@
 
   // 1) a quiet note for anyone who opens the console
   try {
-    console.log('%c  per sea  ', 'background:#13233A;color:#9DBFE0;font:600 14px/1.8 monospace;padding:2px 6px;');
+    console.log('%c  per sea  ', 'background:#0F1C2C;color:#7190B9;font:600 14px/1.8 monospace;padding:2px 6px;');
     console.log('%cReef-search, per sea. If you are reading this, you went deep enough to find the console. Hello. \uD83D\uDC19', 'color:#E39A86;font:italic 12px/1.6 serif;');
   } catch (e) {}
 
@@ -504,7 +504,7 @@
   function pageRipple(x, y, opts) {
     opts = opts || {};
     if (reduce) return;
-    var accent = getComputedStyle(document.documentElement).getPropertyValue('--aqua').trim() || '#9DBFE0';
+    var accent = getComputedStyle(document.documentElement).getPropertyValue('--aqua').trim() || '#7190B9';
     var R = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) * 1.08;
     var rings = opts.rings || 4;
     var layer = document.createElement('div');
