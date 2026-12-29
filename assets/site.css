@@ -296,7 +296,6 @@ section { position: relative; }
 .btn, .backlink { text-transform: none; font-family: var(--font-body); font-size: 0.95rem; letter-spacing: 0; }
 .foot-nav a { text-transform: none; font-family: var(--font-body); font-size: 0.88rem; letter-spacing: 0; }
 .foot-tag, .foot-copy, .foot-report { font-family: var(--font-body); letter-spacing: 0; font-size: 0.8rem; }
-.foot-logo { filter: hue-rotate(32deg) saturate(0.8); }
 @media (max-width: 1240px) { .depth-gauge { flex-direction: row; gap: 0.4rem; } .depth-gauge .dg-zone { display: block; max-width: none; text-align: left; } .depth-gauge .dgs-lbl { display: none; } .depth-gauge .dg-surface { padding: 8px 4px; margin: 0; opacity: 0.8; } }
 .depth-gauge .dg-read, .depth-gauge .dg-zone, .depth-gauge .dg-label, .depth-gauge .dg-surface { font-family: var(--font-body); }
 .depth-gauge .dg-zone { text-transform: none; letter-spacing: 0; font-size: 0.72rem; } .depth-gauge .dgs-lbl { text-transform: none; letter-spacing: 0; font-size: 0.72rem; }
