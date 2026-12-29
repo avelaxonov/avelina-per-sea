@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Projects | Avelina, per sea</title>
-<meta name="description" content="Underwater cameras and sensors, field studies, and engineering projects by Avelina Axonov." />
+<title>Research | Avelina, per sea</title>
+<meta name="description" content="Field studies, underwater cameras and sensors, and engineering projects by Avelina Axonov." />
 <link rel="icon" type="image/png" href="assets/logo.png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -51,19 +51,21 @@
 .pc-code { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 0.92rem; color: #2F5D8F; }
 .pc p { font-size: 0.9rem; color: #434D5B; margin-top: 0.4rem; flex: 1; }
 .pc-who { font-family: var(--font-mono); font-size: 0.66rem; color: #6F7A8A; margin-top: 0.7rem; line-height: 1.5; }
-.pj-hero .wrap { padding-bottom: 2rem; } .pj-title { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -0.02em; }
+.pj-grid { grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 1rem; } .pc-media { aspect-ratio: 2/1; } .pc-body { padding: 0.8rem 1rem 1rem; } .pc h3 { font-size: 1.05rem; } .pc:hover { transform: translateY(-2px); }
+@media (max-width: 640px) { .pj-grid { grid-template-columns: 1fr; gap: 0.7rem; } .pc { flex-direction: row; } .pc-media { flex: 0 0 104px; aspect-ratio: auto; } .pc-body { padding: 0.75rem 0.9rem; min-width: 0; } }
+.pj-sec { margin: 3.2rem 0 1.4rem; } .pj-sec:first-child { margin-top: 0; } .pj-sec h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); } .pj-sec p { color: #56606F; margin-top: 0.3rem; } .pj-hero .wrap { padding-bottom: 2rem; } .pj-title { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -0.02em; }
 .pj-filters button, .pj-filters .pj-count, .pc-who { font-family: var(--font-body); text-transform: none; letter-spacing: 0; font-size: 0.9rem; } .pc-who { font-size: 0.8rem; } .pc-code { font-style: normal; font-family: var(--font-body); }
 </style>
 <!-- social share -->
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://avelaxonov.github.io/avelina-per-sea/portfolio.html" />
 <meta property="og:site_name" content="Avelina, per sea" />
-<meta property="og:title" content="Projects | Avelina, per sea" />
-<meta property="og:description" content="Underwater cameras and sensors, field studies, and engineering projects by Avelina Axonov." />
+<meta property="og:title" content="Research | Avelina, per sea" />
+<meta property="og:description" content="Field studies, underwater cameras and sensors, and engineering projects by Avelina Axonov." />
 <meta property="og:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Projects | Avelina, per sea" />
-<meta name="twitter:description" content="Underwater cameras and sensors, field studies, and engineering projects by Avelina Axonov." />
+<meta name="twitter:title" content="Research | Avelina, per sea" />
+<meta name="twitter:description" content="Field studies, underwater cameras and sensors, and engineering projects by Avelina Axonov." />
 <meta name="twitter:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
 </head>
 <body>
@@ -72,65 +74,66 @@
   <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix">sea</span></a>
   <div class="nav-links">
     <a href="index.html">Home</a>
-    <a href="portfolio.html" class="active" aria-current="page">Projects</a>
+    <a href="portfolio.html" class="active" aria-current="page">Research</a>
     <a href="papers.html">Papers</a>
     <a href="cv.html">CV</a>
     <a href="about.html">About</a>
     <a href="gallery.html">Gallery</a>
-    <a href="writer.html">Creative</a>
     <a href="index.html#contact" class="cv">Contact</a>
+    <a href="writer.html" data-quiet>Creative</a>
   </div>
   <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
 
 <header class="pj-hero bg-dark">
   <div class="wrap">
-    <h1 class="pj-title">Projects</h1>
-    <p class="pj-intro">Things I&rsquo;ve built and studied, mostly underwater. Some pages are still being written.</p>
+    <h1 class="pj-title">Research</h1>
+    <p class="pj-intro">Field studies first, then the tools I&rsquo;ve built, for them and for other projects.</p>
   </div>
 </header>
 
 <section class="pj-paper">
   <div class="wrap">
-    <div class="pj-filters" role="toolbar" aria-label="Filter projects">
-      <button type="button" data-f="all" aria-pressed="true">All</button>
-      <button type="button" data-f="marine" aria-pressed="false">Marine</button>
-      <button type="button" data-f="engineering" aria-pressed="false">Engineering</button>
-      <button type="button" data-f="software" aria-pressed="false">Software</button>
-      <span class="pj-count" id="pjCount"></span>
-    </div>
-    <div class="pj-grid" id="pjGrid">
+    <div class="pj-sec"><h2>Studies and fieldwork</h2><p>Reefs in Belize, the Antarctic Peninsula, the Gulf of Maine, and my first lab project.</p></div>
+    <div class="pj-grid">
       <a class="pc" href="project.html?p=red-herring" data-tags="marine engineering">
         <div class="pc-media"><img loading="lazy" decoding="async" src="assets/img/red-herring/pods-farred.jpg" alt="" /></div>
         <div class="pc-body"><h3>Baited drop camera</h3><div class="pc-code">Red Herring</div><p>Compares how animals react to white, red and far-red light around the same bait.</p><div class="pc-who">Independent research, Dr. Miles Silman</div></div>
-      </a>
-      <a class="pc" href="project.html?p=balistes" data-tags="marine engineering">
-        <div class="pc-media"><img loading="lazy" decoding="async" src="assets/img/reef-wide.jpg" alt="" /></div>
-        <div class="pc-body"><h3>Towed reef camera</h3><div class="pc-code">Balistes</div><p>A camera housing towed behind a small boat to film the seafloor along a line.</p><div class="pc-who">With Madison DiGirolamo, labs of Dr. Kyle Luthy and Dr. Miles Silman</div></div>
       </a>
       <a class="pc" href="project.html?p=antarctica" data-tags="marine">
         <div class="pc-media"><img loading="lazy" decoding="async" src="assets/img/red-herring/rig-white-red.jpg" alt="" /></div>
         <div class="pc-body"><h3>Antarctic Peninsula fieldwork</h3><div class="pc-code">December 2026</div><p>Taking the baited camera and the towed camera to Antarctica on the MV Ushuaia.</p><div class="pc-who">CGS 170, Wake Forest</div></div>
       </a>
       <a class="pc" href="study-crepusculum.html" data-tags="marine">
-        <div class="pc-media"><img loading="lazy" decoding="async" src="assets/img/crep/photos/pm-barracuda.jpg" alt="" /></div>
+        <div class="pc-media"><img loading="lazy" decoding="async" src="assets/img/crep/photos/pm-snapper.jpg" alt="" /></div>
         <div class="pc-body"><h3>Dawn and dusk on a coral reef</h3><div class="pc-code">Twilight on the Reef</div><p>Which fish use the same patch reef before sunrise and before sunset.</p><div class="pc-who">ENV 391, Dr. Miles Silman, Belize 2026</div></div>
+      </a>
+      <a class="pc" href="project.html?p=bigelow" data-tags="marine">
+        <div class="pc-media"><div class="pc-art maine"></div></div>
+        <div class="pc-body"><h3>Gulf of Maine oceanography</h3><div class="pc-code">Bigelow Laboratory</div><p>CTD casts, chlorophyll and plankton samples, and salinity and density analysis in R.</p><div class="pc-who">BIO 342, Bigelow Laboratory for Ocean Sciences</div></div>
+      </a>
+      <a class="pc" href="project.html?p=rbc" data-tags="engineering">
+        <div class="pc-media"><div class="pc-art cell"></div></div>
+        <div class="pc-body"><h3>Red blood cell electrophysiology</h3><div class="pc-code">RBC study</div><p>How storage and handling change the electrical properties of red blood cells.</p><div class="pc-who">Dr. Erin Henslee’s lab, 2022</div></div>
+      </a>
+    </div>
+    <div class="pj-sec"><h2>Engineering and tools</h2><p>Camera housings, sensors, software, and my senior capstone.</p></div>
+    <div class="pj-grid">
+      <a class="pc" href="project.html?p=balistes" data-tags="marine engineering">
+        <div class="pc-media"><img loading="lazy" decoding="async" src="assets/img/reef-wide.jpg" alt="" /></div>
+        <div class="pc-body"><h3>Towed reef camera</h3><div class="pc-code">Balistes</div><p>A camera housing towed behind a small boat to film the seafloor along a line.</p><div class="pc-who">With Madison DiGirolamo, labs of Dr. Kyle Luthy and Dr. Miles Silman</div></div>
       </a>
       <a class="pc" href="project.html?p=holothuria" data-tags="marine engineering">
         <div class="pc-media"><div class="pc-art holo"></div></div>
         <div class="pc-body"><h3>Underwater depth logger</h3><div class="pc-code">Holothuria</div><p>A waterproof sensor on a custom circuit board that records depth next to the towed camera.</p><div class="pc-who">Labs of Dr. Kyle Luthy and Dr. Miles Silman</div></div>
       </a>
       <a class="pc" href="project.html?p=species-counter" data-tags="software marine">
-        <div class="pc-media"><img loading="lazy" decoding="async" src="assets/img/species-counter/04-dense-frame.jpg" alt="" /></div>
+        <div class="pc-media"><img loading="lazy" decoding="async" src="assets/img/species-counter/02-add-species.jpg" alt="" /></div>
         <div class="pc-body"><h3>Reef photo species counter</h3><div class="pc-code">Species Count</div><p>A MATLAB app for counting species in survey photos and exporting the numbers.</p><div class="pc-who">2026</div></div>
       </a>
       <a class="pc" href="project.html?p=balistes-scale" data-tags="software marine">
-        <div class="pc-media"><img loading="lazy" decoding="async" src="assets/img/reef-05.jpg" alt="" /></div>
+        <div class="pc-media"><img loading="lazy" decoding="async" src="assets/img/crep/photos/pm-bluetang.jpg" alt="" /></div>
         <div class="pc-body"><h3>Photo scaling tool</h3><div class="pc-code">Balistes Scale Tool</div><p>Finds the laser dots in seafloor photos and uses them to work out the scale.</p><div class="pc-who">MATLAB</div></div>
-      </a>
-      <a class="pc" href="project.html?p=bigelow" data-tags="marine">
-        <div class="pc-media"><div class="pc-art maine"></div></div>
-        <div class="pc-body"><h3>Gulf of Maine oceanography</h3><div class="pc-code">Bigelow Laboratory</div><p>CTD casts, chlorophyll and plankton samples, and salinity and density analysis in R.</p><div class="pc-who">BIO 342, Bigelow Laboratory for Ocean Sciences</div></div>
       </a>
       <a class="pc" href="project.html?p=saturn" data-tags="engineering marine">
         <div class="pc-media"><div class="pc-art saturn"></div></div>
@@ -144,10 +147,6 @@
         <div class="pc-media"><div class="pc-art fire"></div></div>
         <div class="pc-body"><h3>Wildfire sensor capsule</h3><div class="pc-code">Thermopod</div><p>A heat-resistant capsule with thermocouples and a datalogger, part of the same capstone.</p><div class="pc-who">2025</div></div>
       </a>
-      <a class="pc" href="project.html?p=rbc" data-tags="engineering">
-        <div class="pc-media"><div class="pc-art cell"></div></div>
-        <div class="pc-body"><h3>Red blood cell electrophysiology</h3><div class="pc-code">RBC study</div><p>How storage and handling change the electrical properties of red blood cells.</p><div class="pc-who">Dr. Erin Henslee’s lab, 2022</div></div>
-      </a>
     </div>
   </div>
 </section>
@@ -158,30 +157,12 @@
       <img loading="lazy" decoding="async" class="foot-logo" src="assets/logo.png" alt="" />
       <div><div class="foot-brand">Avelina<span class="comma">,</span> per sea</div><div class="foot-tag">Avelina Axonov</div></div>
     </div>
-    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Projects</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
+    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Research</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
   </div>
 </footer>
 
 <script src="assets/site.js"></script>
 <script src="assets/game.js"></script>
-<script>
-(function () {
-  var btns = [].slice.call(document.querySelectorAll('.pj-filters button'));
-  var cards = [].slice.call(document.querySelectorAll('#pjGrid .pc'));
-  var count = document.getElementById('pjCount');
-  function apply(f) {
-    var n = 0;
-    cards.forEach(function (c) { var ok = f === 'all' || (' ' + c.dataset.tags + ' ').indexOf(' ' + f + ' ') !== -1; c.classList.toggle('hide', !ok); if (ok) n++; });
-    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.f === f ? 'true' : 'false'); });
-    count.textContent = n + (n === 1 ? ' project' : ' projects');
-    try { sessionStorage.setItem('perSea.pjFilter', f); } catch (e) {}
-  }
-  btns.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.f); }); });
-  var start = 'all'; try { start = sessionStorage.getItem('perSea.pjFilter') || 'all'; } catch (e) {}
-  var q = new URLSearchParams(location.search).get('f'); if (q) start = q;
-  apply(start);
-})();
-</script>
 
 </body>
 </html>

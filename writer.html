@@ -222,6 +222,9 @@ body { background: var(--deep-sea); }
 .w-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(30,10,17,0.55) 0%, rgba(30,10,17,0.10) 28%, rgba(30,10,17,0.12) 62%, rgba(30,10,17,0.92) 100%); pointer-events: none; }
 .w-photo figcaption { position: absolute; left: 0; right: 0; bottom: clamp(1.1rem, 3vw, 2rem); z-index: 2; text-align: center; font-family: var(--font-serif); font-style: italic; font-size: clamp(1.05rem, 2.2vw, 1.5rem); color: #F4E7E5; text-wrap: balance; padding: 0 var(--gutter); text-shadow: 0 2px 24px rgba(20,6,10,0.7); }
 .w-photo figcaption .em { color: var(--amber); }
+.lib-grid.list { margin-top: 1.4rem; border-top: 1px solid var(--pale-dim); } .lib-grid.list .work, .lib-grid.list .work.feature { display: grid; grid-template-columns: minmax(200px, 17rem) 1fr auto; gap: 1.6rem; background: none; border: 0; border-bottom: 1px solid var(--pale-dim); border-radius: 0; margin: 0; padding: 0.95rem 0.6rem; } .lib-grid.list .work:hover { transform: none; background: rgba(224,176,160,0.06); }
+.lib-grid.list .work h3 { grid-column: 1; grid-row: 1; } .lib-grid.list .excerpt { -webkit-line-clamp: 1; grid-column: 2; grid-row: 1; } .lib-grid.list .work-top { grid-column: 3; grid-row: 1; } .lg-h { grid-column: 1 / -1; font-family: var(--font-serif); font-size: 1.15rem; color: var(--amber); margin-top: 1rem; } .lib-grid.list .lg-h { padding: 1.9rem 0.6rem 0.5rem; margin: 0; border-bottom: 1px solid var(--pale-dim); } .lib-grid.list { border-top: 0; } .lib-grid.list .work.feature .excerpt ~ .excerpt { display: none; } .sortbar { margin-top: 1.1rem; } .tabs { margin-top: 1.6rem; }
+@media (max-width: 720px) { .lib-grid.list .work, .lib-grid.list .work.feature { grid-template-columns: 1fr; gap: 0.35rem; padding: 0.85rem 0.2rem; } .lib-grid.list .work-top { grid-column: 1; grid-row: 2; } .lib-grid.list .lg-h { padding-left: 0.2rem; } .sortbar { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; } .sortbar-label { display: none; } .sortbar select { width: 100%; min-width: 0; } .sortbar #sortSel { grid-column: 1 / -1; } }
 .w-hero { min-height: 60vh; padding-bottom: 2.5rem; } .w-title { font-family: var(--font-serif); font-weight: 600; font-size: clamp(2.8rem, 7vw, 5.4rem); letter-spacing: -0.01em; } .w-title em { font-weight: 400; }
 .w-tagline { font-family: var(--font-serif); font-style: normal; font-weight: 400; max-width: 30ch; } .w-epi .w-epi-quote { font-size: clamp(1.1rem, 1.9vw, 1.45rem); }
 .w-epi .w-epi-src, .w-epi .w-epi-tag { font-family: var(--font-body); letter-spacing: 0; font-size: 0.86rem; }
@@ -230,11 +233,11 @@ body { background: var(--deep-sea); }
 .section-title, .work h3 { font-family: var(--font-serif); font-weight: 600; } .tab, .badge, .work-status, .work-foot, .vt, .sortbar-label, .sortbar select, .date-badge { font-family: var(--font-body) !important; text-transform: none !important; letter-spacing: 0 !important; } .badge, .work .date-badge { font-size: 0.74rem; } .tab { font-size: 0.9rem; } .work .work-status, .work .work-foot { font-size: 0.84rem; }
 .work .excerpt.italic { font-family: var(--font-serif); }
 .st-in .wrap { padding-top: 2.5rem; padding-bottom: 0; }
-.st-pane { position: relative; display: grid; grid-template-columns: 0.8fr 1.2fr; align-items: center; gap: 2rem; overflow: hidden; border-radius: 10px; padding: clamp(1.4rem, 3vw, 2.2rem); color: #16222B; background: linear-gradient(120deg, #EAF1F6, #F3EEF8 55%, #FAEFF1); box-shadow: 0 0 60px -14px rgba(224,176,160,0.45); transition: transform 0.3s; }
-.st-pane:hover { transform: translateY(-3px); } .st-pane h2 { font-family: 'Cormorant Garamond', var(--font-serif); font-size: clamp(2.2rem, 5vw, 3.2rem); } .st-pane h2 span { font: 400 1rem var(--font-body); color: #52616B; } .st-pane p { margin-top: 0.5rem; color: #2C3A44; } .st-go { display: inline-block; margin-top: 0.9rem; color: #7A3247; font-weight: 600; }
-.st-sh { width: 100%; height: auto; max-height: 220px; } .st-sh path { transform-box: fill-box; transform-origin: center; animation: shd 9s ease-in-out infinite alternate; } .st-sh .f2 { animation-duration: 12s; animation-direction: alternate-reverse; } .st-sh .f3 { animation-duration: 15s; } @keyframes shd { from { transform: translateY(-6px) rotate(-5deg); } to { transform: translateY(8px) rotate(6deg); } }
+.st-pane { position: relative; display: grid; grid-template-columns: 0.45fr 1.55fr; align-items: center; gap: 2rem; overflow: hidden; border-radius: 10px; padding: clamp(1rem, 2vw, 1.5rem) clamp(1.2rem, 3vw, 2rem); color: var(--text-light); background: linear-gradient(120deg, #1d1230, #2a1026 60%, #250b14); border: 1px solid rgba(224,176,160,0.18); transition: transform 0.3s; }
+.st-pane:hover { transform: translateY(-3px); } .st-pane h2 { font-family: 'Cormorant Garamond', var(--font-serif); font-size: clamp(1.8rem, 4vw, 2.5rem); } .st-pane h2 span { font: 400 1rem var(--font-body); color: var(--pale); } .st-pane p { margin-top: 0.4rem; color: var(--pale); } .st-go { display: inline-block; margin-top: 0.7rem; color: var(--amber); }
+.st-sh { width: 100%; height: auto; max-height: 130px; } .st-sh path { transform-box: fill-box; transform-origin: center; animation: shd 9s ease-in-out infinite alternate; } .st-sh .f2 { animation-duration: 12s; animation-direction: alternate-reverse; } .st-sh .f3 { animation-duration: 15s; } @keyframes shd { from { transform: translateY(-6px) rotate(-5deg); } to { transform: translateY(8px) rotate(6deg); } }
 .gm img, .gm-folk { width: 100%; aspect-ratio: 16/8; object-fit: cover; border-radius: 4px; margin-bottom: 1rem; } .gm-folk { background: radial-gradient(60% 60% at 70% 30%, #e0b85e, #9b2d34 55%, #3a0f16); } .cr-games .wrap { padding-top: 0; }
-@media (max-width: 700px) { .st-pane { grid-template-columns: 1fr; gap: 0.6rem; } .st-sh { max-height: 130px; } }
+@media (max-width: 700px) { .st-pane { grid-template-columns: 1fr; gap: 0.6rem; } .st-sh { max-height: 84px; } }
 </style>
 <link rel="stylesheet" href="assets/cradle.css" />
 </head>
@@ -244,13 +247,13 @@ body { background: var(--deep-sea); }
   <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix">sea</span></a>
   <div class="nav-links">
     <a href="index.html">Home</a>
-    <a href="portfolio.html">Projects</a>
+    <a href="portfolio.html">Research</a>
     <a href="papers.html">Papers</a>
     <a href="cv.html">CV</a>
     <a href="about.html">About</a>
     <a href="gallery.html">Gallery</a>
-    <a href="writer.html" class="active" aria-current="page">Creative</a>
     <a href="index.html#contact" class="cv">Contact</a>
+    <a href="writer.html" data-quiet class="active" aria-current="page">Creative</a>
   </div>
   <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
@@ -279,17 +282,17 @@ body { background: var(--deep-sea); }
 <!-- MEANING -->
 <section class="w-meaning">
   <div class="wrap">
-    <p>A silkworm&rsquo;s cocoon is its cradle, and in silk making it&rsquo;s also the place it never leaves. The name comes from that, and from the poem above. I&rsquo;ve been writing in Russian and English since 2016.</p>
+    <p>A silkworm&rsquo;s cocoon is its cradle, and in silk making it&rsquo;s also the place it never leaves. The name comes from that, and from the poem above.</p>
   </div>
 </section>
 
 <!-- STEKLO -->
 <section class="st-in">
   <div class="wrap">
-    <a class="st-pane" href="steklo.html">
-      <svg class="st-sh" viewBox="0 0 400 300" aria-hidden="true"><g fill-opacity=".34" stroke="#fff" stroke-opacity=".8"><path class="f1" d="M60 60l54-30 28 52-46 34z" fill="#7fd3ff"/><path class="f2" d="M190 40l62 18-20 60-48-10z" fill="#a98bff"/><path class="f3" d="M300 70l48 34-30 48-44-22z" fill="#ff7a8a"/><path class="f2" d="M96 160l50 8-8 58-56-14z" fill="#ffb86b"/><path class="f1" d="M210 160l64 24-34 58-52-32z" fill="#8ff0a4"/><path class="f3" d="M320 200l40 14-12 44-42-16z" fill="#7fd3ff"/></g></svg>
+    <a class="st-pane" href="steklo.html" data-glass>
+      <svg class="st-sh" viewBox="0 0 400 300" aria-hidden="true"><g fill-opacity=".2" stroke="#fff" stroke-opacity=".28"><path class="f1" d="M60 60l54-30 28 52-46 34z" fill="#7fd3ff"/><path class="f2" d="M190 40l62 18-20 60-48-10z" fill="#a98bff"/><path class="f3" d="M300 70l48 34-30 48-44-22z" fill="#ff7a8a"/><path class="f2" d="M96 160l50 8-8 58-56-14z" fill="#ffb86b"/><path class="f1" d="M210 160l64 24-34 58-52-32z" fill="#8ff0a4"/><path class="f3" d="M320 200l40 14-12 44-42-16z" fill="#7fd3ff"/></g></svg>
       <div><h2>Steklo <span>Стекло, &ldquo;glass&rdquo;</span></h2>
-      <p>A fantasy series I&rsquo;ve been working on since 2016. It has its own page.</p>
+      <p>A fantasy series I&rsquo;m writing. It has its own page.</p>
       <span class="st-go">Open Steklo &rarr;</span></div>
     </a>
   </div>
@@ -303,8 +306,8 @@ body { background: var(--deep-sea); }
         <h2 class="section-title" data-reveal="up" style="margin-top:0.8rem;">Library</h2>
       </div>
       <div class="view-toggle" data-reveal="up">
-        <button class="vt active" data-view="grid" aria-label="Grid view"><span></span><span></span><span></span><span></span> Cards</button>
-        <button class="vt" data-view="list" aria-label="List view"><span class="bar"></span><span class="bar"></span><span class="bar"></span> List</button>
+        <button class="vt" data-view="grid" aria-label="Grid view"><span></span><span></span><span></span><span></span> Cards</button>
+        <button class="vt active" data-view="list" aria-label="List view"><span class="bar"></span><span class="bar"></span><span class="bar"></span> List</button>
       </div>
     </div>
     <div class="tabs" data-reveal="up" id="tabs">
@@ -330,7 +333,8 @@ body { background: var(--deep-sea); }
       </select>
       <span class="sortbar-label" style="margin-left:0.4rem;">Sort</span>
       <select id="sortSel" aria-label="Sort works">
-        <option value="title" selected>Title · A → Z</option>
+        <option value="type" selected>By type</option>
+        <option value="title">Title · A → Z</option>
         <option value="title-desc">Title · Z → A</option>
         <option value="featured">Featured order</option>
         <option value="date-new">Date written · newest</option>
@@ -338,7 +342,7 @@ body { background: var(--deep-sea); }
       </select>
     </div>
 
-    <div class="lib-grid" id="libGrid">
+    <div class="lib-grid list" id="libGrid">
 
       <!-- FEATURE: signature short story -->
       <a class="work feature" href="story.html" data-cat="prose" id="prose-anchor" data-lang="en" data-date="2023" data-title="A Bird and A Star">
@@ -429,7 +433,7 @@ body { background: var(--deep-sea); }
       <img loading="lazy" decoding="async" class="foot-logo" src="assets/img/silkworm-mark-zoom.png" alt="" />
       <div><div class="foot-brand">Weaver's <span class="comma">Cradle</span></div><div class="foot-tag">creative writing by Avelina Axonov</div></div>
     </div>
-    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Projects</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
+    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Research</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
   </div>
 </footer>
 
@@ -690,7 +694,17 @@ body { background: var(--deep-sea); }
         return mode === 'date-new' ? db - da : da - db;
       });
     }
-    // feature card stays pinned at the very top
+    [].slice.call(grid.querySelectorAll('.lg-h')).forEach(function (h) { h.remove(); });
+    if (mode === 'type') {
+      var kind = function (w) { return w.getAttribute('data-translation') === '1' ? 3 : w.getAttribute('data-cat') === 'prose' ? 0 : w.getAttribute('data-cat') === 'academic' ? 4 : w.getAttribute('data-lang') === 'ru' ? 2 : 1; };
+      ['Stories', 'Poems in English', 'Poems in Russian', 'Translations', 'Essays and research'].forEach(function (name, k) {
+        var g = works.filter(function (w) { return kind(w) === k; }).sort(function (a, b) { return titleKey(a).localeCompare(titleKey(b), undefined, { numeric: true }); });
+        if (!g.length) return;
+        var h = document.createElement('h3'); h.className = 'lg-h'; h.textContent = name; h._items = g; grid.appendChild(h);
+        g.forEach(function (w) { grid.appendChild(w); });
+      });
+      return;
+    }
     feat.concat(rest).forEach(function (w) { grid.appendChild(w); });
   }
 
@@ -716,6 +730,7 @@ body { background: var(--deep-sea); }
       w.style.display = ok ? '' : 'none';
       if (ok) shown++;
     });
+    [].slice.call(grid.querySelectorAll('.lg-h')).forEach(function (h) { h.style.display = h._items.some(function (w) { return w.style.display !== 'none'; }) ? '' : 'none'; });
     if (emptyEl) {
       if (shown === 0) {
         var parts = [];
@@ -764,7 +779,7 @@ body { background: var(--deep-sea); }
   });
 
   // default view: alphabetical A → Z
-  applySort('title');
+  applySort('type');
 })();
 </script>
 <script>
@@ -779,5 +794,6 @@ body { background: var(--deep-sea); }
     if (worm) worm.addEventListener('click', function (e) { e.stopPropagation(); open = false; drop.classList.remove('dropped'); });
   })();
 </script>
+<script src="assets/glass.js"></script>
 </body>
 </html>

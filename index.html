@@ -6,7 +6,7 @@
 <title>Avelina, per sea</title>
 <link rel="icon" type="image/png" href="assets/logo.png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
-<meta name="description" content="Avelina Axonov. Marine science, underwater cameras and sensors." />
+<meta name="description" content="Avelina Axonov, marine scientist. Coral reefs, animal behavior and fieldwork." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -410,20 +410,28 @@ a.cl-val:hover { color: var(--aqua); transform: translateX(4px); }
 .card-thumb.chart-thumb img { width: 100%; height: 100%; object-fit: contain; padding: 7px; }
 
 .hs, .hs img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.hs img { object-fit: cover; opacity: 0; transition: opacity 1.6s ease; } .hs img.on { opacity: 1; }
+.hs img { inset: -10% 0 auto 0; height: 110%; object-fit: cover; opacity: 0; transition: opacity 1.6s ease; } .hs img.on { opacity: 1; }
 .hero { min-height: 92vh; min-height: 92svh; }
-.hero-veil { background: linear-gradient(0deg, rgba(14,27,46,0.86) 0%, rgba(14,27,46,0.35) 45%, rgba(14,27,46,0.12) 75%, rgba(14,27,46,0.45) 100%); }
+.hero-veil { background: linear-gradient(0deg, rgba(14,27,46,0.86) 0%, rgba(14,27,46,0.35) 45%, rgba(14,27,46,0.12) 74%, rgba(14,27,46,0.42) 88%, rgba(14,27,46,0.8) 100%); }
+@media (max-width: 700px) { .hs img { object-position: 42% 50%; } }
 .hero-name { text-transform: none; font-weight: 700; font-size: clamp(2.6rem, 7vw, 5rem); letter-spacing: -0.02em; line-height: 1.05; }
 .hero-name span b { font-weight: 700; padding-bottom: 0.08em; }
 .hero-sitename { font-size: clamp(1.15rem, 2.4vw, 1.6rem); margin-top: 0.4rem; }
 .hero-tagline { margin-top: 1.1rem; }
 .hero-footnotes .fn { font-family: var(--font-body); font-size: 0.78rem; }
+.hero-content { padding-bottom: clamp(3.4rem, 7vh, 4.6rem) !important; } .hero-name { font-size: clamp(2.1rem, 4.6vw, 3.4rem) !important; } .hero-sitename { font-size: clamp(1.05rem, 1.8vw, 1.3rem) !important; margin-top: 0.2rem; } .hero-tagline { margin-top: 0.7rem !important; max-width: 44ch; } .hero-footnotes { margin-top: 0.7rem !important; }
+#bottle { width: 40px !important; opacity: 0.62 !important; } #bottle:hover, #bottle:focus-visible { opacity: 1 !important; }
+#bottle-msg .bm-card { background: #F2E9D8 !important; border: 0 !important; border-radius: 3px !important; color: #2B2A33 !important; box-shadow: 0 24px 60px -20px rgba(0,0,0,0.6) !important; }
+#bottle-msg .bm-eyebrow { font-family: var(--font-body) !important; text-transform: none !important; letter-spacing: 0 !important; font-size: 0.86rem !important; color: #7C6A50 !important; } #bottle-msg .bm-quote { color: #23242E !important; } #bottle-msg .bm-gloss { color: #55504A !important; opacity: 1 !important; }
+#bottle-msg .bm-src { font-family: var(--font-body) !important; letter-spacing: 0 !important; font-size: 0.88rem !important; color: #55504A !important; } #bottle-msg .bm-src a { color: #A64A36 !important; border-color: rgba(166,74,54,0.4) !important; }
+#bottle-msg .bm-close, #bottle-msg .bm-close:hover { color: #55504A !important; } #bottle-msg .bm-again { font-family: var(--font-body) !important; letter-spacing: 0 !important; font-size: 0.88rem !important; color: #55504A !important; border-color: rgba(85,80,74,0.4) !important; } #bottle-msg .bm-again:hover { color: #A64A36 !important; border-color: #A64A36 !important; }
 .hs-cap { position: absolute; right: calc(var(--gutter) + 40px); bottom: 1.4rem; z-index: 2; font-size: 0.8rem; color: var(--pale); }
 .h-about { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
 .h-bio p { margin-top: 1.1rem; font-size: 1.08rem; max-width: 60ch; } .h-bio .h-lab { font-weight: 600; margin-top: 1.8rem; }
 .h-int { margin: 0.5rem 0 0 1.2rem; line-height: 1.8; } .h-btns { margin-top: 2rem; display: flex; gap: 0.6rem; flex-wrap: wrap; }
 .h-photo { aspect-ratio: 4/5; border-radius: 6px; } .h-photo img { object-position: 50% 30%; }
 .h-facts { margin-top: 1rem; font-size: 0.92rem; } .h-facts div { padding: 0.6rem 0; border-bottom: 1px solid rgba(27,37,51,0.14); } .h-facts dt { font-weight: 600; } .h-facts a { border-bottom: 1px solid rgba(47,93,143,0.4); }
+.fx-slide { grid-template-columns: 0.8fr 1.2fr !important; } .fx-media { max-height: 300px; } @media (max-width: 800px) { .fx-slide { grid-template-columns: 1fr !important; } .fx-media { max-height: 200px; } }
 .fx-tags { font-size: 0.86rem; color: var(--pale); } .fx-body h3 { font-size: clamp(1.4rem, 2.6vw, 2rem); margin-top: 0.4rem; }
 .fx-code { font-style: normal; font-size: 1rem; } .fx-who, .fx-go, .hp-sub, .hp-kind, .hp-more { font-family: var(--font-body); text-transform: none; letter-spacing: 0; } .fx-who { font-size: 0.86rem; } .fx-go { font-size: 0.95rem; } .hp-sub { font-size: 0.95rem; font-weight: 600; } .hp-kind { font-size: 0.82rem; }
 .fx-art.art-winch { background: linear-gradient(160deg, #a7b0b8, #59636e 55%, #2b323a); } .fx-art span { font-size: clamp(1.3rem, 3vw, 2rem); }
@@ -437,11 +445,11 @@ a.cl-val:hover { color: var(--aqua); transform: translateX(4px); }
 <meta property="og:url" content="https://avelaxonov.github.io/avelina-per-sea/" />
 <meta property="og:site_name" content="Avelina, per sea" />
 <meta property="og:title" content="Avelina, per sea" />
-<meta property="og:description" content="Avelina Axonov. Marine science, underwater cameras and sensors." />
+<meta property="og:description" content="Avelina Axonov, marine scientist. Coral reefs, animal behavior and fieldwork." />
 <meta property="og:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Avelina, per sea" />
-<meta name="twitter:description" content="Avelina Axonov. Marine science, underwater cameras and sensors." />
+<meta name="twitter:description" content="Avelina Axonov, marine scientist. Coral reefs, animal behavior and fieldwork." />
 <meta name="twitter:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
 </head>
 <body>
@@ -450,13 +458,13 @@ a.cl-val:hover { color: var(--aqua); transform: translateX(4px); }
   <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix">sea</span></a>
   <div class="nav-links">
     <a href="index.html" class="active" aria-current="page">Home</a>
-    <a href="portfolio.html">Projects</a>
+    <a href="portfolio.html">Research</a>
     <a href="papers.html">Papers</a>
     <a href="cv.html">CV</a>
     <a href="about.html">About</a>
     <a href="gallery.html">Gallery</a>
-    <a href="writer.html">Creative</a>
     <a href="index.html#contact" class="cv">Contact</a>
+    <a href="writer.html" data-quiet>Creative</a>
   </div>
   <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
@@ -472,22 +480,20 @@ a.cl-val:hover { color: var(--aqua); transform: translateX(4px); }
 <section class="hero" id="hero">
   <div class="hs" id="hs">
     <img class="on" fetchpriority="high" decoding="async" src="assets/img/hero-parrotfish.jpg" alt="Two rainbow parrotfish over a shallow reef in Belize" />
-    <img decoding="async" data-src="assets/img/reef-04.jpg" alt="Great barracuda beside a school of schoolmaster snapper" />
     <img decoding="async" data-src="assets/img/reef-07.jpg" alt="Porcupinefish over the reef" />
-    <img decoding="async" data-src="assets/img/reef-faces.jpg" alt="Schoolmaster snappers close to the camera" />
   </div>
   <div class="hero-veil"></div>
   <div class="hero-content">
     <h1 class="hero-name"><span><b>Avelina Axonov</b></span></h1>
     <div class="hero-sitename">Avelina<span class="comma">,</span> per sea<span class="fn-marks"><sup class="fn-mark">1</sup></span></div>
-    <p class="hero-tagline">I&rsquo;m interested in how animals behave on coral reefs, and I work on underwater cameras and sensors.</p>
+    <p class="hero-tagline">Marine scientist. I&rsquo;m interested in how animals behave, on coral reefs and on the deeper seafloor.</p>
     <div class="hero-footnotes"><p class="fn fn-1"><sup>1</sup> There&rsquo;s something fishy about this website.</p></div>
   </div>
   <div class="hs-cap" id="hsCap">Rainbow parrotfish, Belize</div>
 </section>
 <script>
 (function(){var w=document.getElementById('hs'),c=document.getElementById('hsCap');if(!w||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-var im=[].slice.call(w.children),cap=['Rainbow parrotfish, Belize','Great barracuda and schoolmaster snappers, Belize','Porcupinefish, Belize','Schoolmaster snappers, Belize'],i=0;
+var im=[].slice.call(w.children),cap=['Rainbow parrotfish, Belize','Porcupinefish, Belize'],i=0;
 function step(){if(document.hidden)return;var n=(i+1)%im.length,x=im[n];
 function go(){im[i].classList.remove('on');x.classList.add('on');c.textContent=cap[n];i=n;}
 if(x.dataset.src){x.onload=go;x.src=x.dataset.src;x.removeAttribute('data-src');}else go();}
@@ -559,7 +565,7 @@ window.addEventListener('load', function () {
           <li>Behavior of animals on coral reefs</li>
           <li>Predator and prey interactions</li>
           <li>Cephalopods, sharks and rays</li>
-          <li>Underwater cameras and sensors</li>
+          <li>Life on the deeper seafloor</li>
         </ul>
         <div class="h-btns"><a class="btn btn-solid" href="about.html">More about me</a> <a class="btn btn-ghost" href="cv.html">CV</a></div>
       </div>
@@ -578,8 +584,8 @@ window.addEventListener('load', function () {
 <section class="bg-dark" id="projects">
   <div class="wrap">
     <div class="fx-head">
-      <h2 class="section-title">Projects</h2>
-      <a class="btn btn-ghost" href="portfolio.html">All projects</a>
+      <h2 class="section-title">Research</h2>
+      <a class="btn btn-ghost" href="portfolio.html">All research and projects</a>
     </div>
     <div class="fx" id="fx" aria-roledescription="carousel" aria-label="Projects">
       <div class="fx-stage">
@@ -606,18 +612,18 @@ window.addEventListener('load', function () {
           </div>
         </article>
         <article class="fx-slide">
-          <a class="fx-media" href="study-crepusculum.html" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/img/crep/photos/pm-barracuda.jpg" alt="Barracuda passing a school of snappers" /></a>
+          <a class="fx-media" href="study-crepusculum.html" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/img/crep/photos/pm-snapper.jpg" alt="A school of blue tangs and doctorfish" /></a>
           <div class="fx-body">
             <div class="fx-tags">Belize, March 2026</div>
             <h3><a href="study-crepusculum.html">Dawn and dusk on a coral reef</a></h3>
-            <div class="fx-code">Independent study</div>
+            <div class="fx-code">Twilight on the Reef</div>
             <p>One camera on one patch reef, before sunrise and before sunset, and a count of which fish were there.</p>
             <div class="fx-who">ENV 391 with Dr. Miles Silman</div>
             <a class="fx-go" href="study-crepusculum.html">Open project <span>&rarr;</span></a>
           </div>
         </article>
         <article class="fx-slide">
-          <a class="fx-media" href="project.html?p=species-counter" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/img/species-counter/04-dense-frame.jpg" alt="The species counting app with a crowded reef photo" /></a>
+          <a class="fx-media" href="project.html?p=species-counter" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/img/species-counter/02-add-species.jpg" alt="The species counting app with a reef photo" /></a>
           <div class="fx-body">
             <div class="fx-tags">MATLAB app, 2026</div>
             <h3><a href="project.html?p=species-counter">Reef photo species counter</a></h3>
@@ -666,7 +672,7 @@ window.addEventListener('load', function () {
       <div>
         <div class="hp-sub">Theses and independent research</div>
         <a class="hp-item" href="study-crepusculum.html"><span class="hp-kind">Independent study, 2026</span><b>Twilight on the Reef</b><span class="hp-where">Fish activity at dawn and dusk, Belize</span></a>
-        <a class="hp-item" href="essay-garden-of-women.html"><span class="hp-kind">Honors thesis, 2026</span><b>A Garden of Women</b><span class="hp-where">Female agency in <i>The Apothecary Diaries</i></span></a>
+        <a class="hp-item" href="project.html?p=red-herring"><span class="hp-kind">Independent research, in progress</span><b>Red Herring</b><span class="hp-where">How animals react to white, red and far-red light, Antarctic Peninsula</span></a>
       </div>
     </div>
   </div>
@@ -680,8 +686,8 @@ window.addEventListener('load', function () {
       <a class="btn btn-ghost" href="gallery.html">More photos</a>
     </div>
     <div class="g-strip" data-lb-group>
-      <div class="imgframe" data-lightbox="assets/img/reef-08.jpg" data-caption="Schoolmaster snappers, Lighthouse Reef"><img loading="lazy" decoding="async" src="assets/img/reef-08.jpg" alt="School of schoolmaster snappers" /></div>
-      <div class="imgframe" data-lightbox="assets/img/diver-v.jpg" data-caption="Diving in Belize"><img loading="lazy" decoding="async" src="assets/img/diver-v.jpg" alt="Diver in blue water" /></div>
+      <div class="imgframe" data-lightbox="assets/img/hero-parrotfish.jpg" data-caption="Rainbow parrotfish, Lighthouse Reef"><img loading="lazy" decoding="async" src="assets/img/hero-parrotfish.jpg" alt="Two parrotfish" /></div>
+      <div class="imgframe" data-lightbox="assets/img/me/kimono-torii.jpg" data-caption="Japan"><img loading="lazy" decoding="async" src="assets/img/me/kimono-torii.jpg" alt="Avelina in a kimono by torii gates" /></div>
       <div class="imgframe" data-lightbox="assets/img/reef-07.jpg" data-caption="Porcupinefish, Lighthouse Reef"><img loading="lazy" decoding="async" src="assets/img/reef-07.jpg" alt="Porcupinefish" /></div>
       <div class="imgframe" data-lightbox="assets/img/me/fuji.jpg" data-caption="Mount Fuji"><img loading="lazy" decoding="async" src="assets/img/me/fuji.jpg" alt="Avelina in front of Mount Fuji" /></div>
     </div>
@@ -693,7 +699,7 @@ window.addEventListener('load', function () {
   <div class="wrap h-contact">
     <div>
       <h2 class="section-title">Contact</h2>
-      <p>I&rsquo;m looking for fieldwork and research opportunities in marine science. Questions about the cameras are welcome, and so are fish puns.</p>
+      <p>I&rsquo;m looking for fieldwork and research opportunities in marine science. Questions are welcome, and so are fish puns.</p>
     </div>
     <dl>
       <div><dt>Email</dt><dd><a href="mailto:avelaxonov@gmail.com">avelaxonov@gmail.com</a><br><a href="mailto:akseaa21@wfu.edu">akseaa21@wfu.edu</a></dd></div>
@@ -711,7 +717,7 @@ window.addEventListener('load', function () {
       <img loading="lazy" decoding="async" class="foot-logo" src="assets/logo.png" alt="" />
       <div><div class="foot-brand">Avelina<span class="comma">,</span> per sea</div><div class="foot-tag">Avelina Axonov</div></div>
     </div>
-    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Projects</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
+    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Research</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
   </div>
 </footer>
 

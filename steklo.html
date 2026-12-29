@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-glass-in lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,7 +19,7 @@
 .cr-kicker { font-family: 'Jost', var(--font-body); font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--pale); margin-top: 1.8rem; }
 .cr-title { font-family: var(--font-cr-display); font-weight: 700; font-size: clamp(3rem, 8vw, 5.6rem); line-height: 0.95; letter-spacing: 0.01em; color: var(--text-light); margin-top: 0.4rem; cursor: pointer; }
 .cr-title em { font-style: italic; font-weight: 500; color: var(--amber); }
-.cr-lede { font-family: var(--font-cr-body); font-size: clamp(1.05rem, 1.8vw, 1.2rem); line-height: 1.6; color: #3D4B55; max-width: 44ch; margin-top: 1.3rem; }
+.cr-lede { font-family: var(--font-cr-body); font-size: clamp(1.05rem, 1.8vw, 1.2rem); line-height: 1.6; color: #B4BBD3; max-width: 44ch; margin-top: 1.3rem; }
 .cr-jump { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1.6rem; }
 .cr-jump a { font-family: 'Jost', var(--font-body); font-size: 0.82rem; padding: 0.45rem 1rem; border-radius: 999px; border: 1px solid var(--pale-dim); background: var(--cr-pane); color: var(--text-light); transition: border-color 0.2s, transform 0.2s; }
 .cr-jump a:hover { border-color: var(--aqua); transform: translateY(-2px); }
@@ -46,16 +46,16 @@
 .sk-head .cr-kicker { margin-top: 0; }
 .sk-title { font-family: var(--font-cr-display); font-weight: 700; font-size: clamp(2.4rem, 5.5vw, 3.6rem); letter-spacing: 0.03em; color: var(--text-light); line-height: 1; margin-top: 0.4rem; }
 .sk-title .ru { font-family: 'Jost', var(--font-body); font-weight: 400; font-size: 0.9rem; letter-spacing: 0.06em; color: var(--pale); margin-left: 0.4rem; }
-.sk-tag { font-family: var(--font-cr-display); font-size: clamp(1.2rem, 2.4vw, 1.5rem); color: #3D4B55; margin-top: 0.5rem; }
+.sk-tag { font-family: var(--font-cr-display); font-size: clamp(1.2rem, 2.4vw, 1.5rem); color: #B4BBD3; margin-top: 0.5rem; }
 .sk-status { display: inline-flex; align-items: center; gap: 0.6rem; font-family: 'Jost', var(--font-body); font-size: 0.82rem; padding: 0.5rem 1rem; border-radius: 999px; background: var(--cr-pane); border: 1px solid var(--pale-dim); }
 .sk-status .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--aqua); box-shadow: 0 0 0 4px var(--aqua-dim); }
-.cr-p { font-family: var(--font-cr-body); font-size: 1.08rem; line-height: 1.7; color: #2C3A44; max-width: 64ch; margin-top: 1.2rem; }
+.cr-p { font-family: var(--font-cr-body); font-size: 1.08rem; line-height: 1.7; color: #C9CFE3; max-width: 64ch; margin-top: 1.2rem; }
 .cr-h3 { font-family: var(--font-cr-display); font-weight: 700; font-size: 1.6rem; color: var(--text-light); margin: 2.6rem 0 1rem; }
 .st-kind { font-family: 'Jost', var(--font-body); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--c, var(--pale)); }
 .sk-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem; }
 .sk-story { padding: 1.4rem 1.5rem; border-top: 3px solid var(--c); }
 .sk-story h3 { font-family: var(--font-cr-display); font-weight: 700; font-size: 1.9rem; color: var(--text-light); margin: 0.3rem 0 0.5rem; }
-.sk-story p { font-family: var(--font-cr-body); font-size: 1rem; line-height: 1.65; color: #2C3A44; }
+.sk-story p { font-family: var(--font-cr-body); font-size: 1rem; line-height: 1.65; color: #C9CFE3; }
 .st-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.8rem; }
 .st-tile { padding: 1rem 1rem 1.1rem; border-top: 3px solid var(--c); transition: transform 0.35s var(--ease-out); }
 .st-tile:hover { transform: translateY(-3px); }
@@ -64,7 +64,7 @@
 .st-mean { font-family: var(--font-cr-display); font-style: italic; color: var(--c); font-size: 1rem; }
 .st-genre { font-family: 'Jost', var(--font-body); font-size: 0.72rem; color: var(--pale); margin-top: 0.3rem; }
 .st-tile ul { list-style: none; margin-top: 0.6rem; display: flex; flex-direction: column; gap: 0.35rem; }
-.st-tile li { font-family: 'Jost', var(--font-body); font-size: 0.78rem; color: #3D4B55; display: flex; flex-direction: column; background: rgba(255,255,255,0.55); border-radius: 3px; padding: 0.35rem 0.5rem; }
+.st-tile li { font-family: 'Jost', var(--font-body); font-size: 0.78rem; color: #B4BBD3; display: flex; flex-direction: column; background: rgba(255,255,255,0.05); border-radius: 3px; padding: 0.35rem 0.5rem; }
 .st-tile li em { font-style: normal; font-size: 0.64rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--pale); }
 .st-tile li em.now { color: var(--c); font-weight: 600; }
 .sk-split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); }
@@ -72,23 +72,23 @@
 .sk-cast li { display: grid; grid-template-columns: 11rem 1fr; gap: 0.8rem; padding: 0.55rem 0; border-bottom: 1px solid var(--pale-dim); align-items: baseline; }
 .sk-cast b { font-family: var(--font-cr-display); font-weight: 700; font-size: 1.15rem; color: var(--text-light); position: relative; padding-left: 1rem; }
 .sk-cast b::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 7px; height: 7px; transform: rotate(45deg); background: var(--c); }
-.sk-cast span { font-family: var(--font-cr-body); font-size: 0.95rem; color: #3D4B55; }
+.sk-cast span { font-family: var(--font-cr-body); font-size: 0.95rem; color: #B4BBD3; }
 .sk-bits { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
-.sk-bits li { font-family: var(--font-cr-body); font-size: 0.98rem; line-height: 1.6; color: #2C3A44; padding-left: 1.2rem; position: relative; }
+.sk-bits li { font-family: var(--font-cr-body); font-size: 0.98rem; line-height: 1.6; color: #C9CFE3; padding-left: 1.2rem; position: relative; }
 .sk-bits li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 8px; height: 10px; clip-path: polygon(50% 0, 100% 40%, 70% 100%, 0 80%, 10% 20%); background: linear-gradient(135deg, #7fd3ff, #a98bff, #ff7ad1); }
 .sk-behind { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); padding: clamp(1.4rem, 3vw, 2rem); margin-top: 2.8rem; position: relative; overflow: hidden; }
 .sk-behind::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--cr-prism); opacity: 0.7; }
 .sk-behind h3 { font-family: var(--font-cr-display); font-weight: 700; font-size: 1.6rem; color: var(--text-light); margin: 0.3rem 0 0.6rem; }
-.sk-behind p { font-family: var(--font-cr-body); font-size: 1rem; line-height: 1.65; color: #2C3A44; margin-bottom: 0.8rem; }
+.sk-behind p { font-family: var(--font-cr-body); font-size: 1rem; line-height: 1.65; color: #C9CFE3; margin-bottom: 0.8rem; }
 .sk-behind p b { color: var(--aqua); }
 .sk-progress { list-style: none; align-self: center; display: flex; flex-direction: column; gap: 0; border-left: 2px solid; border-image: linear-gradient(180deg, var(--c-otg), var(--c-obl), var(--c-osk)) 1; }
 .sk-progress li { display: flex; flex-direction: column; padding: 0.7rem 0 0.7rem 1.1rem; position: relative; }
-.sk-progress li::before { content: ""; position: absolute; left: -6px; top: 1.05rem; width: 10px; height: 10px; transform: rotate(45deg); background: #EEF1F4; border: 2px solid var(--aqua); }
+.sk-progress li::before { content: ""; position: absolute; left: -6px; top: 1.05rem; width: 10px; height: 10px; transform: rotate(45deg); background: #0D1122; border: 2px solid var(--aqua); }
 .sk-progress b { font-family: 'Jost', var(--font-body); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--aqua); }
-.sk-progress span { font-family: var(--font-cr-body); font-size: 0.95rem; color: #2C3A44; }
+.sk-progress span { font-family: var(--font-cr-body); font-size: 0.95rem; color: #C9CFE3; }
 /* poems */
 .pf-filters { display: flex; gap: 0.4rem; flex-wrap: wrap; }
-.pf-filters button { font-family: 'Jost', var(--font-body); font-size: 0.82rem; padding: 0.45rem 1rem; border-radius: 999px; border: 1px solid var(--pale-dim); background: var(--cr-pane); color: #3D4B55; cursor: pointer; transition: all 0.2s; }
+.pf-filters button { font-family: 'Jost', var(--font-body); font-size: 0.82rem; padding: 0.45rem 1rem; border-radius: 999px; border: 1px solid var(--pale-dim); background: var(--cr-pane); color: #B4BBD3; cursor: pointer; transition: all 0.2s; }
 .pf-filters button[aria-pressed="true"] { background: var(--text-light); color: #fff; border-color: var(--text-light); }
 .poem-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 0.9rem; margin-top: 1.8rem; }
 .poem-card { display: flex; flex-direction: column; gap: 0.3rem; padding: 1.1rem 1.2rem 1.2rem; color: var(--text-light); transition: transform 0.3s var(--ease-out), border-color 0.3s; position: relative; overflow: hidden; }
@@ -97,7 +97,7 @@
 .poem-card.hide { display: none; }
 .poem-card .pk { font-family: 'Jost', var(--font-body); font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pale); }
 .poem-card h4 { font-family: var(--font-cr-display); font-weight: 700; font-size: 1.35rem; line-height: 1.15; }
-.poem-card p { font-family: var(--font-cr-body); font-style: italic; font-size: 0.95rem; color: #3D4B55; line-height: 1.5; }
+.poem-card p { font-family: var(--font-cr-body); font-style: italic; font-size: 0.95rem; color: #B4BBD3; line-height: 1.5; }
 .cr-more { margin-top: 1.4rem; font-family: 'Jost', var(--font-body); font-size: 0.85rem; padding: 0.6rem 1.3rem; border-radius: 999px; border: 1px solid var(--pale-dim); background: var(--cr-pane); color: var(--text-light); cursor: pointer; }
 .cr-more:hover { border-color: var(--aqua); }
 /* stories */
@@ -107,7 +107,7 @@
 .sc-art img { width: 100%; max-width: 220px; }
 .sc-body h3 { font-family: var(--font-cr-display); font-weight: 700; font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin: 0.3rem 0 0.6rem; }
 .sc-quote { font-family: var(--font-cr-display); font-style: italic; font-size: 1.2rem; line-height: 1.45; color: var(--text-light); margin-bottom: 0.8rem; }
-.sc-body p { font-family: var(--font-cr-body); color: #2C3A44; line-height: 1.6; }
+.sc-body p { font-family: var(--font-cr-body); color: #C9CFE3; line-height: 1.6; }
 .sc-go { display: inline-block; margin-top: 1rem; font-family: 'Jost', var(--font-body); font-size: 0.85rem; color: var(--aqua); }
 .cr-note { margin-top: 1.4rem; font-family: var(--font-cr-body); font-size: 0.95rem; color: var(--pale); }
 /* overlay reader, light */
@@ -149,6 +149,13 @@
 @media (max-width: 860px) { .cr-hero-grid, .sk-two, .sk-split, .sk-behind, .story-card { grid-template-columns: 1fr; } .sc-art { max-width: 280px; } }
 @media (max-width: 560px) { .st-row { grid-template-columns: 1fr 1fr; } .sk-cast li { grid-template-columns: 1fr; gap: 0.1rem; } }
 .sk-page { padding-top: 110px; border-top: 0; } .sk-page::before { display: none; }
+:root { --deep-sea: #0D1122; --deep-sea-2: #0A0D1B; --dark-teal: #141930; --aqua: #A9B8F0; --aqua-bright: #C3CEF8; --aqua-dim: rgba(169,184,240,0.2); --amber: #D9B878; --text-light: #E8EAF5; --pale: #A3AAC6; --pale-dim: rgba(200,210,255,0.14); --cr-pane: rgba(30,37,70,0.5); --cr-edge: rgba(255,255,255,0.04); --c-otg: #D9B878; --c-osk: #8FA6EE; --c-obl: #B39AF0; --c-ost: #E58BA0; --c-obr: #A6B1BD; }
+html { background: #0D1122; }
+body { background: radial-gradient(55% 40% at 88% 0%, rgba(110,130,230,0.14), transparent 70%), radial-gradient(45% 35% at 0% 40%, rgba(150,110,220,0.12), transparent 70%), radial-gradient(40% 30% at 60% 100%, rgba(200,90,130,0.09), transparent 72%), #0D1122; background-attachment: fixed; }
+.nav.scrolled { background: rgba(13,17,34,0.86); border-bottom-color: rgba(200,210,255,0.1); } .nav-links a.cv { color: #0D1122; } .site-foot { background: #0A0D1B; }
+@media (max-width: 1024px) { .nav-links { background: rgba(13,17,34,0.98); } }
+.cr-pane { border-color: rgba(200,210,255,0.12); box-shadow: none; } #shards { opacity: 0.75; }
+.sk-bits { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2.6rem; } @media (max-width: 760px) { .sk-bits { grid-template-columns: 1fr; } }
 </style>
 
 <meta property="og:type" content="website" />
@@ -158,18 +165,19 @@
 <meta property="og:image" content="https://avelaxonov.github.io/avelina-per-sea/assets/img/hero-parrotfish.jpg" />
 </head>
 <body>
+<script src="assets/glass.js"></script>
 
 <nav class="nav scrolled">
   <a href="index.html" class="nav-logo"><span class="dot"></span>Avelina<span class="comma">,</span>&nbsp;per <span class="suffix">sea</span></a>
   <div class="nav-links">
     <a href="index.html">Home</a>
-    <a href="portfolio.html">Projects</a>
+    <a href="portfolio.html">Research</a>
     <a href="papers.html">Papers</a>
     <a href="cv.html">CV</a>
     <a href="about.html">About</a>
     <a href="gallery.html">Gallery</a>
-    <a href="writer.html" class="active" aria-current="page">Creative</a>
     <a href="index.html#contact" class="cv">Contact</a>
+    <a href="writer.html" data-quiet class="active" aria-current="page">Creative</a>
   </div>
   <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
@@ -184,7 +192,7 @@
         <p class="sk-tag">A fantasy series in progress: two stories in the same world, thousands of years apart.</p>
       </div>
     </div>
-    <p class="cr-p">I&rsquo;m writing the first Oskolki book now. The rest is planned. Every part of it is named after something broken or left behind: shards, wreckage, echoes, remains. The present-day story and the eras before it are written so you can read them in almost any order, and they meet in the last book.</p>
+    <p class="cr-p">I don&rsquo;t write it in order. I move around between the books. Every part of it is named after something broken or left behind: shards, wreckage, echoes, remains. The present-day story and the eras before it are written so you can read them in almost any order, and they meet in the last book.</p>
 
     <div class="sk-two">
       <div class="sk-story cr-pane" style="--c:var(--c-osk)">
@@ -233,33 +241,19 @@
         </div>
     </div>
 
-    <div class="sk-split">
-      <div>
-        <h3 class="cr-h3">A few of the people in it</h3>
-        <ul class="sk-cast"><li style="--c:var(--c-osk)"><b>Annet</b><span>dress designer, newly arrived at the palace</span></li><li style="--c:var(--c-osk)"><b>Eirene &amp; Yuliana</b><span>two sisters, one with weak lungs and one with pet spiders</span></li><li style="--c:var(--c-osk)"><b>Theo</b><span>captain of the castle guard</span></li><li style="--c:var(--c-osk)"><b>Arthur</b><span>runs his family&rsquo;s silk estate</span></li><li style="--c:var(--c-osk)"><b>Adenos</b><span>the palace chamberlain, always one glove on</span></li><li style="--c:var(--c-obl)"><b>Ariya &amp; Derwin</b><span>two of the Svechii, who carry the Light</span></li><li style="--c:var(--c-obl)"><b>Sirinheya</b><span>a healer remembered in an old folk epic</span></li></ul>
-      </div>
-      <div>
-        <h3 class="cr-h3">Small shards</h3>
-        <ul class="sk-bits">
-          <li>Three of the countries are named after Alkonost, Sirin and Gamayun, the magical birds of Russian folklore.</li>
-          <li>Stained glass there is called <i>vyreika</i>, after the temple town where the first great windows were made.</li>
-          <li>In the old language, light and water share a letter, because light lives in water: prisms, rainbows.</li>
-          <li>The world runs on a lot of real biology: heredity, poisons, silk.</li>
-        </ul>
-      </div>
-    </div>
+    <h3 class="cr-h3">Small shards</h3>
+    <ul class="sk-bits"><li>Three of the countries are named after Alkonost, Sirin and Gamayun, the magical birds of Russian folklore.</li><li>Stained glass there is called <i>vyreika</i>, after the temple town where the first great windows were made.</li><li>In the old language, light and water share a letter, because light lives in water. Water bends each color by a slightly different amount, and that is how a rainbow happens.</li><li>The people who carry the Light are called Svechii, from <i>svecha</i>, a candle.</li><li>The dead are remembered with candles and song until the main candle goes out.</li><li>Moths tilt their backs toward the brightest light. That works with the sky, but near a candle it sends them in circles.</li><li>Silk matters a lot in the story. One real cocoon is a single thread, up to about 900 meters long, and silkworms aren&rsquo;t worms but moth caterpillars.</li><li>Spider silk is stronger than steel for its weight, and one spider can spin up to seven kinds of it.</li><li>Every title starts with O: Otglasi, Oskolki, Oblomki, Ostanki, Obrezki.</li></ul>
 
     <div class="sk-behind cr-pane">
       <div>
         <div class="st-kind">Behind it</div>
         <h3>How it&rsquo;s being built</h3>
         <p>Steklo is the reason I got into linguistics. The world needed names, the names needed languages, and now it has its own, with their own sound rules and a script I first drew in 2016. Most of my notes are in Russian; the books are in English.</p>
-        <p>To keep years of notes straight, I built <b>Syrith</b>, my own writing and worldbuilding app: a wiki, a timeline, a map of how everything connects, a heredity calculator for the bloodlines, and a small glass sprite that asks me questions about the world until the gaps are filled.</p>
+        <p>To keep years of notes straight, I built <b>Syrith</b>, my own writing and worldbuilding app: a wiki, a timeline, a map of how everything connects, and a heredity calculator for the bloodlines.</p>
       </div>
       <ul class="sk-progress">
         <li><b>2016</b><span>First version of the world and its glyph alphabet</span></li>
         <li><b>since</b><span>Notebooks, hours of voice memos, the cycle plotted out</span></li>
-        <li><b>2026</b><span>Writing Oskolki I</span></li>
       </ul>
     </div>
   </div>
@@ -271,7 +265,7 @@
       <img loading="lazy" decoding="async" class="foot-logo" src="assets/img/silkworm-mark-zoom.png" alt="" />
       <div><div class="foot-brand">Weaver's <span class="comma">Cradle</span></div><div class="foot-tag">creative writing by Avelina Axonov</div></div>
     </div>
-    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Projects</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
+    <nav class="foot-nav"><a href="index.html">Home</a><a href="portfolio.html">Research</a><a href="papers.html">Papers</a><a href="cv.html">CV</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="writer.html">Creative</a></nav>
   </div>
 </footer>
 
