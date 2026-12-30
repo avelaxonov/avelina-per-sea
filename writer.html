@@ -243,7 +243,19 @@ body { background: var(--deep-sea); }
 </style>
 <link rel="stylesheet" href="assets/cradle.css" />
 <style id="smaller">@media (min-width: 700px) { html { zoom: 0.8; } } @media (max-width: 699px) { html { font-size: 94%; } }</style>
-</head>
+<style id="shelf-css">
+#shelf{margin-top:1.6rem}.sh-top{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}.sh-top p{margin:0 auto 0 0;color:var(--pale)}
+.sh-b{font:600 1rem var(--font-body);padding:.65rem 1.15rem;border-radius:30px;border:1px solid rgba(224,176,160,.45);background:none;color:#F6E4DE;cursor:pointer}.sh-b.main{background:#E0B0A0;color:#2A1018;border-color:#E0B0A0}
+.sh-w{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:2.4rem;align-items:start}.sh-r{display:flex;flex-wrap:wrap;gap:1.7rem 1.8rem}
+.sh-g h3{font:600 1.05rem var(--font-body);color:#F6E4DE;margin:.7rem 0 0;display:flex;gap:.5rem;align-items:center}.sh-g h3 i{width:12px;height:12px;border-radius:3px;background:var(--c)}.sh-g h3 small{color:var(--pale);font-weight:400}
+.sh-s{display:flex;flex-wrap:wrap;align-items:flex-end;gap:3px;border-bottom:9px solid #5b3038;box-shadow:0 10px 14px -8px #000a;padding:0 6px;min-height:200px}
+.sp{writing-mode:vertical-rl;border:0;cursor:pointer;border-radius:4px 4px 0 0;background:var(--c);color:var(--t);font:600 .98rem/1.1 var(--font-serif);padding:14px 0 12px;display:flex;align-items:center;justify-content:flex-start;white-space:nowrap;overflow:hidden;transition:transform .22s;position:relative;box-shadow:inset 5px 0 0 #ffffff26,inset -4px 0 0 #0000002e}
+.sp:nth-child(3n+2){filter:brightness(1.13)}.sp:nth-child(4n+3){filter:brightness(.88)}.sp:hover,.sp:focus-visible{transform:translateY(-12px)}.sp[aria-pressed=true]{transform:translateY(-20px);outline:2px solid #F6E4DE;outline-offset:-2px}
+.sh-c{background:#F8EDE4;color:#2A1018;border-radius:10px;padding:1.4rem 1.4rem 1.5rem;border-top:10px solid var(--c);position:sticky;top:90px;min-height:250px;display:flex;flex-direction:column}.sh-c b{font:700 1.55rem/1.15 var(--font-serif)}.sh-c small{color:#7b4a50;font-size:.95rem;margin:.4rem 0 .9rem}.sh-c p{font:italic 1.08rem/1.5 var(--font-serif);margin:0 0 1.2rem;color:#3b1c24}.sh-c button{margin-top:auto;align-self:flex-start;font:600 1rem var(--font-body);background:#2A1018;color:#fff;border:0;border-radius:30px;padding:.7rem 1.4rem;cursor:pointer}
+.as-shelf #tabs,.as-shelf .sortbar,.as-shelf #libGrid,.as-shelf #libEmpty,.as-shelf .view-toggle{display:none!important}.as-list .sh-w{display:none}
+@media(max-width:860px){.sh-w{grid-template-columns:minmax(0,1fr)}.sh-c{position:sticky;top:auto;bottom:10px;min-height:0;z-index:4;box-shadow:0 8px 30px #000b;padding:1rem 1.1rem;order:2}.sh-c p{margin-bottom:.8rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.sh-c b{font-size:1.25rem}.sh-c small{margin:.2rem 0 .5rem}}
+@media(prefers-reduced-motion:reduce){.sp{transition:none}}
+</style></head>
 <body>
 
 <nav class="nav scrolled">
@@ -801,5 +813,22 @@ body { background: var(--deep-sea); }
   })();
 </script>
 <script src="assets/glass.js"></script>
+<script id="shelf-js">(function(){
+var grid=document.getElementById('libGrid'),sec=grid.closest('section'),box=document.createElement('div');box.id='shelf';
+var G=[['Stories','#D9705C','#2A0D0A',function(w){return w.dataset.cat==='prose'}],['Translations','#5C8FC7','#07182b',function(w){return /Translation/i.test(w.querySelector('.work-badges').textContent)}],['Essays','#E3C39A','#33200c',function(w){return w.dataset.cat==='academic'}],['Poems in Russian','#8E6BB8','#fff',function(w){return /Русский/.test(w.querySelector('.work-badges').textContent)}],['Poems in English','#C2486B','#fff',function(){return true}]];
+var W=[].slice.call(grid.querySelectorAll('.work')),used=[];
+G.forEach(function(g){g.w=W.filter(function(w){return used.indexOf(w)<0&&g[3](w)&&used.push(w)})});G=[G[4],G[3],G[1],G[0],G[2]];
+box.innerHTML='<div class="sh-top"><p>Tap a book to see what it is.</p><button class="sh-b main" type="button" id="shPick">Pick one for me</button><button class="sh-b" type="button" id="shMode">Show as a list</button></div><div class="sh-w"><div class="sh-r"></div><div class="sh-c" aria-live="polite"><b></b><small></small><p></p><button type="button">Open it</button></div></div>';
+document.getElementById('tabs').before(box);var R=box.querySelector('.sh-r'),C=box.querySelector('.sh-c'),all=[],cur;
+function txt(w,s){var e=w.querySelector(s);return e?e.textContent.trim():''}
+function pick(o){all.forEach(function(x){x.b.setAttribute('aria-pressed',x===o)});cur=o;C.style.setProperty('--c',o.c);C.children[0].textContent=o.t;C.children[1].textContent=[o.w.querySelector('.badge.cat').textContent,txt(o.w,'.badge.lang'),o.w.dataset.date].filter(Boolean).join(' · ');C.children[2].textContent=txt(o.w,'.excerpt')}
+G.forEach(function(g){var d=document.createElement('div');d.className='sh-g';d.style.setProperty('--c',g[1]);d.style.setProperty('--t',g[2]);var s=document.createElement('div');s.className='sh-s';
+g.w.forEach(function(w,i){var t=w.dataset.title||txt(w,'h3'),b=document.createElement('button'),n=t.length;b.type='button';b.className='sp';b.textContent=t;b.style.height=Math.max(128,Math.min(280,n*9.2+44+(i*37%30)))+'px';b.style.width=(38+(i*13%17))+'px';b.setAttribute('aria-pressed','false');var o={b:b,w:w,t:t,c:g[1]};b.onclick=function(){pick(o)};all.push(o);s.appendChild(b)});
+var h=document.createElement('h3');h.innerHTML='<i></i>'+g[0]+' <small>'+g.w.length+'</small>';d.appendChild(s);d.appendChild(h);R.appendChild(d)});
+C.querySelector('button').onclick=function(){cur.w.click()};
+document.getElementById('shPick').onclick=function(){var o;do{o=all[Math.floor(Math.random()*all.length)]}while(o===cur);pick(o);if(innerWidth<860)o.b.scrollIntoView({block:'center',behavior:'smooth'})};
+var m=document.getElementById('shMode');function mode(l){sec.classList.toggle('as-list',l);sec.classList.toggle('as-shelf',!l);m.textContent=l?'Show the bookshelf':'Show as a list'}m.onclick=function(){mode(!sec.classList.contains('as-list'))};mode(false);
+pick(all.filter(function(o){return /Weaver/.test(o.t)})[0]||all[0]);
+})();</script>
 </body>
 </html>
