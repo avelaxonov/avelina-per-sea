@@ -437,6 +437,9 @@ a.cl-val:hover { color: var(--aqua); transform: translateX(4px); }
 .h-contact { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); } .h-contact p { margin-top: 1rem; max-width: 40ch; color: var(--pale); }
 .h-contact dl > div { display: grid; grid-template-columns: 6.5rem 1fr; padding: 0.8rem 0; border-bottom: 1px solid var(--pale-dim); } .h-contact dt { color: var(--aqua); } .h-contact dd a:hover { color: var(--aqua); } .h-contact dd span { color: var(--pale); font-size: 0.86rem; margin-left: 0.3rem; }
 @media (max-width: 760px) { .h-about, .h-contact { grid-template-columns: 1fr; } .h-side { max-width: 340px; } .hero { align-items: flex-end; } .hero-content { padding-bottom: 4.5rem; } .hs-cap { left: var(--gutter); right: auto; } }
+.fx-art.art-holo { background: linear-gradient(160deg, #5f86ad, #2b4a6e 55%, #13233A); } .fx-art.art-maine { background: linear-gradient(160deg, #6e8fa3, #3a5a6e 50%, #1d3442); }
+.hp-pages { display: grid; } .hp-pg { grid-area: 1 / 1; visibility: hidden; opacity: 0; transition: opacity 0.5s; } .hp-pg.on { visibility: visible; opacity: 1; } .hp-cols > * { min-width: 0; }
+.hp-nav { display: flex; align-items: center; gap: 0.4rem; margin-top: 0.7rem; color: #56606F; font-size: 0.86rem; } .hp-nav button { width: 38px; height: 38px; border: 1px solid rgba(31,39,51,0.18); border-radius: 50%; background: none; color: #2F5D8F; cursor: pointer; } .hp-nav button:hover { border-color: #2F5D8F; } .hp-nav span { min-width: 3.2rem; text-align: center; } .hp-nav .hp-pause { font-size: 0.6rem; border-color: transparent; }
 </style>
 
 <!-- social share -->
@@ -643,6 +646,39 @@ window.addEventListener('load', function () {
             <a class="fx-go" href="project.html?p=winchcraft">Open project <span>&rarr;</span></a>
           </div>
         </article>
+        <article class="fx-slide">
+          <a class="fx-media" href="project.html?p=holothuria" tabindex="-1" aria-hidden="true"><div class="fx-art art-holo"><span>Underwater depth logger</span></div></a>
+          <div class="fx-body">
+            <div class="fx-tags">Belize</div>
+            <h3><a href="project.html?p=holothuria">Underwater depth logger</a></h3>
+            <div class="fx-code">Holothuria</div>
+            <p>A waterproof sensor on a custom circuit board that records depth next to the towed camera.</p>
+            <div class="fx-who">Labs of Dr. Kyle Luthy and Dr. Miles Silman</div>
+            <a class="fx-go" href="project.html?p=holothuria">Open project <span>&rarr;</span></a>
+          </div>
+        </article>
+        <article class="fx-slide">
+          <a class="fx-media" href="project.html?p=bigelow" tabindex="-1" aria-hidden="true"><div class="fx-art art-maine"><span>Gulf of Maine oceanography</span></div></a>
+          <div class="fx-body">
+            <div class="fx-tags">Maine, fall 2024</div>
+            <h3><a href="project.html?p=bigelow">Gulf of Maine oceanography</a></h3>
+            <div class="fx-code">Bigelow Laboratory</div>
+            <p>CTD casts, chlorophyll and plankton samples, and salinity and density analysis in R.</p>
+            <div class="fx-who">BIO 342, Bigelow Laboratory for Ocean Sciences</div>
+            <a class="fx-go" href="project.html?p=bigelow">Open project <span>&rarr;</span></a>
+          </div>
+        </article>
+        <article class="fx-slide">
+          <a class="fx-media" href="project.html?p=rbc" tabindex="-1" aria-hidden="true"><div class="fx-art art-cell"><span>Red blood cell electrophysiology</span></div></a>
+          <div class="fx-body">
+            <div class="fx-tags">Lab research, 2022</div>
+            <h3><a href="project.html?p=rbc">Red blood cell electrophysiology</a></h3>
+            <div class="fx-code">RBC study</div>
+            <p>How storage and handling change the electrical properties of red blood cells.</p>
+            <div class="fx-who">Dr. Erin Henslee&rsquo;s lab</div>
+            <a class="fx-go" href="project.html?p=rbc">Open project <span>&rarr;</span></a>
+          </div>
+        </article>
       </div>
       <div class="fx-ctl">
         <button class="fx-arrow" type="button" data-dir="-1" aria-label="Previous project">&larr;</button>
@@ -659,21 +695,10 @@ window.addEventListener('load', function () {
 <section class="home-papers" id="papers">
   <div class="wrap">
     <div class="fx-head">
-      <h2 class="section-title hp-title">Papers</h2>
+      <h2 class="section-title hp-title">Papers and talks</h2>
       <a class="btn hp-btn" href="papers.html">All papers and talks</a>
     </div>
-    <div class="hp-cols">
-      <div>
-        <div class="hp-sub">Journal articles</div>
-        <a class="hp-item" href="project.html?p=rbc"><span class="hp-kind">Co-author, under review</span><b>Experimental Handling Effects on Red Blood Cell Electrophysiological Properties</b><span class="hp-where">Electrophoresis</span></a>
-        <a class="hp-item" href="project.html?p=balistes"><span class="hp-kind">First author, in progress</span><b>Tow and Tell</b><span class="hp-where">The towed camera housing</span></a>
-      </div>
-      <div>
-        <div class="hp-sub">Theses and independent research</div>
-        <a class="hp-item" href="study-crepusculum.html"><span class="hp-kind">Independent study, 2026</span><b>Twilight on the Reef</b><span class="hp-where">Fish activity at dawn and dusk, Belize</span></a>
-        <a class="hp-item" href="project.html?p=red-herring"><span class="hp-kind">Independent research, in progress</span><b>Red Herring</b><span class="hp-where">How animals react to white, red and far-red light, Antarctic Peninsula</span></a>
-      </div>
-    </div>
+    <div class="hp-cols"><div class="hp-rot" data-rot aria-label="Papers and theses"><div class="hp-sub">Papers and theses</div><div class="hp-pages"><div class="hp-pg"><a class="hp-item" href="project.html?p=rbc"><span class="hp-kind">Co-author, under review</span><b>Experimental Handling Effects on Red Blood Cell Electrophysiological Properties</b><span class="hp-where">Electrophoresis</span></a><a class="hp-item" href="project.html?p=balistes"><span class="hp-kind">First author, in progress</span><b>Tow and Tell</b><span class="hp-where">The towed camera housing</span></a></div><div class="hp-pg"><a class="hp-item" href="project.html?p=red-herring"><span class="hp-kind">Independent research, in progress</span><b>Red Herring</b><span class="hp-where">How animals react to white, red and far-red light</span></a><a class="hp-item" href="study-crepusculum.html"><span class="hp-kind">Independent study, 2026</span><b>Twilight on the Reef</b><span class="hp-where">Fish activity at dawn and dusk, Belize</span></a></div><div class="hp-pg"><a class="hp-item" href="essay-garden-of-women.html"><span class="hp-kind">Honors thesis, 2026</span><b>A Garden of Women</b><span class="hp-where">Poison, insects and female agency in <i>The Apothecary Diaries</i></span></a><a class="hp-item" href="essay-flowers-for-sale.html"><span class="hp-kind">Senior thesis, 2025</span><b>Flowers for Sale</b><span class="hp-where">Petals, poisons and female agency in <i>The Apothecary Diaries</i></span></a></div></div><div class="hp-nav"><button type="button" data-d="-1" aria-label="Previous, Papers and theses">&larr;</button><span></span><button type="button" data-d="1" aria-label="Next, Papers and theses">&rarr;</button><button type="button" class="hp-pause" aria-label="Pause, Papers and theses">&#10074;&#10074;</button></div></div><div class="hp-rot" data-rot aria-label="Talks and posters"><div class="hp-sub">Talks and posters</div><div class="hp-pages"><div class="hp-pg"><a class="hp-item" href="papers.html"><span class="hp-kind">Guest lecture, 2026</span><b>The Black Sea and Its Quiet Disasters</b><span class="hp-where">Black Sea ecology, war and oil spills</span></a><a class="hp-item" href="papers.html"><span class="hp-kind">Talk, April 2026</span><b>Flowers for Sale</b><span class="hp-where">East Asian Studies Student Symposium, WFU</span></a></div><div class="hp-pg"><a class="hp-item" href="papers.html"><span class="hp-kind">Performance, 2025</span><b>Original rakugo-inspired storytelling</b><span class="hp-where">North Carolina Japanese Student Conference</span></a><a class="hp-item" href="papers.html"><span class="hp-kind">Poster, September 2024</span><b>Surviving the Sea of Homogeneity</b><span class="hp-where">Ryukyuan culture of Okinawa, Undergraduate Research Day, WFU</span></a></div><div class="hp-pg"><a class="hp-item" href="papers.html"><span class="hp-kind">Poster, October 2022</span><b>Dielectrophoresis Reveals Dynamic Changes in RBCs Due to Experimental Handling</b><span class="hp-where">BMES Annual Conference, San Antonio</span></a></div></div><div class="hp-nav"><button type="button" data-d="-1" aria-label="Previous, Talks and posters">&larr;</button><span></span><button type="button" data-d="1" aria-label="Next, Talks and posters">&rarr;</button><button type="button" class="hp-pause" aria-label="Pause, Talks and posters">&#10074;&#10074;</button></div></div></div>
   </div>
 </section>
 
@@ -746,6 +771,12 @@ window.addEventListener('load', function () {
   #bottle-msg .bm-card.pouring .bm-src { animation: bmPour 0.55s cubic-bezier(0.16,0.72,0.28,1) 0.12s both; }
   @keyframes bmPour { 0% { opacity: 0; transform: translateY(9px); } 100% { opacity: 1; transform: none; } }
   @media (prefers-reduced-motion: reduce) { #bottle-msg .bm-card.pouring .bm-quote, #bottle-msg .bm-card.pouring .bm-gloss, #bottle-msg .bm-card.pouring .bm-src { animation: none; } }
+  #bottle { right: auto; left: clamp(0.8rem, 2vw, 1.6rem); }
+  #bottle-msg { inset: auto auto clamp(5.6rem, 12vh, 6.6rem) clamp(0.8rem, 2vw, 1.6rem) !important; padding: 0 !important; background: none !important; backdrop-filter: none !important; max-width: min(340px, calc(100vw - 1.6rem)); }
+  #bottle-msg .bm-card { padding: 1.3rem 1.5rem 1.2rem !important; transform-origin: 0 100%; transform: translateY(14px) rotate(-1deg); } #bottle-msg.open .bm-card { transform: rotate(-1deg); }
+  #bottle-msg .bm-quote { font-size: 1.12rem !important; margin-right: 1rem; } #bottle-msg .bm-src { margin-top: 0.8rem !important; } #bottle-msg .bm-again { margin-top: 0.8rem !important; }
+  @media (max-width: 1240px) { .depth-gauge { left: auto !important; right: 0.9rem !important; } }
+  @media (max-width: 760px) { .hs-cap { left: calc(var(--gutter) + 46px) !important; } }
 </style>
 <div id="bottle" role="button" aria-label="A message in a bottle" title="...is that a message in a bottle?" tabindex="0">
   <img loading="lazy" decoding="async" src="assets/img/bottle.png" alt="" draggable="false" />
@@ -753,7 +784,6 @@ window.addEventListener('load', function () {
 <div id="bottle-msg" aria-hidden="true">
   <div class="bm-card">
     <button class="bm-close" aria-label="Close">&times;</button>
-    <div class="bm-eyebrow">A line from one of my poems</div>
     <blockquote class="bm-quote"></blockquote>
     <div class="bm-gloss"></div>
     <div class="bm-src"></div>
@@ -795,19 +825,35 @@ window.addEventListener('load', function () {
       var L = LINES[i];
       qEl.textContent = '\u201c' + L.t + '\u201d';
       if (L.g) { gEl.textContent = L.g; gEl.style.display = 'block'; } else { gEl.style.display = 'none'; }
-      sEl.innerHTML = 'From my poem <a href="poem.html?p=' + L.slug + '">' + L.src + '</a>';
+      sEl.innerHTML = 'from <a href="poem.html?p=' + L.slug + '">' + L.src + '</a>';
       // replay the pour animation each time a new line surfaces
       var card = modal.querySelector('.bm-card');
       card.classList.remove('pouring'); void card.offsetWidth; card.classList.add('pouring');
     }
     function open() { pour(); modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false'); }
     function close() { modal.classList.remove('open'); modal.setAttribute('aria-hidden', 'true'); }
-    bottle.addEventListener('click', open);
+    bottle.addEventListener('click', function () { modal.classList.contains('open') ? close() : open(); });
+    bottle.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); bottle.click(); } });
+    document.addEventListener('click', function (e) { if (!modal.contains(e.target) && !bottle.contains(e.target)) close(); });
     modal.querySelector('.bm-close').addEventListener('click', close);
     modal.querySelector('.bm-again').addEventListener('click', pour);
     modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   })();
+</script>
+
+<script>
+/* papers and talks: two at a time, slow auto-advance, pauses on hover, focus and hidden tab */
+document.querySelectorAll('[data-rot]').forEach(function (r, n) {
+  var p = r.querySelectorAll('.hp-pg'), s = r.querySelector('.hp-nav span'), pb = r.querySelector('.hp-pause'), i = 0, hold = false, paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function go(k) { i = (k + p.length) % p.length; p.forEach(function (x, m) { x.classList.toggle('on', m === i); }); s.textContent = (i + 1) + ' of ' + p.length; }
+  function lab() { pb.textContent = paused ? '\u25B6' : '\u275A\u275A'; pb.setAttribute('aria-label', (paused ? 'Play, ' : 'Pause, ') + r.getAttribute('aria-label')); }
+  r.querySelectorAll('[data-d]').forEach(function (b) { b.addEventListener('click', function () { go(i + +b.dataset.d); }); });
+  pb.addEventListener('click', function () { paused = !paused; lab(); });
+  r.addEventListener('mouseenter', function () { hold = true; }); r.addEventListener('mouseleave', function () { hold = false; });
+  r.addEventListener('focusin', function () { hold = true; }); r.addEventListener('focusout', function () { hold = false; });
+  go(0); lab(); setTimeout(function () { setInterval(function () { if (!paused && !hold && !document.hidden) go(i + 1); }, 9000); }, n * 4500);
+});
 </script>
 
 <!-- ===================== A LITTLE GAME (secret: triple-click the logo) ===================== -->

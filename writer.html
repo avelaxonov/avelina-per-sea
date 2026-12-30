@@ -238,6 +238,8 @@ body { background: var(--deep-sea); }
 .st-sh { width: 100%; height: auto; max-height: 130px; } .st-sh path { transform-box: fill-box; transform-origin: center; animation: shd 9s ease-in-out infinite alternate; } .st-sh .f2 { animation-duration: 12s; animation-direction: alternate-reverse; } .st-sh .f3 { animation-duration: 15s; } @keyframes shd { from { transform: translateY(-6px) rotate(-5deg); } to { transform: translateY(8px) rotate(6deg); } }
 .gm img, .gm-folk { width: 100%; aspect-ratio: 16/8; object-fit: cover; border-radius: 4px; margin-bottom: 1rem; } .gm-folk { background: radial-gradient(60% 60% at 70% 30%, #e0b85e, #9b2d34 55%, #3a0f16); } .cr-games .wrap { padding-top: 0; }
 @media (max-width: 700px) { .st-pane { grid-template-columns: 1fr; gap: 0.6rem; } .st-sh { max-height: 84px; } }
+.w-duo { display: grid; grid-template-columns: 340px minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); max-width: 1000px; margin: 0 auto; padding: 3rem var(--gutter); } .w-duo .w-photo { height: auto; aspect-ratio: 1; border: 0; border-radius: 6px; } .w-duo .w-photo::after { display: none; } .w-duo .w-photo img { object-position: 50% 50%; } .w-duo .w-meaning, .w-duo .w-meaning .wrap { background: none !important; border: 0 !important; } .w-duo .w-meaning .wrap { padding: 0; }
+@media (max-width: 760px) { .w-duo { grid-template-columns: 1fr; } .w-duo .w-photo { max-width: 320px; width: 100%; } }
 </style>
 <link rel="stylesheet" href="assets/cradle.css" />
 </head>
@@ -274,7 +276,8 @@ body { background: var(--deep-sea); }
   </div>
 </header>
 
-<!-- ATMOSPHERE -->
+<!-- PHOTO AND MEANING -->
+<div class="w-duo">
 <figure class="w-photo" data-reveal="up">
   <img loading="lazy" decoding="async" src="assets/img/cradle-fan.jpg" alt="The author at dusk in a red dress, holding a painted fan, warm window-lights blurred in the field behind her." />
 </figure>
@@ -285,6 +288,8 @@ body { background: var(--deep-sea); }
     <p>A silkworm&rsquo;s cocoon is its cradle, and in silk making it&rsquo;s also the place it never leaves. The name comes from that, and from the poem above.</p>
   </div>
 </section>
+
+</div>
 
 <!-- STEKLO -->
 <section class="st-in">

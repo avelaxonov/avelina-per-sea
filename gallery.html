@@ -71,6 +71,8 @@ body[data-view="etudes"] #albumsIndex { display: none; }
 @media (max-width: 880px) { .masonry { column-count: 2; } }
 @media (max-width: 520px) { .masonry { column-count: 2; column-gap: 0.7rem; } .masonry .imgframe { margin-bottom: 0.7rem; } }
 .g-title { font-size: clamp(2.4rem, 6vw, 4rem) !important; letter-spacing: -0.02em; } .ac-count, .g-group-sub, .ac-open { font-family: var(--font-body) !important; text-transform: none !important; letter-spacing: 0 !important; }
+.masonry { column-count: auto; display: flex; flex-wrap: wrap; gap: 0.7rem; } .masonry .imgframe { margin: 0; height: 200px; min-width: 90px; } .masonry .imgframe img { width: auto; height: 100%; } .masonry .imgframe::after { width: 26px; height: 26px; top: 0.45rem; right: 0.45rem; }
+@media (max-width: 520px) { .masonry { gap: 0.45rem; } .masonry .imgframe { height: 132px; min-width: 70px; } }
 </style>
 
 <!-- social share -->
